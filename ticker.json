@@ -1,48 +1,216 @@
 {
-  "updated": "2026-11-28T12:30:49.409Z",
-  "count": 64,
+  "updated": "2026-11-28T20:38:27.085Z",
+  "count": 55,
   "items": [
     {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "Tarantulas, scorpions and more found in luggage at Peru airport",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/tarantulas-scorpions-and-more-found-in-luggage-at-peru-airport?traffic_source=rss",
-      "date": "Sat, 28 Nov 2026 12:21:52 +0000"
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "Rennie glowing with pride at New Zealand bounce back against England",
+      "link": "https://www.channelnewsasia.com/sport/rennie-glowing-pride-new-zealand-bounce-back-against-england-6589851",
+      "date": "Sun, 29 Nov 2026 04:22:14 +0800"
+    },
+    {
+      "src": "France 24",
+      "col": "#ef4444",
+      "text": "France and seven other countries call for Palestinian elections in early 2027",
+      "link": "https://www.france24.com/en/france/20261128-france-and-seven-other-countries-call-for-palestinian-elections-in-early-2027",
+      "date": "Sat, 28 Nov 2026 20:04:16 GMT"
     },
     {
       "src": "CNA",
       "col": "#84cc16",
-      "text": "Indian police disperse protest outside Meta offices with water cannon",
-      "link": "https://www.channelnewsasia.com/asia/india-meta-police-protest-water-cannon-6589406",
-      "date": "Sat, 28 Nov 2026 20:17:00 +0800"
+      "text": "Old soul, new energy: How to experience Bangkok in 36 hours",
+      "link": "https://www.channelnewsasia.com/experiences/things-do-bangkok-6577361",
+      "date": "Sun, 29 Nov 2026 04:04:02 +0800"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "Former minister arrested in Paraguay’s latest Ueno Bank failure fallout",
+      "link": "https://www.aljazeera.com/news/2026/11/28/former-minister-arrested-in-paraguays-latest-ueno-bank-failure?traffic_source=rss",
+      "date": "Sat, 28 Nov 2026 19:17:10 +0000"
+    },
+    {
+      "src": "France 24",
+      "col": "#ef4444",
+      "text": "‘Pacman’ of the French Presidential Race",
+      "link": "https://www.france24.com/en/tv-shows/spotlight/20261128-pacman-of-the-french-presidential-race",
+      "date": "Sat, 28 Nov 2026 19:11:44 GMT"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "Russell takes Qatar pole ahead of frustrated Antonelli",
+      "link": "https://www.channelnewsasia.com/sport/russell-takes-qatar-pole-ahead-frustrated-antonelli-6589811",
+      "date": "Sun, 29 Nov 2026 03:10:53 +0800"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "Pochettino says Man United rebuild tougher than expected after Brentford rout",
+      "link": "https://www.channelnewsasia.com/sport/pochettino-says-man-united-rebuild-tougher-expected-after-brentford-rout-6589806",
+      "date": "Sun, 29 Nov 2026 03:05:27 +0800"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "New Zealand dig deep to beat England 26-8 in third-place playoff",
+      "link": "https://www.channelnewsasia.com/sport/new-zealand-dig-deep-beat-england-26-8-in-third-place-playoff-6589791",
+      "date": "Sun, 29 Nov 2026 02:52:17 +0800"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "Netanyahu offers to rotate Israeli premiership with Gadi Eisenkot",
+      "link": "https://www.aljazeera.com/news/2026/11/28/israels-eisenkot-offers-immediate-talks-with-netanyahu-to-test-seriousness?traffic_source=rss",
+      "date": "Sat, 28 Nov 2026 18:48:52 +0000"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "An explosion at a school in eastern Afghanistan kills 10, wounds 110",
+      "link": "https://www.channelnewsasia.com/world/explosion-school-in-eastern-afghanistan-kills-10-wounds-110-6589256",
+      "date": "Sun, 29 Nov 2026 02:37:00 +0800"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "US civil rights group challenges ICE subpoenas as attack on speech",
+      "link": "https://www.aljazeera.com/news/2026/11/28/us-civil-rights-group-challenges-ice-subpoenas-as-attack-on-speech?traffic_source=rss",
+      "date": "Sat, 28 Nov 2026 18:27:22 +0000"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "Greece retrieves two dead migrants, rescues 41 near Crete",
+      "link": "https://www.channelnewsasia.com/world/greece-retrieves-two-dead-migrants-rescues-41-near-crete-6589706",
+      "date": "Sun, 29 Nov 2026 02:20:06 +0800"
+    },
+    {
+      "src": "France 24",
+      "col": "#ef4444",
+      "text": "Ukraine restricts reporting on impact of Russian strikes",
+      "link": "https://www.france24.com/en/ukraine-restricts-reporting-on-impact-of-russian-strikes",
+      "date": "Sat, 28 Nov 2026 18:18:41 GMT"
+    },
+    {
+      "src": "Sky News",
+      "col": "#06b6d4",
+      "text": "Benjamin Netanyahu offers to step down",
+      "link": "https://news.sky.com/story/netanyahu-offers-to-step-down-and-let-eisenkot-rule-first-13617758",
+      "date": "Sat, 28 Nov 2026 18:11:00 +0000"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "At risk of losing power, Netanyahu makes long-shot unity appeal to rival Eisenkot",
+      "link": "https://www.channelnewsasia.com/world/risk-losing-power-netanyahu-makes-long-shot-unity-appeal-rival-eisenkot-6589716",
+      "date": "Sun, 29 Nov 2026 02:10:06 +0800"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "Russia and Ukraine strike energy infrastructure, as attacks kill 10",
+      "link": "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10?traffic_source=rss",
+      "date": "Sat, 28 Nov 2026 18:06:10 +0000"
     },
     {
       "src": "BBC World",
       "col": "#bb1919",
-      "text": "Argentina's bid to stop Falkland Islands oil drilling rejected",
+      "text": "Argentina's bid to stop Falklands oil drilling rejected",
       "link": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&amp;at_campaign=rss",
-      "date": "Sat, 28 Nov 2026 12:15:45 GMT"
+      "date": "Sat, 28 Nov 2026 18:01:05 GMT"
+    },
+    {
+      "src": "RFI",
+      "col": "#8b5cf6",
+      "text": "More people are using AI to follow the news, but can they trust what it tells them?",
+      "link": "https://www.rfi.fr/en/international/20261128-more-people-turn-to-ai-for-news-but-questions-remain-over-its-reliability",
+      "date": "Sat, 28 Nov 2026 17:42:38 GMT"
     },
     {
       "src": "Al Jazeera",
       "col": "#f59e0b",
-      "text": "Manchester United vs Brentford LIVE: Premier League",
-      "link": "https://www.aljazeera.com/sports/liveblog/2026/11/28/manchester-united-vs-brentford-live-premier-league?traffic_source=rss",
-      "date": "Sat, 28 Nov 2026 12:06:46 +0000"
-    },
-    {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "Iraq FA dismisses coach Arnold exit talk",
-      "link": "https://www.channelnewsasia.com/sport/iraq-fa-dismisses-coach-arnold-exit-talk-6589391",
-      "date": "Sat, 28 Nov 2026 20:03:58 +0800"
+      "text": "Dozens reported killed in series of Myanmar air attacks",
+      "link": "https://www.aljazeera.com/news/2026/11/28/dozens-reported-killed-in-series-of-myanmar-air-attacks?traffic_source=rss",
+      "date": "Sat, 28 Nov 2026 17:29:28 +0000"
     },
     {
       "src": "Al Jazeera",
       "col": "#f59e0b",
-      "text": "India fumble chances as New Zealand finish day two on top in Christchurch",
-      "link": "https://www.aljazeera.com/sports/2026/11/28/india-fumble-chances-as-new-zealand-finish-day-two-on-top-in-christchurch?traffic_source=rss",
-      "date": "Sat, 28 Nov 2026 11:54:40 +0000"
+      "text": "Pakistan vs Sri Lanka: ACC Men’s Asia Cup Rising Stars 2026 – teams, start time",
+      "link": "https://www.aljazeera.com/sports/2026/11/28/pakistan-vs-sri-lanka-acc-mens-asia-cup-rising-stars-2026-teams-start?traffic_source=rss",
+      "date": "Sat, 28 Nov 2026 17:07:44 +0000"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "Spurs-Lakers: Doncic shoved by fan, security intervenes as wristband tossed",
+      "link": "https://www.aljazeera.com/sports/2026/11/28/spurs-lakers-doncic-shoved-by-fan-security-intervenes-as-wristband-tossed?traffic_source=rss",
+      "date": "Sat, 28 Nov 2026 17:05:47 +0000"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "Brentford thrash Manchester United 4-0 as Pochettino has horror home debut",
+      "link": "https://www.aljazeera.com/sports/2026/11/28/brentford-beat-manchester-united-4-0-as-pochettino-has-horror-home-debut?traffic_source=rss",
+      "date": "Sat, 28 Nov 2026 17:00:58 +0000"
+    },
+    {
+      "src": "BBC World",
+      "col": "#bb1919",
+      "text": "Dozens killed in Myanmar military strikes on wedding venue and school",
+      "link": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&amp;at_campaign=rss",
+      "date": "Sat, 28 Nov 2026 16:53:20 GMT"
+    },
+    {
+      "src": "France 24",
+      "col": "#ef4444",
+      "text": "Israel's Netanyahu proposes rival Eisenkot serve as first PM in rotating premiership",
+      "link": "https://www.france24.com/en/middle-east/20261128-netanyahu-says-he-is-willing-to-let-eisenkot-be-israel-s-first-pm-under-rotation-proposal",
+      "date": "Sat, 28 Nov 2026 16:52:58 GMT"
+    },
+    {
+      "src": "France 24",
+      "col": "#ef4444",
+      "text": "Protesters against gender-based violence denounce 149 femicides in France",
+      "link": "https://www.france24.com/en/protesters-blame-french-government-for-structural-issues-fueling-gender-based-violence",
+      "date": "Sat, 28 Nov 2026 15:35:54 GMT"
+    },
+    {
+      "src": "France 24",
+      "col": "#ef4444",
+      "text": "Taipei's Kuomintang mayor Chiang Wan-an re-elected in tight election race",
+      "link": "https://www.france24.com/en/taipei-s-kuomintang-mayor-re-elected-in-tight-election-race",
+      "date": "Sat, 28 Nov 2026 14:35:57 GMT"
+    },
+    {
+      "src": "France 24",
+      "col": "#ef4444",
+      "text": "Gaza strike kills two Doctors Without Borders staff Israel links to Hamas",
+      "link": "https://www.france24.com/en/gaza-strike-kills-two-doctors-without-borders-staff-israel-links-to-hamas",
+      "date": "Sat, 28 Nov 2026 14:31:26 GMT"
+    },
+    {
+      "src": "BBC World",
+      "col": "#bb1919",
+      "text": "Afghanistan explosion kills 10 students and injures more than 100, official says",
+      "link": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&amp;at_campaign=rss",
+      "date": "Sat, 28 Nov 2026 14:10:01 GMT"
+    },
+    {
+      "src": "France 24",
+      "col": "#ef4444",
+      "text": "France holds nationwide protests against violence towards women",
+      "link": "https://www.france24.com/en/bill-at-the-heart-of-gender-based-violence-protests",
+      "date": "Sat, 28 Nov 2026 14:00:25 GMT"
+    },
+    {
+      "src": "RFI",
+      "col": "#8b5cf6",
+      "text": "Europe must unite or face ‘disappearing', warns former Bank of France chief",
+      "link": "https://www.rfi.fr/en/international/20261128-europe-must-unite-or-face-disappearance-warns-former-bank-of-france-fran%C3%A7ois-villeroy-de-galhau",
+      "date": "Sat, 28 Nov 2026 13:19:04 GMT"
     },
     {
       "src": "BBC World",
@@ -52,123 +220,11 @@
       "date": "Sat, 28 Nov 2026 11:35:34 GMT"
     },
     {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "Security tries to remove Palestinian flag at Selfridges on Black Friday",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/security-tries-to-remove-palestinian-flag-at-selfridges-on-black-friday?traffic_source=rss",
-      "date": "Sat, 28 Nov 2026 11:30:07 +0000"
-    },
-    {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "Israel unity government talks stall: What happens now?",
-      "link": "https://www.aljazeera.com/news/2026/11/28/israel-unity-government-talks-stall-what-happens-now?traffic_source=rss",
-      "date": "Sat, 28 Nov 2026 11:29:21 +0000"
-    },
-    {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "The perfect storm behind Congo’s deadliest Ebola outbreak",
-      "link": "https://www.aljazeera.com/features/longform/2026/11/28/the-perfect-storm-behind-congos-deadliest-ebola-outbreak?traffic_source=rss",
-      "date": "Sat, 28 Nov 2026 11:27:34 +0000"
-    },
-    {
-      "src": "France 24",
-      "col": "#ef4444",
-      "text": "France holds nationwide protests against violence towards women",
-      "link": "https://www.france24.com/en/france-holds-nationwide-protests-against-violence-towards-women",
-      "date": "Sat, 28 Nov 2026 11:25:52 GMT"
-    },
-    {
-      "src": "France 24",
-      "col": "#ef4444",
-      "text": "Israeli strike kills two Doctors Without Borders staff in Gaza",
-      "link": "https://www.france24.com/en/israeli-strike-kills-two-doctors-without-borders-staff-in-gaza",
-      "date": "Sat, 28 Nov 2026 11:23:55 GMT"
-    },
-    {
-      "src": "BBC World",
-      "col": "#bb1919",
-      "text": "Afghanistan explosion kills 10 students and injures more than 100, official says",
-      "link": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&amp;at_campaign=rss",
-      "date": "Sat, 28 Nov 2026 11:18:37 GMT"
-    },
-    {
-      "src": "France 24",
-      "col": "#ef4444",
-      "text": "Three days in the dark: How prepared are we for the lights to go out?",
-      "link": "https://www.france24.com/en/europe/20261128-three-days-dark-how-prepared-we-lights-go-out-france-cyber-attack-refrigerators-security",
-      "date": "Sat, 28 Nov 2026 11:17:11 GMT"
-    },
-    {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "Bezzecchi sets lap record to snatch Valencia pole from Marquez",
-      "link": "https://www.channelnewsasia.com/sport/bezzecchi-sets-lap-record-snatch-valencia-pole-marquez-6589376",
-      "date": "Sat, 28 Nov 2026 19:07:53 +0800"
-    },
-    {
-      "src": "France 24",
-      "col": "#ef4444",
-      "text": "Taiwan holds elections to choose mayors and other local leaders",
-      "link": "https://www.france24.com/en/taiwan-holds-elections-to-choose-mayors-and-other-local-leaders",
-      "date": "Sat, 28 Nov 2026 11:06:49 GMT"
-    },
-    {
-      "src": "France 24",
-      "col": "#ef4444",
-      "text": "Europe prepares for a very cold winter as temperatures are expected to drop",
-      "link": "https://www.france24.com/en/europe-prepares-for-a-very-cold-winter-as-temperatures-are-expected-to-drop",
-      "date": "Sat, 28 Nov 2026 11:03:40 GMT"
-    },
-    {
-      "src": "France 24",
-      "col": "#ef4444",
-      "text": "Outbreak of diarrhea amongst young children in Gabon, Africa",
-      "link": "https://www.france24.com/en/outbreak-of-diarrhea-amongst-young-children-in-gabon-africa",
-      "date": "Sat, 28 Nov 2026 11:00:40 GMT"
-    },
-    {
-      "src": "France 24",
-      "col": "#ef4444",
-      "text": "France holds nationwide protests against violence towards women",
-      "link": "https://www.france24.com/en/france/20261128-france-holds-nationwide-protests-against-violence-towards-women",
-      "date": "Sat, 28 Nov 2026 10:59:52 GMT"
-    },
-    {
-      "src": "France 24",
-      "col": "#ef4444",
-      "text": "More children reunited with their families amid war in Ukraine",
-      "link": "https://www.france24.com/en/more-children-reunited-with-their-families-amid-war-in-ukraine",
-      "date": "Sat, 28 Nov 2026 10:53:48 GMT"
-    },
-    {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "Lack of Italian players in Serie A forces Mancini to turn to youth",
-      "link": "https://www.channelnewsasia.com/sport/lack-italian-players-in-serie-forces-mancini-turn-youth-6589346",
-      "date": "Sat, 28 Nov 2026 18:51:59 +0800"
-    },
-    {
       "src": "RFI",
       "col": "#8b5cf6",
-      "text": "Israeli strike killed two staff outside Gaza clinic, medical charity MSF says",
+      "text": "Medical charity condemns Israeli strike that killed 2 of its staff in Gaza",
       "link": "https://www.rfi.fr/en/international/20261128-israeli-strike-killed-two-staff-outside-gaza-clinic-medical-charity-msf-says",
       "date": "Sat, 28 Nov 2026 10:44:24 GMT"
-    },
-    {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "Saudi, Houthis trade strikes targeting capitals",
-      "link": "https://www.channelnewsasia.com/world/saudi-arabia-houthis-strikes-riyadh-6589336",
-      "date": "Sat, 28 Nov 2026 18:37:00 +0800"
-    },
-    {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "Two visions of Spain collide as voters weigh PM Sanchez’s record",
-      "link": "https://www.aljazeera.com/news/2026/11/28/two-visions-of-spain-collide-as-voters-weigh-sanchez-record?traffic_source=rss",
-      "date": "Sat, 28 Nov 2026 10:36:41 +0000"
     },
     {
       "src": "BBC World",
@@ -178,39 +234,11 @@
       "date": "Sat, 28 Nov 2026 10:34:58 GMT"
     },
     {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "Why is Trump backing Iraq’s anti-smuggling campaign?",
-      "link": "https://www.aljazeera.com/news/2026/11/28/why-is-trump-backing-iraqs-anti-smuggling-campaign?traffic_source=rss",
-      "date": "Sat, 28 Nov 2026 10:32:42 +0000"
-    },
-    {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "De Villiers drafted into Springbok starting side",
-      "link": "https://www.channelnewsasia.com/sport/de-villiers-drafted-springbok-starting-side-6589331",
-      "date": "Sat, 28 Nov 2026 18:05:00 +0800"
-    },
-    {
       "src": "Sky News",
       "col": "#06b6d4",
-      "text": "Keep Russia-Ukraine war out of the Mediterranean, Italy tells Zelenskyy",
+      "text": "Italy issues warning to Zelenskyy after Ukrainian attack on Russian ships in Libya",
       "link": "https://news.sky.com/story/keep-russia-ukraine-war-out-of-the-mediterranean-italys-giorgia-meloni-tells-volodymyr-zelenskyy-13617434",
       "date": "Sat, 28 Nov 2026 10:01:00 +0000"
-    },
-    {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "5 community healthcare bodies launch SG Health Alliance to tackle chronic disease risks",
-      "link": "https://www.channelnewsasia.com/singapore/sg-health-alliance-healthcare-diabetes-stroke-heart-cancer-kidney-disease-chronic-6589296",
-      "date": "Sat, 28 Nov 2026 17:44:51 +0800"
-    },
-    {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "Israeli strike kills two Doctors Without Borders staff in Gaza",
-      "link": "https://www.channelnewsasia.com/world/israel-gaza-strike-doctors-without-borders-6589316",
-      "date": "Sat, 28 Nov 2026 17:41:00 +0800"
     },
     {
       "src": "RFI",
@@ -229,7 +257,7 @@
     {
       "src": "RFI",
       "col": "#8b5cf6",
-      "text": "Deal or no deal? UK and EU haggle over tuition fees",
+      "text": "Deal or no deal? UK and EU haggle over university tuition fees",
       "link": "https://www.rfi.fr/en/international/20261128-deal-or-no-deal-uk-and-eu-haggle-over-tuition-fees",
       "date": "Sat, 28 Nov 2026 06:23:31 GMT"
     },
@@ -241,13 +269,6 @@
       "date": "Sat, 28 Nov 2026 04:19:16 GMT"
     },
     {
-      "src": "BBC World",
-      "col": "#bb1919",
-      "text": "'Poison seller' Kenneth Law apologises in court to the families of his victims",
-      "link": "https://www.bbc.co.uk/news/articles/cmx2898wq2qjo?at_medium=RSS&amp;at_campaign=rss",
-      "date": "Sat, 28 Nov 2026 00:56:55 GMT"
-    },
-    {
       "src": "Sky News",
       "col": "#06b6d4",
       "text": "Doctors Without Borders &apos;outraged&apos; after staff killed in Gaza",
@@ -257,7 +278,7 @@
     {
       "src": "Sky News",
       "col": "#06b6d4",
-      "text": "Court rejects Argentina&apos;s bid to block Falklands oil drilling project",
+      "text": "UK makes demand to Argentina after court rejects Milei&apos;s bid to block Falklands oil project",
       "link": "https://news.sky.com/story/court-rejects-argentinas-bid-to-block-falklands-oil-drilling-project-13615287",
       "date": "Sat, 28 Nov 2026 00:01:00 +0000"
     },
@@ -304,39 +325,11 @@
       "date": "Fri, 27 Nov 2026 12:44:11 GMT"
     },
     {
-      "src": "UN News",
-      "col": "#3b82f6",
-      "text": "16 Days of Activism: UNHCR warns over deep funding cuts to vital protection work",
-      "link": "https://news.un.org/feed/view/en/story/2026/11/1168888",
-      "date": "Fri, 27 Nov 2026 12:00:00 +0000"
-    },
-    {
-      "src": "UN News",
-      "col": "#3b82f6",
-      "text": "Putting survivors at the centre of gender-based violence services",
-      "link": "https://news.un.org/feed/view/en/story/2026/11/1168885",
-      "date": "Fri, 27 Nov 2026 12:00:00 +0000"
-    },
-    {
       "src": "Foreign Policy",
       "col": "#1a73e8",
       "text": "Latin America’s ‘Orange Wave’ Is Not Spurning China",
       "link": "https://foreignpolicy.com/2026/11/27/latin-america-trump-china-right-wing-economics-orange-wave/",
       "date": "Fri, 27 Nov 2026 11:00:22 +0000"
-    },
-    {
-      "src": "RFI",
-      "col": "#8b5cf6",
-      "text": "EU budget decision pushed back as leaders fail to bridge divides",
-      "link": "https://www.rfi.fr/en/international/20261127-eu-leaders-fail-to-agree-over-budget-final-decision-postponed-till-december",
-      "date": "Fri, 27 Nov 2026 08:07:44 GMT"
-    },
-    {
-      "src": "RFI",
-      "col": "#8b5cf6",
-      "text": "Costa Rica bars entry to UN rapporteur over 'links to terrorist acts'",
-      "link": "https://www.rfi.fr/en/international/20261127-costa-rica-bars-entry-to-un-rapporteur-over-links-to-terrorist-acts",
-      "date": "Fri, 27 Nov 2026 05:57:32 GMT"
     },
     {
       "src": "Sky News",
@@ -360,13 +353,6 @@
       "date": "Thu, 26 Nov 2026 17:16:00 +0000"
     },
     {
-      "src": "Sky News",
-      "col": "#06b6d4",
-      "text": "Airline suspends all flights - as carrier faces bankruptcy",
-      "link": "https://news.sky.com/story/norse-atlantic-airways-suspends-all-flights-as-carrier-faces-bankruptcy-13616901",
-      "date": "Thu, 26 Nov 2026 16:36:00 +0000"
-    },
-    {
       "src": "Foreign Policy",
       "col": "#1a73e8",
       "text": "The Top 10 Reasons to Be Thankful in 2026",
@@ -388,27 +374,6 @@
       "date": "Thu, 26 Nov 2026 12:33:15 +0000"
     },
     {
-      "src": "UN News",
-      "col": "#3b82f6",
-      "text": "‘Come right now’: How a crisis centre in Samarkand helps women escape violence",
-      "link": "https://news.un.org/feed/view/en/story/2026/11/1168878",
-      "date": "Thu, 26 Nov 2026 12:00:00 +0000"
-    },
-    {
-      "src": "UN News",
-      "col": "#3b82f6",
-      "text": "Maritime trade stagnates amid geopolitical uncertainty",
-      "link": "https://news.un.org/feed/view/en/story/2026/11/1168884",
-      "date": "Thu, 26 Nov 2026 12:00:00 +0000"
-    },
-    {
-      "src": "UN News",
-      "col": "#3b82f6",
-      "text": "DR Congo: Peacekepers step up civilian protection amid fighting in Ituri",
-      "link": "https://news.un.org/feed/view/en/story/2026/11/1168883",
-      "date": "Thu, 26 Nov 2026 12:00:00 +0000"
-    },
-    {
       "src": "Foreign Policy",
       "col": "#1a73e8",
       "text": "Pedro Sánchez’s Big Bet",
@@ -416,39 +381,11 @@
       "date": "Thu, 26 Nov 2026 11:00:29 +0000"
     },
     {
-      "src": "Sky News",
-      "col": "#06b6d4",
-      "text": "Major US tech index comes close to crashing into a bear market",
-      "link": "https://news.sky.com/story/nasdaq-100-teeters-on-brink-of-bear-market-as-wall-street-tech-stocks-fall-further-13616624",
-      "date": "Thu, 26 Nov 2026 04:09:00 +0000"
-    },
-    {
       "src": "Foreign Policy",
       "col": "#1a73e8",
       "text": "Against an Axis of Anything",
       "link": "https://foreignpolicy.com/2026/11/25/against-axis-of-anything/",
       "date": "Thu, 26 Nov 2026 00:36:17 +0000"
-    },
-    {
-      "src": "UN News",
-      "col": "#3b82f6",
-      "text": "Türk warns of widening risk of atrocity crimes against Palestinians",
-      "link": "https://news.un.org/feed/view/en/story/2026/11/1168879",
-      "date": "Wed, 25 Nov 2026 12:00:00 +0000"
-    },
-    {
-      "src": "UN News",
-      "col": "#3b82f6",
-      "text": "Governments and experts gather in Nairobi to tackle the global housing crisis",
-      "link": "https://news.un.org/feed/view/en/story/2026/11/1168873",
-      "date": "Wed, 25 Nov 2026 12:00:00 +0000"
-    },
-    {
-      "src": "UN News",
-      "col": "#3b82f6",
-      "text": "Gaza’s widows raise their families alone: ‘We do our duties twice over, but where are our rights?’",
-      "link": "https://news.un.org/feed/view/en/story/2026/11/1168875",
-      "date": "Wed, 25 Nov 2026 12:00:00 +0000"
     }
   ]
 }
