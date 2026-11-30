@@ -1,27 +1,356 @@
 {
-  "updated": "2026-11-30T09:10:56.057Z",
-  "count": 61,
+  "updated": "2026-11-30T22:45:11.197Z",
+  "count": 63,
   "items": [
     {
       "src": "CNA",
       "col": "#84cc16",
-      "text": "Thailand to make polluters pay with clean air Bill",
-      "link": "https://www.channelnewsasia.com/asia/thailand-clean-air-bill-polluters-6592381",
-      "date": "Mon, 30 Nov 2026 17:03:00 +0800"
-    },
-    {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "Can Shehbaz Sharif’s Moscow visit help Pakistan balance its competing ties?",
-      "link": "https://www.aljazeera.com/news-analysis/2026/11/30/can-shehbaz-sharifs-moscow-visit-help-pakistan-balance-its-competing-ties?traffic_source=rss",
-      "date": "Mon, 30 Nov 2026 08:44:22 +0000"
+      "text": "SpaceX to use Bloom fuel cells for Texas AI data center, Bloomberg News reports",
+      "link": "https://www.channelnewsasia.com/business/spacex-use-bloom-fuel-cells-texas-ai-data-center-bloomberg-news-reports-6594021",
+      "date": "Tue, 01 Dec 2026 06:31:42 +0800"
     },
     {
       "src": "CNA",
       "col": "#84cc16",
-      "text": "OpenAI asks Indian court to rule copyright law cannot cover overseas AI training",
-      "link": "https://www.channelnewsasia.com/business/openai-asks-indian-court-rule-copyright-law-cannot-cover-overseas-ai-training-6592361",
-      "date": "Mon, 30 Nov 2026 16:43:49 +0800"
+      "text": "State says Chinese battery company reaches settlement over failed Michigan factory plan",
+      "link": "https://www.channelnewsasia.com/business/state-says-chinese-battery-company-reaches-settlement-over-failed-michigan-factory-plan-6594011",
+      "date": "Tue, 01 Dec 2026 06:27:28 +0800"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "Did Palestine just lose its staunchest supporter in Europe?",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/30/did-palestine-just-lose-its-staunchest-supporter-in-europe?traffic_source=rss",
+      "date": "Mon, 30 Nov 2026 22:22:05 +0000"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "See how World Cup stadium was transformed into a new venue",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/30/see-how-world-cup-stadium-was-transformed-into-a-new-venue?traffic_source=rss",
+      "date": "Mon, 30 Nov 2026 22:21:39 +0000"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "Nvidia CEO Jensen Huang&#039;s congressional interview to be under oath",
+      "link": "https://www.channelnewsasia.com/business/nvidia-ceo-jensen-huangs-congressional-interview-be-under-oath-6594001",
+      "date": "Tue, 01 Dec 2026 06:17:22 +0800"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "US warns of ‘significant deterioration in China’s investment climate’",
+      "link": "https://www.aljazeera.com/economy/2026/11/30/us-warns-of-significant-deterioration-in-chinas-investment-climate?traffic_source=rss",
+      "date": "Mon, 30 Nov 2026 22:10:16 +0000"
+    },
+    {
+      "src": "BBC World",
+      "col": "#bb1919",
+      "text": "Estonia's border shutdown with Russia poses dilemma for families",
+      "link": "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&amp;at_campaign=rss",
+      "date": "Mon, 30 Nov 2026 22:03:24 GMT"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "Commentary: Singapore’s national cybersecurity framework can no longer overlook food",
+      "link": "https://www.channelnewsasia.com/commentary/supermarket-fridge-europe-cyberattack-singapore-food-security-6592366",
+      "date": "Tue, 01 Dec 2026 06:00:00 +0800"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "New Punggol football stadium could host SPL matches from 2027/28 season, become home ground for one club",
+      "link": "https://www.channelnewsasia.com/singapore/punggol-stadium-football-association-singapore-sports-6591911",
+      "date": "Tue, 01 Dec 2026 06:00:00 +0800"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "Commentary: America’s power is eroding, one bad decision at a time",
+      "link": "https://www.channelnewsasia.com/commentary/commentary-americas-power-eroding-one-bad-decision-time-6592441",
+      "date": "Tue, 01 Dec 2026 05:59:00 +0800"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "There’s more to these 9 new dive watches than water resistance",
+      "link": "https://www.channelnewsasia.com/obsessions/new-dive-watches-2026-6580841",
+      "date": "Tue, 01 Dec 2026 05:58:34 +0800"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "Commentary: Sustainability chiefs are out of fashion just as green action is needed",
+      "link": "https://www.channelnewsasia.com/commentary/chief-sustainability-officer-decline-retreat-climate-change-action-6592416",
+      "date": "Tue, 01 Dec 2026 05:58:00 +0800"
+    },
+    {
+      "src": "Foreign Policy",
+      "col": "#1a73e8",
+      "text": "The U.S. Can Work With Small Powers to Counter China",
+      "link": "https://foreignpolicy.com/2026/11/30/small-powers-china-cold-war-aid/",
+      "date": "Mon, 30 Nov 2026 21:53:42 +0000"
+    },
+    {
+      "src": "Foreign Policy",
+      "col": "#1a73e8",
+      "text": "Spain Lurches Right in Snap Elections",
+      "link": "https://foreignpolicy.com/2026/11/30/spain-election-results-pedro-sanchez-vox-feijoo-abascal-far-right/",
+      "date": "Mon, 30 Nov 2026 21:46:20 +0000"
+    },
+    {
+      "src": "France 24",
+      "col": "#ef4444",
+      "text": "German Chancellor Merz warns Ukraine against expanding the war with Russia",
+      "link": "https://www.france24.com/en/europe/20261130-german-chancellor-merz-warns-ukraine-against-expanding-the-war-with-russia",
+      "date": "Mon, 30 Nov 2026 21:39:44 GMT"
+    },
+    {
+      "src": "France 24",
+      "col": "#ef4444",
+      "text": "Ebola deaths in DR Congo top 6,000",
+      "link": "https://www.france24.com/en/ebola-deaths-in-dr-congo-top-6-000",
+      "date": "Mon, 30 Nov 2026 21:25:48 GMT"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "Nine nations sign charter for world’s first global defence bank",
+      "link": "https://www.aljazeera.com/news/2026/11/30/nine-nations-sign-charter-for-worlds-first-global-defence-bank?traffic_source=rss",
+      "date": "Mon, 30 Nov 2026 21:07:11 +0000"
+    },
+    {
+      "src": "France 24",
+      "col": "#ef4444",
+      "text": "Board of Peace officials brief Trump as Israel approves deployment of foreign peacekeepers to Gaza",
+      "link": "https://www.france24.com/en/middle-east/20261130-board-of-peace-officials-brief-trump-as-israel-approves-international-stabilisation-force-in-gaza",
+      "date": "Mon, 30 Nov 2026 20:59:57 GMT"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "Poland’s president blocks bid to ease restrictions on abortion",
+      "link": "https://www.aljazeera.com/news/2026/11/30/polands-president-blocks-bid-to-ease-restrictions-on-abortion?traffic_source=rss",
+      "date": "Mon, 30 Nov 2026 20:54:48 +0000"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "US judge rules pro-Palestinian scholar Badar Khan Suri can be deported",
+      "link": "https://www.aljazeera.com/news/2026/11/30/us-judge-rules-pro-palestinian-scholar-badar-khan-suri-can-be-deported?traffic_source=rss",
+      "date": "Mon, 30 Nov 2026 20:51:35 +0000"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "Kenyan conservationist arrested after search reveals guns, tusks and skins",
+      "link": "https://www.aljazeera.com/news/2026/11/30/kenyan-conservationist-arrested-after-search-reveals-guns-tusks-and-skins?traffic_source=rss",
+      "date": "Mon, 30 Nov 2026 20:38:40 +0000"
+    },
+    {
+      "src": "France 24",
+      "col": "#ef4444",
+      "text": "European far-right leaders cheer Spain's swing away from socialists",
+      "link": "https://www.france24.com/en/european-far-right-leaders-cheer-spain-s-swing-away-from-socialists",
+      "date": "Mon, 30 Nov 2026 20:35:23 GMT"
+    },
+    {
+      "src": "France 24",
+      "col": "#ef4444",
+      "text": "Spain after Sanchez: How far will Europe swing to the right?",
+      "link": "https://www.france24.com/en/tv-shows/the-debate/20261130-spain-after-sanchez-how-far-will-europe-swing-to-the-right",
+      "date": "Mon, 30 Nov 2026 20:34:42 GMT"
+    },
+    {
+      "src": "Foreign Policy",
+      "col": "#1a73e8",
+      "text": "Inside Ukraine’s Underground War",
+      "link": "https://foreignpolicy.com/2026/11/30/ukraine-war-operation-veles-tunnels-underground-pipelines/",
+      "date": "Mon, 30 Nov 2026 20:32:09 +0000"
+    },
+    {
+      "src": "BBC World",
+      "col": "#bb1919",
+      "text": "Rihanna speaks about 'terrifying' drive-by shooting at her home for first time",
+      "link": "https://www.bbc.co.uk/news/articles/cr0jxd6w5zevo?at_medium=RSS&amp;at_campaign=rss",
+      "date": "Mon, 30 Nov 2026 20:25:07 GMT"
+    },
+    {
+      "src": "France 24",
+      "col": "#ef4444",
+      "text": "French mother of five gets 16 years for role as Islamic State propagandist",
+      "link": "https://www.france24.com/en/french-mother-of-five-gets-16-years-for-role-as-islamic-state-propagandist",
+      "date": "Mon, 30 Nov 2026 19:57:09 GMT"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "Germany, Italy caution Ukraine on widening war after Libya, Baltic strikes",
+      "link": "https://www.aljazeera.com/news/2026/11/30/germany-italy-caution-ukraine-on-widening-war-after-libya-baltic-strikes?traffic_source=rss",
+      "date": "Mon, 30 Nov 2026 19:50:30 +0000"
+    },
+    {
+      "src": "France 24",
+      "col": "#ef4444",
+      "text": "Chile arrests 14 French athletes over geoglyph trespassing",
+      "link": "https://www.france24.com/en/chile-arrests-14-french-athletes-over-geoglyph-trespassing",
+      "date": "Mon, 30 Nov 2026 19:49:33 GMT"
+    },
+    {
+      "src": "France 24",
+      "col": "#ef4444",
+      "text": "Sarkozy 'not remorseful' after sentence upheld, UTA 772 victims' association president says",
+      "link": "https://www.france24.com/en/sarkozy-not-remorseful-after-sentence-upheld-uta-772-victims-association-president-says",
+      "date": "Mon, 30 Nov 2026 19:46:30 GMT"
+    },
+    {
+      "src": "BBC World",
+      "col": "#bb1919",
+      "text": "Lebanon arrests Syrian ex-general wanted in connection with chemical weapons attacks",
+      "link": "https://www.bbc.co.uk/news/articles/cmly74nvjglzo?at_medium=RSS&amp;at_campaign=rss",
+      "date": "Mon, 30 Nov 2026 19:37:09 GMT"
+    },
+    {
+      "src": "BBC World",
+      "col": "#bb1919",
+      "text": "What Spain's election means for Europe",
+      "link": "https://www.bbc.co.uk/news/articles/c9kgmz28x484o?at_medium=RSS&amp;at_campaign=rss",
+      "date": "Mon, 30 Nov 2026 19:23:04 GMT"
+    },
+    {
+      "src": "Foreign Policy",
+      "col": "#1a73e8",
+      "text": "The Inevitability of (Worrying Way Too Much About) American Decline",
+      "link": "https://foreignpolicy.com/2026/11/30/america-decline-geopolitics-power-nixon-bush-clinton/",
+      "date": "Mon, 30 Nov 2026 18:42:17 +0000"
+    },
+    {
+      "src": "BBC World",
+      "col": "#bb1919",
+      "text": "New Israeli government is opportunity for reset, Unrwa chief tells BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cm2l5pxvw0xlo?at_medium=RSS&amp;at_campaign=rss",
+      "date": "Mon, 30 Nov 2026 18:41:40 GMT"
+    },
+    {
+      "src": "Foreign Policy",
+      "col": "#1a73e8",
+      "text": "Spain’s Rightward Turn Will Mean a Very Different Foreign Policy",
+      "link": "https://foreignpolicy.com/2026/11/30/spain-election-right-wing-vox-abascal-feijoo/",
+      "date": "Mon, 30 Nov 2026 18:20:08 +0000"
+    },
+    {
+      "src": "BBC World",
+      "col": "#bb1919",
+      "text": "Ex-president Duterte pleads not guilty as his crimes against humanity trial opens",
+      "link": "https://www.bbc.co.uk/news/articles/ckjre0jn2y9zo?at_medium=RSS&amp;at_campaign=rss",
+      "date": "Mon, 30 Nov 2026 17:12:42 GMT"
+    },
+    {
+      "src": "BBC World",
+      "col": "#bb1919",
+      "text": "Spain's right wing seeks coalition as PM resigns as party leader over election loss",
+      "link": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&amp;at_campaign=rss",
+      "date": "Mon, 30 Nov 2026 15:46:43 GMT"
+    },
+    {
+      "src": "BBC World",
+      "col": "#bb1919",
+      "text": "Court rejects Sarkozy appeal in Libya campaign financing case",
+      "link": "https://www.bbc.co.uk/news/articles/cmp3vxqnk3p4o?at_medium=RSS&amp;at_campaign=rss",
+      "date": "Mon, 30 Nov 2026 15:42:06 GMT"
+    },
+    {
+      "src": "Foreign Policy",
+      "col": "#1a73e8",
+      "text": "The Kremlin Counts Its Dead—and Budgets for More",
+      "link": "https://foreignpolicy.com/2026/11/30/russia-ukraine-war-putin-deaths-casualties-budget-defense-spending/",
+      "date": "Mon, 30 Nov 2026 15:13:26 +0000"
+    },
+    {
+      "src": "RFI",
+      "col": "#8b5cf6",
+      "text": "Bulgaria opens attempted murder probe over France football violence: prosecutors",
+      "link": "https://www.rfi.fr/en/international/20261130-bulgaria-opens-attempted-murder-probe-over-france-football-violence-prosecutors",
+      "date": "Mon, 30 Nov 2026 15:12:46 GMT"
+    },
+    {
+      "src": "Sky News",
+      "col": "#06b6d4",
+      "text": "France&apos;s ex-president Sarkozy loses appeal over jail term for Libya conspiracy",
+      "link": "https://news.sky.com/story/frances-ex-president-nicolas-sarkozy-loses-appeal-over-jail-term-for-libya-conspiracy-13618421",
+      "date": "Mon, 30 Nov 2026 15:01:00 +0000"
+    },
+    {
+      "src": "UN News",
+      "col": "#3b82f6",
+      "text": "World News in Brief: Türk condemns Myanmar airstrikes, Ebola deaths top 6,000 in DR Congo, deadly school blast in Afghanistan",
+      "link": "https://news.un.org/feed/view/en/story/2026/11/1168905",
+      "date": "Mon, 30 Nov 2026 12:00:00 +0000"
+    },
+    {
+      "src": "UN News",
+      "col": "#3b82f6",
+      "text": "Access is key to ending AIDS, UN warns, in call to action",
+      "link": "https://news.un.org/feed/view/en/story/2026/11/1168904",
+      "date": "Mon, 30 Nov 2026 12:00:00 +0000"
+    },
+    {
+      "src": "UN News",
+      "col": "#3b82f6",
+      "text": "‘Nuclear weapons do not make us safer’: Ban treaty holds first review amid rising risks",
+      "link": "https://news.un.org/feed/view/en/story/2026/11/1168903",
+      "date": "Mon, 30 Nov 2026 12:00:00 +0000"
+    },
+    {
+      "src": "UN News",
+      "col": "#3b82f6",
+      "text": "Digital tools fuel a new era of human trafficking, UN report reveals",
+      "link": "https://news.un.org/feed/view/en/story/2026/11/1168900",
+      "date": "Mon, 30 Nov 2026 12:00:00 +0000"
+    },
+    {
+      "src": "UN News",
+      "col": "#3b82f6",
+      "text": "Security Council LIVE: First foreign troops cleared for Gaza as peace plan hangs in the balance",
+      "link": "https://news.un.org/feed/view/en/story/2026/11/1168899",
+      "date": "Mon, 30 Nov 2026 12:00:00 +0000"
+    },
+    {
+      "src": "UN News",
+      "col": "#3b82f6",
+      "text": "Yemen: WFP scales up emergency aid as conflict fuels hunger and displacement",
+      "link": "https://news.un.org/feed/view/en/story/2026/11/1168898",
+      "date": "Mon, 30 Nov 2026 12:00:00 +0000"
+    },
+    {
+      "src": "UN News",
+      "col": "#3b82f6",
+      "text": "Ukraine: Thousands of homes at risk of confiscation in occupied regions",
+      "link": "https://news.un.org/feed/view/en/story/2026/11/1168897",
+      "date": "Mon, 30 Nov 2026 12:00:00 +0000"
+    },
+    {
+      "src": "RFI",
+      "col": "#8b5cf6",
+      "text": "French runners await fate after giant faux pas at Chilean archaeological site",
+      "link": "https://www.rfi.fr/en/international/20261130-french-runners-await-fate-after-giant-faux-pas-at-chilean-archaeological-site",
+      "date": "Mon, 30 Nov 2026 11:39:45 GMT"
+    },
+    {
+      "src": "RFI",
+      "col": "#8b5cf6",
+      "text": "Iraq hands life terms to seven more French nationals over IS membership",
+      "link": "https://www.rfi.fr/en/international/20261130-iraq-hands-life-terms-to-seven-more-french-nationals-over-is-membership",
+      "date": "Mon, 30 Nov 2026 11:30:09 GMT"
+    },
+    {
+      "src": "Sky News",
+      "col": "#06b6d4",
+      "text": "Ex-Philippines president pleads not guilty to crimes against humanity",
+      "link": "https://news.sky.com/story/former-philippines-president-pleads-not-guilty-to-crimes-against-humanity-13618300",
+      "date": "Mon, 30 Nov 2026 10:02:00 +0000"
     },
     {
       "src": "RFI",
@@ -31,200 +360,11 @@
       "date": "Mon, 30 Nov 2026 08:43:18 GMT"
     },
     {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "Nvidia-backed UK quantum start-up Riverlane valued at $1.2 billion after fund raising",
-      "link": "https://www.channelnewsasia.com/business/nvidia-backed-uk-quantum-start-up-riverlane-valued-12-billion-after-fund-raising-6592356",
-      "date": "Mon, 30 Nov 2026 16:38:55 +0800"
-    },
-    {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "Former Phua Chu Kang actors Lim Kay Siu and Neo Swee Lin fined over public assembly",
-      "link": "https://www.channelnewsasia.com/singapore/lim-kay-siu-neo-swee-lin-anti-death-penalty-public-assembly-6592181",
-      "date": "Mon, 30 Nov 2026 16:23:00 +0800"
-    },
-    {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "Duterte victims who run Philippine cafe hope for justice",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/30/duterte-victims-who-run-philippine-cafe-hope-for-justice?traffic_source=rss",
-      "date": "Mon, 30 Nov 2026 08:07:58 +0000"
-    },
-    {
-      "src": "BBC World",
-      "col": "#bb1919",
-      "text": "Brazil legend Neymar passes 500 career goals",
-      "link": "https://www.bbc.co.uk/sport/football/articles/ckge35g3945yo?at_medium=RSS&amp;at_campaign=rss",
-      "date": "Mon, 30 Nov 2026 08:07:46 GMT"
-    },
-    {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "Amazon&#039;s AWS adds tools to Quick productivity software to rival Google, Microsoft",
-      "link": "https://www.channelnewsasia.com/business/amazons-aws-adds-tools-quick-productivity-software-rival-google-microsoft-6592306",
-      "date": "Mon, 30 Nov 2026 16:05:19 +0800"
-    },
-    {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "From injury setbacks to Davis Cup hero, Musetti ends year on a high",
-      "link": "https://www.channelnewsasia.com/sport/injury-setbacks-davis-cup-hero-musetti-ends-year-high-6592286",
-      "date": "Mon, 30 Nov 2026 15:56:22 +0800"
-    },
-    {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "Pakistan’s first astronaut returns to Earth after historic space mission",
-      "link": "https://www.aljazeera.com/news/2026/11/30/pakistans-first-astronaut-returns-to-earth-after-historic-space-mission?traffic_source=rss",
-      "date": "Mon, 30 Nov 2026 07:51:28 +0000"
-    },
-    {
-      "src": "France 24",
-      "col": "#ef4444",
-      "text": "Rugby: France beat South Africa to win inaugural Nations Championship",
-      "link": "https://www.france24.com/en/tv-shows/sports/20261130-rugby-france-beat-south-africa-win-inaugural-nations-championship",
-      "date": "Mon, 30 Nov 2026 07:35:39 GMT"
-    },
-    {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "Musetti guides Italy past Alcaraz’s Spain to fourth straight Davis Cup win",
-      "link": "https://www.aljazeera.com/sports/2026/11/30/musetti-guides-italy-past-alcarazs-spain-to-fourth-straight-davis-cup-win?traffic_source=rss",
-      "date": "Mon, 30 Nov 2026 07:25:09 +0000"
-    },
-    {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "Bus carrying students and school staff crashes in Myanmar ravine, killing 24 people",
-      "link": "https://www.channelnewsasia.com/asia/myanmar-bus-crash-student-school-staff-ravine-killed-6592191",
-      "date": "Mon, 30 Nov 2026 15:24:23 +0800"
-    },
-    {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "Malaysia&#039;s stock exchange targeting around $700 billion in total equity market cap by 2030",
-      "link": "https://www.channelnewsasia.com/business/malaysias-stock-exchange-targeting-around-700-billion-in-total-equity-market-cap-2030-6592241",
-      "date": "Mon, 30 Nov 2026 15:19:51 +0800"
-    },
-    {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "Indonesia’s Prabowo claims former police chief wanted to ‘kill’ him",
-      "link": "https://www.aljazeera.com/news/2026/11/30/indonesias-prabowo-claims-former-police-chief-wanted-to-kill-him?traffic_source=rss",
-      "date": "Mon, 30 Nov 2026 07:19:10 +0000"
-    },
-    {
-      "src": "BBC World",
-      "col": "#bb1919",
-      "text": "Kim Jong Un to visit China, says state media",
-      "link": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&amp;at_campaign=rss",
-      "date": "Mon, 30 Nov 2026 06:37:43 GMT"
-    },
-    {
-      "src": "BBC World",
-      "col": "#bb1919",
-      "text": "Chile arrests 14 French athletes for allegedly desecrating archaeological site",
-      "link": "https://www.bbc.co.uk/news/articles/cwe9kdjzex99o?at_medium=RSS&amp;at_campaign=rss",
-      "date": "Mon, 30 Nov 2026 06:29:34 GMT"
-    },
-    {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "Bangladesh must not let political violence take over",
-      "link": "https://www.aljazeera.com/opinions/2026/11/30/bangladesh-must-not-let-political-violence-take-over?traffic_source=rss",
-      "date": "Mon, 30 Nov 2026 06:21:23 +0000"
-    },
-    {
-      "src": "BBC World",
-      "col": "#bb1919",
-      "text": "Spain's far right eyeing role in power for first time in 51 years",
-      "link": "https://www.bbc.co.uk/news/videos/c65y190jx9gqo?at_medium=RSS&amp;at_campaign=rss",
-      "date": "Mon, 30 Nov 2026 06:03:19 GMT"
-    },
-    {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "Spain election exposes deep divisions over Sanchez’s legacy",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/30/spain-election-exposes-deep-divisions-over-sanchezs-legacy?traffic_source=rss",
-      "date": "Mon, 30 Nov 2026 05:47:11 +0000"
-    },
-    {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "Running out of road: The rise and fall of Spain’s Pedro Sanchez",
-      "link": "https://www.aljazeera.com/news/2026/11/30/running-out-of-road-the-rise-and-fall-of-spains-pedro-sanchez?traffic_source=rss",
-      "date": "Mon, 30 Nov 2026 05:42:53 +0000"
-    },
-    {
       "src": "Foreign Policy",
       "col": "#1a73e8",
       "text": "Is Jon Ossoff Following in JFK’s Footsteps?",
-      "link": "https://foreignpolicy.com/2026/11/30/jfk-midterms-jon-ossoff/",
+      "link": "https://foreignpolicy.com/2026/11/30/jfk-midterms-jon-ossoff-president-elections/",
       "date": "Mon, 30 Nov 2026 05:01:03 +0000"
-    },
-    {
-      "src": "France 24",
-      "col": "#ef4444",
-      "text": "Ebola death toll tops 6,000 in DR Congo’s worst outbreak on record",
-      "link": "https://www.france24.com/en/africa/20261130-ebola-death-toll-tops-6-000-dr-congo-worst-outbreak",
-      "date": "Mon, 30 Nov 2026 03:51:47 GMT"
-    },
-    {
-      "src": "France 24",
-      "col": "#ef4444",
-      "text": "Estonia to shut border with Russia over alleged sabotage plot",
-      "link": "https://www.france24.com/en/europe/20261130-estonia-border-russia-alleged-sabotage-plot",
-      "date": "Mon, 30 Nov 2026 03:36:43 GMT"
-    },
-    {
-      "src": "France 24",
-      "col": "#ef4444",
-      "text": "Ex-Philippines president Duterte faces blockbuster ICC trial for crimes against humanity",
-      "link": "https://www.france24.com/en/asia-pacific/20261130-ex-philippines-leader-duterte-faces-blockbuster-icc-trial-for-crimes-against-humanity",
-      "date": "Mon, 30 Nov 2026 03:09:22 GMT"
-    },
-    {
-      "src": "France 24",
-      "col": "#ef4444",
-      "text": "Paris court to rule on Sarkozy’s appeal in Libyan campaign funding case",
-      "link": "https://www.france24.com/en/france/20261130-paris-court-nicolas-sarkozy-appeal-libyan-campaign-funding-case",
-      "date": "Mon, 30 Nov 2026 02:38:26 GMT"
-    },
-    {
-      "src": "France 24",
-      "col": "#ef4444",
-      "text": "North Korea’s Kim to meet with Xi on first official state visit to China",
-      "link": "https://www.france24.com/en/asia-pacific/20261130-north-korea-leader-kim-jong-un-china",
-      "date": "Mon, 30 Nov 2026 02:28:04 GMT"
-    },
-    {
-      "src": "France 24",
-      "col": "#ef4444",
-      "text": "Spain’s right hails ‘sweeping change’ as Sanchez’s eight-year rule ends",
-      "link": "https://www.france24.com/en/europe/20261130-spain-snap-election-right-wing-win-pedro-sanchez",
-      "date": "Mon, 30 Nov 2026 02:13:04 GMT"
-    },
-    {
-      "src": "France 24",
-      "col": "#ef4444",
-      "text": "Live: Saudi-led coalition, Houthis trade strikes after evacuation warnings",
-      "link": "https://www.france24.com/en/middle-east/20261130-live-israel-gaza-access-international-stabilisation-force",
-      "date": "Mon, 30 Nov 2026 01:34:53 GMT"
-    },
-    {
-      "src": "BBC World",
-      "col": "#bb1919",
-      "text": "Musetti leads Italy to fourth straight Davis Cup",
-      "link": "https://www.bbc.co.uk/sport/tennis/articles/c6174941dke1o?at_medium=RSS&amp;at_campaign=rss",
-      "date": "Sun, 29 Nov 2026 23:53:23 GMT"
-    },
-    {
-      "src": "BBC World",
-      "col": "#bb1919",
-      "text": "Harry Styles fan injured after falling from balcony at concert",
-      "link": "https://www.bbc.co.uk/news/articles/c6174pld80rko?at_medium=RSS&amp;at_campaign=rss",
-      "date": "Sun, 29 Nov 2026 21:00:57 GMT"
     },
     {
       "src": "Sky News",
@@ -232,20 +372,6 @@
       "text": "SpaceX rejects report Starlink was used by Iran against US forces",
       "link": "https://news.sky.com/story/spacex-rejects-report-starlink-was-used-by-iran-against-us-forces-13618113",
       "date": "Sun, 29 Nov 2026 18:09:00 +0000"
-    },
-    {
-      "src": "BBC World",
-      "col": "#bb1919",
-      "text": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
-      "link": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&amp;at_campaign=rss",
-      "date": "Sun, 29 Nov 2026 17:36:28 GMT"
-    },
-    {
-      "src": "BBC World",
-      "col": "#bb1919",
-      "text": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
-      "link": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&amp;at_campaign=rss",
-      "date": "Sun, 29 Nov 2026 14:47:03 GMT"
     },
     {
       "src": "RFI",
@@ -257,15 +383,8 @@
     {
       "src": "UN News",
       "col": "#3b82f6",
-      "text": "UN relief chief ‘outraged’ by killing of two MSF workers in Gaza clinic strike",
-      "link": "https://news.un.org/feed/view/en/story/2026/11/1168896",
-      "date": "Sun, 29 Nov 2026 12:00:00 +0000"
-    },
-    {
-      "src": "UN News",
-      "col": "#3b82f6",
-      "text": "From Baltimore to Tajikistan: How a young innovator is taking on the global water crisis",
-      "link": "https://news.un.org/feed/view/en/story/2026/11/1168892",
+      "text": "Every drop counts: Why the world is gathering in Abu Dhabi to talk about water",
+      "link": "https://news.un.org/feed/view/en/story/2026/11/1168890",
       "date": "Sun, 29 Nov 2026 12:00:00 +0000"
     },
     {
@@ -304,46 +423,11 @@
       "date": "Sat, 28 Nov 2026 13:19:04 GMT"
     },
     {
-      "src": "UN News",
-      "col": "#3b82f6",
-      "text": "Tribunal rejects Argentina’s bid to halt oil drilling off Falkland Islands (Malvinas)",
-      "link": "https://news.un.org/feed/view/en/story/2026/11/1168895",
-      "date": "Sat, 28 Nov 2026 12:00:00 +0000"
-    },
-    {
-      "src": "UN News",
-      "col": "#3b82f6",
-      "text": "Swimming the Strait of Hormuz: Lewis Pugh on war’s overlooked environmental toll",
-      "link": "https://news.un.org/feed/view/en/story/2026/11/1168881",
-      "date": "Sat, 28 Nov 2026 12:00:00 +0000"
-    },
-    {
-      "src": "RFI",
-      "col": "#8b5cf6",
-      "text": "Medical charity condemns Israeli strike that killed 2 of its staff in Gaza",
-      "link": "https://www.rfi.fr/en/international/20261128-israeli-strike-killed-two-staff-outside-gaza-clinic-medical-charity-msf-says",
-      "date": "Sat, 28 Nov 2026 10:44:24 GMT"
-    },
-    {
       "src": "Sky News",
       "col": "#06b6d4",
       "text": "Italy issues warning to Zelenskyy after Ukrainian attack on Russian ships in Libya",
       "link": "https://news.sky.com/story/keep-russia-ukraine-war-out-of-the-mediterranean-italys-giorgia-meloni-tells-volodymyr-zelenskyy-13617434",
       "date": "Sat, 28 Nov 2026 10:01:00 +0000"
-    },
-    {
-      "src": "RFI",
-      "col": "#8b5cf6",
-      "text": "Turkey pushes for Black Sea shipping deal as UN warns global food crisis looms",
-      "link": "https://www.rfi.fr/en/podcasts/international-report/20261128-turkey-pushes-for-black-sea-shipping-deal-as-un-warns-global-food-crisis-looms",
-      "date": "Sat, 28 Nov 2026 09:19:50 GMT"
-    },
-    {
-      "src": "RFI",
-      "col": "#8b5cf6",
-      "text": "Deal or no deal? UK and EU haggle over university tuition fees",
-      "link": "https://www.rfi.fr/en/international/20261128-deal-or-no-deal-uk-and-eu-haggle-over-tuition-fees",
-      "date": "Sat, 28 Nov 2026 06:23:31 GMT"
     },
     {
       "src": "Sky News",
@@ -358,76 +442,6 @@
       "text": "Big Tech Has Undermined Democracy. Here’s How to Reverse the Trend.",
       "link": "https://foreignpolicy.com/2026/11/27/big-tech-ai-democracy-erosion-public-trust-institutions-donald-trump/",
       "date": "Fri, 27 Nov 2026 13:00:57 +0000"
-    },
-    {
-      "src": "Foreign Policy",
-      "col": "#1a73e8",
-      "text": "FP’s Holiday Book List",
-      "link": "https://foreignpolicy.com/2026/11/27/holiday-reading-list-international-book-recommendations-fiction-nonfiction-2/",
-      "date": "Fri, 27 Nov 2026 13:00:14 +0000"
-    },
-    {
-      "src": "UN News",
-      "col": "#3b82f6",
-      "text": "Measles deaths hit historic low, but US, Mexico and Bolivia lose elimination status",
-      "link": "https://news.un.org/feed/view/en/story/2026/11/1168894",
-      "date": "Fri, 27 Nov 2026 12:00:00 +0000"
-    },
-    {
-      "src": "UN News",
-      "col": "#3b82f6",
-      "text": "World News in Brief: UN chief condemns Kuwait drone attacks, hunger hotspots, Kordofan displacement, Albanese denied Costa Rica entry",
-      "link": "https://news.un.org/feed/view/en/story/2026/11/1168893",
-      "date": "Fri, 27 Nov 2026 12:00:00 +0000"
-    },
-    {
-      "src": "UN News",
-      "col": "#3b82f6",
-      "text": "16 Days of Activism: UNHCR warns over deep funding cuts to vital protection work",
-      "link": "https://news.un.org/feed/view/en/story/2026/11/1168888",
-      "date": "Fri, 27 Nov 2026 12:00:00 +0000"
-    },
-    {
-      "src": "UN News",
-      "col": "#3b82f6",
-      "text": "Putting survivors at the centre of gender-based violence services",
-      "link": "https://news.un.org/feed/view/en/story/2026/11/1168885",
-      "date": "Fri, 27 Nov 2026 12:00:00 +0000"
-    },
-    {
-      "src": "Foreign Policy",
-      "col": "#1a73e8",
-      "text": "Latin America’s ‘Orange Wave’ Is Not Spurning China",
-      "link": "https://foreignpolicy.com/2026/11/27/latin-america-trump-china-right-wing-economics-orange-wave/",
-      "date": "Fri, 27 Nov 2026 11:00:22 +0000"
-    },
-    {
-      "src": "Foreign Policy",
-      "col": "#1a73e8",
-      "text": "The Top 10 Reasons to Be Thankful in 2026",
-      "link": "https://foreignpolicy.com/2026/11/26/thanksgiving-trump-thankful-list/",
-      "date": "Thu, 26 Nov 2026 15:02:44 +0000"
-    },
-    {
-      "src": "Foreign Policy",
-      "col": "#1a73e8",
-      "text": "The Chaos Theory of International Relations",
-      "link": "https://foreignpolicy.com/2026/11/26/the-chaos-theory-of-international-relations/",
-      "date": "Thu, 26 Nov 2026 14:00:11 +0000"
-    },
-    {
-      "src": "Foreign Policy",
-      "col": "#1a73e8",
-      "text": "Europe’s Economic Sovereignty Is All Talk and Little Action",
-      "link": "https://foreignpolicy.com/2026/11/26/eu-europe-economic-security-sovereignty-derisking-decoupling-dependence-united-states-china/",
-      "date": "Thu, 26 Nov 2026 12:33:15 +0000"
-    },
-    {
-      "src": "Foreign Policy",
-      "col": "#1a73e8",
-      "text": "Pedro Sánchez’s Big Bet",
-      "link": "https://foreignpolicy.com/2026/11/26/spain-election-housing-crisis-sanchez-feijoo/",
-      "date": "Thu, 26 Nov 2026 11:00:29 +0000"
     }
   ]
 }
