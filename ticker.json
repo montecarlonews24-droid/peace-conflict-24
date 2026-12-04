@@ -1,62 +1,272 @@
 {
-  "updated": "2026-12-04T07:26:31.311Z",
-  "count": 61,
+  "updated": "2026-12-04T16:11:04.906Z",
+  "count": 63,
   "items": [
     {
       "src": "BBC World",
       "col": "#bb1919",
-      "text": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-      "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&amp;at_campaign=rss",
-      "date": "Fri, 04 Dec 2026 07:16:32 GMT"
+      "text": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+      "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&amp;at_campaign=rss",
+      "date": "Fri, 04 Dec 2026 16:09:39 GMT"
     },
     {
-      "src": "BBC World",
-      "col": "#bb1919",
-      "text": "US 'concerned' by reported plans to extend BBC licence fee to streaming platforms",
-      "link": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&amp;at_campaign=rss",
-      "date": "Fri, 04 Dec 2026 07:12:22 GMT"
-    },
-    {
-      "src": "France 24",
-      "col": "#ef4444",
-      "text": "PSG travel to Toulouse in pursuit of 10th consecutive Ligue 1 win",
-      "link": "https://www.france24.com/en/tv-shows/sports/20261204-psg-travel-to-toulouse-in-pursuit-of-10th-consecutive-ligue-1-winay",
-      "date": "Fri, 04 Dec 2026 07:06:11 GMT"
+      "src": "RFI",
+      "col": "#8b5cf6",
+      "text": "Le Pen and Meloni to meet in Rome despite a ‘dividing line’ over Russia",
+      "link": "https://www.rfi.fr/en/international/20261204-le-pen-and-meloni-to-meet-in-rome-despite-a-dividing-line-over-russia",
+      "date": "Fri, 04 Dec 2026 16:00:14 GMT"
     },
     {
       "src": "CNA",
       "col": "#84cc16",
-      "text": "Nepal makes first DNA matches of August flood victims",
-      "link": "https://www.channelnewsasia.com/asia/nepal-flood-dna-matches-victims-6604441",
-      "date": "Fri, 04 Dec 2026 14:52:38 +0800"
+      "text": "New York Times to shut down APIs to protect content from unauthorized use",
+      "link": "https://www.channelnewsasia.com/business/new-york-times-shut-down-apis-protect-content-unauthorized-use-6605626",
+      "date": "Fri, 04 Dec 2026 23:49:09 +0800"
     },
     {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "Israeli settlers want to rid the Holy Land of Christians",
-      "link": "https://www.aljazeera.com/opinions/2026/12/4/israeli-settlers-want-to-rid-the-holy-land-of-christians?traffic_source=rss",
-      "date": "Fri, 04 Dec 2026 06:48:59 +0000"
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "Singapore, Malaysia should build on &#039;close and enduring&#039; ties amid global uncertainty: PM Wong",
+      "link": "https://www.channelnewsasia.com/singapore/pm-wong-anwar-ipoh-singapore-malaysia-retreat-6605516",
+      "date": "Fri, 04 Dec 2026 23:46:08 +0800"
     },
     {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "The Gambia’s Barrow seeks re-election on a broken promise",
-      "link": "https://www.aljazeera.com/opinions/2026/12/4/the-gambias-barrow-seeks-re-election-on-a-broken-promise?traffic_source=rss",
-      "date": "Fri, 04 Dec 2026 06:47:39 +0000"
+      "src": "BBC World",
+      "col": "#bb1919",
+      "text": "Five killed in explosion at Russian nuclear centre, officials say",
+      "link": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&amp;at_campaign=rss",
+      "date": "Fri, 04 Dec 2026 15:41:38 GMT"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "Estevao getting closer to starting berth, says Chelsea boss Alonso",
+      "link": "https://www.channelnewsasia.com/sport/estevao-getting-closer-starting-berth-says-chelsea-boss-alonso-6605606",
+      "date": "Fri, 04 Dec 2026 23:38:39 +0800"
     },
     {
       "src": "France 24",
       "col": "#ef4444",
-      "text": "Live: Russia hits power substations around Kyiv and Dnipro in overnight strikes",
-      "link": "https://www.france24.com/en/europe/20261204-live-russia-hits-power-substations-around-kyiv-and-dnipro-in-overnight-strikes",
-      "date": "Fri, 04 Dec 2026 06:37:57 GMT"
+      "text": "Netflix's first-ever Pakistani TV series becomes political flashpoint",
+      "link": "https://www.france24.com/en/tv-shows/access-asia/20261204-netflix-s-first-ever-pakistani-tv-series-becomes-political-flashpoint",
+      "date": "Fri, 04 Dec 2026 15:38:13 GMT"
+    },
+    {
+      "src": "France 24",
+      "col": "#ef4444",
+      "text": "Shooting down Russian drones and missiles: Poland threatens intervention in Ukrainian airspace",
+      "link": "https://www.france24.com/en/europe/20261204-shooting-down-russian-drones-and-missiles-poland-threatens-intervention-in-ukrainian-airspace",
+      "date": "Fri, 04 Dec 2026 15:32:16 GMT"
     },
     {
       "src": "Al Jazeera",
       "col": "#f59e0b",
-      "text": "Quail farming becoming a lifeline for families in Gaza Strip",
-      "link": "https://www.aljazeera.com/news/2026/12/4/quail-farming-grows-as-lifeline-for-families-in-gaza-strip?traffic_source=rss",
-      "date": "Fri, 04 Dec 2026 06:14:51 +0000"
+      "text": "‘Human zoos’: How France took 134 years to return Indigenous people",
+      "link": "https://www.aljazeera.com/news/2026/12/4/human-zoos-how-france-took-134-years-to-return-indigenous-people?traffic_source=rss",
+      "date": "Fri, 04 Dec 2026 15:30:58 +0000"
+    },
+    {
+      "src": "France 24",
+      "col": "#ef4444",
+      "text": "France returns remains of indigenous South Americans who died in 'human zoo'",
+      "link": "https://www.france24.com/en/video/20261204-france-returns-remains-of-indigenous-south-americans-who-died-in-human-zoo",
+      "date": "Fri, 04 Dec 2026 15:30:36 GMT"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "US job market shrinks as economy loses 6,000 jobs",
+      "link": "https://www.aljazeera.com/economy/2026/12/4/us-job-market-shrinks-as-economy-loses-6000-jobs?traffic_source=rss",
+      "date": "Fri, 04 Dec 2026 15:30:01 +0000"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "EU antitrust chief Ribera backs digital tax on Big Tech, calls it &#039;peanuts&#039;",
+      "link": "https://www.channelnewsasia.com/business/eu-antitrust-chief-ribera-backs-digital-tax-big-tech-calls-it-peanuts-6605571",
+      "date": "Fri, 04 Dec 2026 23:28:09 +0800"
+    },
+    {
+      "src": "France 24",
+      "col": "#ef4444",
+      "text": "Anger in Morocco as UNESCO adds Algeria's zellige to heritage list",
+      "link": "https://www.france24.com/en/video/20261204-anger-in-morocco-as-unesco-adds-algeria-s-zellige-to-heritage-list",
+      "date": "Fri, 04 Dec 2026 15:27:05 GMT"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "Every game is must-win for Manchester United, says Pochettino",
+      "link": "https://www.channelnewsasia.com/sport/every-game-must-win-manchester-united-says-pochettino-6605541",
+      "date": "Fri, 04 Dec 2026 23:21:15 +0800"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "Coetze reclaims 50m backstroke world record as US freestyle teams dominate in Beijing",
+      "link": "https://www.channelnewsasia.com/sport/coetze-reclaims-50m-backstroke-world-record-us-freestyle-teams-dominate-in-beijing-6605531",
+      "date": "Fri, 04 Dec 2026 23:17:12 +0800"
+    },
+    {
+      "src": "France 24",
+      "col": "#ef4444",
+      "text": "World's largest sculpture of the sun finds home in London university",
+      "link": "https://www.france24.com/en/video/20261204-world-s-largest-sculpture-of-the-sun-finds-home-in-london-university",
+      "date": "Fri, 04 Dec 2026 15:14:05 GMT"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "Nationalist protesters in Myanmar rally against UN court’s genocide ruling",
+      "link": "https://www.aljazeera.com/news/2026/12/4/nationalist-protesters-in-myanmar-rally-against-un-courts-genocide-ruling?traffic_source=rss",
+      "date": "Fri, 04 Dec 2026 15:11:15 +0000"
+    },
+    {
+      "src": "France 24",
+      "col": "#ef4444",
+      "text": "Why is Russia digging in over 'fake' Burnham-Macron call transcript?",
+      "link": "https://www.france24.com/en/video/20261204-why-is-russia-digging-in-over-fake-burnham-macron-call-transcript",
+      "date": "Fri, 04 Dec 2026 15:10:59 GMT"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "Arsenal&#039;s wobble gives revived Spurs derby belief",
+      "link": "https://www.channelnewsasia.com/sport/arsenals-wobble-gives-revived-spurs-derby-belief-6605496",
+      "date": "Fri, 04 Dec 2026 23:03:06 +0800"
+    },
+    {
+      "src": "France 24",
+      "col": "#ef4444",
+      "text": "French local official 'worried' a racist terror attack could happen in his city",
+      "link": "https://www.france24.com/en/french-local-official-worried-a-racist-terror-attack-could-happen-in-his-city",
+      "date": "Fri, 04 Dec 2026 15:00:49 GMT"
+    },
+    {
+      "src": "Sky News",
+      "col": "#06b6d4",
+      "text": "Three men arrested in UK as part of major international people smuggling investigation",
+      "link": "https://news.sky.com/story/three-iraqi-nationals-arrested-in-uk-as-part-of-major-international-people-smuggling-investigation-13619980",
+      "date": "Fri, 04 Dec 2026 15:00:00 +0000"
+    },
+    {
+      "src": "BBC World",
+      "col": "#bb1919",
+      "text": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
+      "link": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&amp;at_campaign=rss",
+      "date": "Fri, 04 Dec 2026 14:59:42 GMT"
+    },
+    {
+      "src": "France 24",
+      "col": "#ef4444",
+      "text": "Romania's 20 years in the EU: An unfinished European journey (part 2)",
+      "link": "https://www.france24.com/en/tv-shows/europe-rendezvous/20261204-romania-s-20-years-in-the-eu-an-unfinished-european-journey-part-2",
+      "date": "Fri, 04 Dec 2026 14:57:46 GMT"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "India replace Iyer with KL Rahul as ODI vice-captain",
+      "link": "https://www.channelnewsasia.com/sport/india-replace-iyer-kl-rahul-odi-vice-captain-6605456",
+      "date": "Fri, 04 Dec 2026 22:40:11 +0800"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "US-backed ‘peacekeeping force’ to enter Gaza: What are the risks?",
+      "link": "https://www.aljazeera.com/news/2026/12/4/us-backed-peacekeeping-force-to-enter-gaza-what-are-the-risks?traffic_source=rss",
+      "date": "Fri, 04 Dec 2026 14:06:02 +0000"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "UK, France ambassadors summoned by Russia after ‘fake’ call",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/uk-france-ambassadors-summoned-by-russia-after-fake-call?traffic_source=rss",
+      "date": "Fri, 04 Dec 2026 13:40:23 +0000"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "Russia lost 68,000 soldiers in November to gain 20sq km of Ukraine",
+      "link": "https://www.aljazeera.com/news/2026/12/4/russia-lost-68000-soldiers-in-november-to-gain-20sq-km-of-ukraine?traffic_source=rss",
+      "date": "Fri, 04 Dec 2026 13:32:28 +0000"
+    },
+    {
+      "src": "BBC World",
+      "col": "#bb1919",
+      "text": "Wall Street to launch all-night share trading",
+      "link": "https://www.bbc.co.uk/news/articles/c94gnlype6g8o?at_medium=RSS&amp;at_campaign=rss",
+      "date": "Fri, 04 Dec 2026 13:26:00 GMT"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "Tech giants sound alarm over encryption tech: What you need to know",
+      "link": "https://www.aljazeera.com/news/2026/12/4/tech-giants-sound-alarm-over-encryption-tech-what-you-need-to-know?traffic_source=rss",
+      "date": "Fri, 04 Dec 2026 13:23:17 +0000"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "Huge crowd answers Shia scholar Sadr’s call to pray for reform in Baghdad",
+      "link": "https://www.aljazeera.com/news/2026/12/4/huge-crowd-answers-leader-sadrs-call-to-pray-for-reform-in-baghdad?traffic_source=rss",
+      "date": "Fri, 04 Dec 2026 13:05:17 +0000"
+    },
+    {
+      "src": "Foreign Policy",
+      "col": "#1a73e8",
+      "text": "Ecuadorian Voters Rebuke Noboa in Local Elections",
+      "link": "https://foreignpolicy.com/2026/12/04/ecuador-elections-noboa-trump-us-security-boat-strikes/",
+      "date": "Fri, 04 Dec 2026 13:00:58 +0000"
+    },
+    {
+      "src": "BBC World",
+      "col": "#bb1919",
+      "text": "BBC boss warns of 'real jeopardy' for UK media as licence fee decision looms",
+      "link": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&amp;at_campaign=rss",
+      "date": "Fri, 04 Dec 2026 12:00:42 GMT"
+    },
+    {
+      "src": "UN News",
+      "col": "#3b82f6",
+      "text": "Somalia: Suspected cholera cases surge as El Niño floods deepen health crisis",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1168932",
+      "date": "Fri, 04 Dec 2026 12:00:00 +0000"
+    },
+    {
+      "src": "UN News",
+      "col": "#3b82f6",
+      "text": "Libyan rights defender and four other ‘extraordinary individuals’ receive Nansen Refugee Award",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1168931",
+      "date": "Fri, 04 Dec 2026 12:00:00 +0000"
+    },
+    {
+      "src": "UN News",
+      "col": "#3b82f6",
+      "text": "Born amid the floods of Gaza: UN calls for removal of aid barriers",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1168930",
+      "date": "Fri, 04 Dec 2026 12:00:00 +0000"
+    },
+    {
+      "src": "Sky News",
+      "col": "#06b6d4",
+      "text": "Man charged with more than 100 child sexual abuse offences",
+      "link": "https://news.sky.com/story/man-charged-with-more-than-100-child-sexual-abuse-offences-13619799",
+      "date": "Fri, 04 Dec 2026 11:21:00 +0000"
+    },
+    {
+      "src": "RFI",
+      "col": "#8b5cf6",
+      "text": "Who is Alberto Nunez Feijoo, the man poised to be Spain's new prime minister?",
+      "link": "https://www.rfi.fr/en/international/20261204-who-is-alberto-nunez-feijoo-the-man-poised-to-be-spain-s-new-prime-minister",
+      "date": "Fri, 04 Dec 2026 10:05:16 GMT"
+    },
+    {
+      "src": "Sky News",
+      "col": "#06b6d4",
+      "text": "Five die after gunpowder spontaneously ignites at Russian nuclear arms centre",
+      "link": "https://news.sky.com/story/five-die-in-fire-at-russias-main-nuclear-research-centre-13618708",
+      "date": "Fri, 04 Dec 2026 06:23:00 +0000"
     },
     {
       "src": "RFI",
@@ -64,83 +274,6 @@
       "text": "EU 'tightens the net' around Russia’s shadow fleet ahead of Paris meeting",
       "link": "https://www.rfi.fr/en/international/20261204-eu-tightens-the-net-around-russia-s-shadow-fleet-ahead-of-paris-meeting",
       "date": "Fri, 04 Dec 2026 06:10:34 GMT"
-    },
-    {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "Shinee&#039;s Taemin to headline Mediacorp&#039;s Let&#039;s Celebrate 2027 countdown show",
-      "link": "https://www.channelnewsasia.com/lifestyle/entertainment/shinee-taemin-mediacorp-countdown-show-2027-6604066",
-      "date": "Fri, 04 Dec 2026 13:51:25 +0800"
-    },
-    {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "BOJ sees rising inflation risks, but no wage-price spiral, sources say",
-      "link": "https://www.channelnewsasia.com/business/boj-sees-rising-inflation-risks-no-wage-price-spiral-sources-say-6604376",
-      "date": "Fri, 04 Dec 2026 13:50:15 +0800"
-    },
-    {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "Japan court recognises overseas same-sex marriage in first-of-its-kind ruling, lawyers say",
-      "link": "https://www.channelnewsasia.com/east-asia/japan-courts-recognises-overseas-same-sex-marriage-first-ruling-6604161",
-      "date": "Fri, 04 Dec 2026 13:48:00 +0800"
-    },
-    {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "Gymnastics-Japan&#039;s five-time Olympic champion Tsukahara dies at 78",
-      "link": "https://www.channelnewsasia.com/sport/gymnastics-japans-five-time-olympic-champion-tsukahara-dies-78-6604331",
-      "date": "Fri, 04 Dec 2026 13:33:15 +0800"
-    },
-    {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "Why is the UK delaying a decision on Rosebank oil until 2027?",
-      "link": "https://www.aljazeera.com/news/2026/12/4/why-is-burnham-pushing-a-call-on-uks-rosebank-oil-field-back-to-2027?traffic_source=rss",
-      "date": "Fri, 04 Dec 2026 05:24:06 +0000"
-    },
-    {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "Mapping 150 ship attacks in Strait of Hormuz and beyond amid Iran-US war",
-      "link": "https://www.aljazeera.com/news/2026/12/4/mapping-150-ship-attacks-in-strait-of-hormuz-and-beyond-amid-iran-us-war?traffic_source=rss",
-      "date": "Fri, 04 Dec 2026 05:22:45 +0000"
-    },
-    {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "Zero1 customers&#039; personal information affected by data security incident",
-      "link": "https://www.channelnewsasia.com/singapore/zero1-cybersecurity-incident-customer-data-affected-6604231",
-      "date": "Fri, 04 Dec 2026 13:18:00 +0800"
-    },
-    {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "Venezuela’s Rodriguez asks for unity as Edmundo returns from exile",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/venezuelas-rodriguez-asks-for-unity-as-edmundo-returns-from-exile?traffic_source=rss",
-      "date": "Fri, 04 Dec 2026 05:12:21 +0000"
-    },
-    {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "Man jailed and fined for driving around with device blasting more than 11,000 WhatsApp phishing messages",
-      "link": "https://www.channelnewsasia.com/singapore/whatsapp-scam-message-crime-6604181",
-      "date": "Fri, 04 Dec 2026 13:11:00 +0800"
-    },
-    {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "Canadian Museum for Human Rights CEO quits following Nakba exhibit backlash",
-      "link": "https://www.aljazeera.com/news/2026/12/4/canadian-museum-for-human-rights-ceo-quits-following-nakba-exhibit-backlash?traffic_source=rss",
-      "date": "Fri, 04 Dec 2026 05:07:15 +0000"
-    },
-    {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "BTS&#039; Jin thanks fans in heartfelt letter as ARMYs celebrate his 34th birthday in Bangkok",
-      "link": "https://www.channelnewsasia.com/lifestyle/entertainment/bts-jin-birthday-bangkok-army-weverse-letter-2026-6604156",
-      "date": "Fri, 04 Dec 2026 13:06:00 +0800"
     },
     {
       "src": "Sky News",
@@ -152,16 +285,9 @@
     {
       "src": "BBC World",
       "col": "#bb1919",
-      "text": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her murder",
+      "text": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her brutal murder",
       "link": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&amp;at_campaign=rss",
       "date": "Fri, 04 Dec 2026 04:38:48 GMT"
-    },
-    {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "Taybeh lights Christmas tree days after Israeli settlers torch church",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/taybeh-lights-christmas-tree-days-after-israeli-settlers-torch-church?traffic_source=rss",
-      "date": "Fri, 04 Dec 2026 04:36:06 +0000"
     },
     {
       "src": "Sky News",
@@ -178,39 +304,11 @@
       "date": "Fri, 04 Dec 2026 04:22:31 GMT"
     },
     {
-      "src": "France 24",
-      "col": "#ef4444",
-      "text": "Venezuela opposition figure Gonzalez Urrutia returns home from exile",
-      "link": "https://www.france24.com/en/americas/20261204-venezuela-opposition-figure-gonz%C3%A1lez-returns-home-after-two-years-in-exile",
-      "date": "Fri, 04 Dec 2026 03:49:54 GMT"
-    },
-    {
       "src": "Sky News",
       "col": "#06b6d4",
       "text": "Number of billionaires reaches record high, report says",
       "link": "https://news.sky.com/story/number-of-billionaires-hits-record-high-as-their-collective-wealth-nears-20trn-report-says-13619789",
       "date": "Fri, 04 Dec 2026 03:00:00 +0000"
-    },
-    {
-      "src": "France 24",
-      "col": "#ef4444",
-      "text": "Paraguay begins second round of refund payments after banking scandal",
-      "link": "https://www.france24.com/en/americas/20261204-paraguay-begins-second-round-of-refund-payments-after-banking-scandal",
-      "date": "Fri, 04 Dec 2026 02:13:39 GMT"
-    },
-    {
-      "src": "BBC World",
-      "col": "#bb1919",
-      "text": "Number of billionaires hits record high, banking giant says",
-      "link": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&amp;at_campaign=rss",
-      "date": "Fri, 04 Dec 2026 01:51:56 GMT"
-    },
-    {
-      "src": "France 24",
-      "col": "#ef4444",
-      "text": "Twenty years of France 24: different times, different journalism?",
-      "link": "https://www.france24.com/en/tv-shows/the-debate/20261204-twenty-years-of-france-24-different-times-different-journalism",
-      "date": "Fri, 04 Dec 2026 01:51:05 GMT"
     },
     {
       "src": "BBC World",
@@ -220,13 +318,6 @@
       "date": "Fri, 04 Dec 2026 01:41:18 GMT"
     },
     {
-      "src": "BBC World",
-      "col": "#bb1919",
-      "text": "New York City to ban fast e-bikes after fatal crashes",
-      "link": "https://www.bbc.co.uk/news/articles/c3rrgnj48p05o?at_medium=RSS&amp;at_campaign=rss",
-      "date": "Fri, 04 Dec 2026 00:19:25 GMT"
-    },
-    {
       "src": "Foreign Policy",
       "col": "#1a73e8",
       "text": "Huang’s Senate Smackdown",
@@ -234,32 +325,11 @@
       "date": "Thu, 03 Dec 2026 23:47:52 +0000"
     },
     {
-      "src": "France 24",
-      "col": "#ef4444",
-      "text": "Houthi rebels strike central Riyadh for first time in years-long war",
-      "link": "https://www.france24.com/en/middle-east/20261203-houthi-rebels-strike-central-riyadh-for-first-time-in-years-long-war",
-      "date": "Thu, 03 Dec 2026 22:39:23 GMT"
-    },
-    {
       "src": "Foreign Policy",
       "col": "#1a73e8",
       "text": "Russian Strike on Kyiv Damages German Embassy",
       "link": "https://foreignpolicy.com/2026/12/03/russia-germany-drone-strike-embassy-jensen-huang-testifies-senate-nvidia/",
       "date": "Thu, 03 Dec 2026 22:08:05 +0000"
-    },
-    {
-      "src": "France 24",
-      "col": "#ef4444",
-      "text": "Brigitte Macron's brother Jean-Michel Trogneux's death reignites false claims",
-      "link": "https://www.france24.com/en/tv-shows/truth-or-fake/20261203-brigitte-macron-s-brother-jean-michel-trogneux-s-death-reignites-false-claims",
-      "date": "Thu, 03 Dec 2026 21:51:54 GMT"
-    },
-    {
-      "src": "France 24",
-      "col": "#ef4444",
-      "text": "Gambia President Adama Barrow seeks controversial third term",
-      "link": "https://www.france24.com/en/gambia-president-adama-barrow-seeks-controversial-third-term",
-      "date": "Thu, 03 Dec 2026 21:28:49 GMT"
     },
     {
       "src": "Foreign Policy",
@@ -281,13 +351,6 @@
       "text": "Erdogan’s Self-Defeating Search for Authoritarian Sovereignty",
       "link": "https://foreignpolicy.com/2026/12/03/erdogan-turkey-authoritarian-middle-power-national-sovereignty-europe/",
       "date": "Thu, 03 Dec 2026 18:55:23 +0000"
-    },
-    {
-      "src": "BBC World",
-      "col": "#bb1919",
-      "text": "China seeks to regulate relationships between humans and robots",
-      "link": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&amp;at_campaign=rss",
-      "date": "Thu, 03 Dec 2026 18:53:03 GMT"
     },
     {
       "src": "RFI",
@@ -346,13 +409,6 @@
       "date": "Thu, 03 Dec 2026 12:00:00 +0000"
     },
     {
-      "src": "UN News",
-      "col": "#3b82f6",
-      "text": "New plan centres persons with disabilities at heart of aid response",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1168921",
-      "date": "Thu, 03 Dec 2026 12:00:00 +0000"
-    },
-    {
       "src": "RFI",
       "col": "#8b5cf6",
       "text": "Former Syrian general and Assad adviser extradited to France over chemical attacks",
@@ -369,23 +425,9 @@
     {
       "src": "Sky News",
       "col": "#06b6d4",
-      "text": "Fort Hood mass killer to be executed on Saturday by method not used since Second World War",
-      "link": "https://news.sky.com/story/fort-hood-shooter-nidal-hasan-set-to-be-executed-by-firing-squad-on-saturday-13619420",
-      "date": "Thu, 03 Dec 2026 04:14:00 +0000"
-    },
-    {
-      "src": "Sky News",
-      "col": "#06b6d4",
       "text": "Temperatures break records, and hit levels not expected for years",
       "link": "https://news.sky.com/story/climate-change-temperatures-break-records-and-hit-levels-not-expected-for-years-13619419",
       "date": "Thu, 03 Dec 2026 03:36:00 +0000"
-    },
-    {
-      "src": "Foreign Policy",
-      "col": "#1a73e8",
-      "text": "Pakistan’s Careful Middle East Deployment",
-      "link": "https://foreignpolicy.com/2026/12/02/pakistan-troop-deployment-saudi-arabia-mecca-pact-iran-turkey/",
-      "date": "Wed, 02 Dec 2026 22:46:49 +0000"
     },
     {
       "src": "RFI",
@@ -400,34 +442,6 @@
       "text": "Lebanon arrests Syrian former general wanted by France over chemical attacks",
       "link": "https://www.rfi.fr/en/international/20261202-lebanon-arrests-syria-ex-general-wanted-by-france-over-chemical-attacks",
       "date": "Wed, 02 Dec 2026 13:44:54 GMT"
-    },
-    {
-      "src": "UN News",
-      "col": "#3b82f6",
-      "text": "Communities in Mexico tackle climate change ‘for our children and grandchildren’",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1168912",
-      "date": "Wed, 02 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "src": "UN News",
-      "col": "#3b82f6",
-      "text": "World News in Brief: More food than ever but hunger persists, Gaza floods, displacement in Mozambique",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1168920",
-      "date": "Wed, 02 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "src": "RFI",
-      "col": "#8b5cf6",
-      "text": "Pro-Russian agency publishes confidential military files on France and Senegal",
-      "link": "https://www.rfi.fr/en/international/20261202-pro-russian-agency-publishes-confidential-military-files-on-france-and-senegal-rybar",
-      "date": "Wed, 02 Dec 2026 11:46:27 GMT"
-    },
-    {
-      "src": "RFI",
-      "col": "#8b5cf6",
-      "text": "Central African journalist who exposed Wagner propaganda wins asylum in France",
-      "link": "https://www.rfi.fr/en/international/20261202-central-african-journalist-who-exposed-wagner-propaganda-wins-asylum-in-france-ephrem-yalike-ngonzo",
-      "date": "Wed, 02 Dec 2026 08:20:37 GMT"
     }
   ]
 }
