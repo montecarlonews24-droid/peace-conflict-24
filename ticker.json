@@ -1,230 +1,349 @@
 {
-  "updated": "2026-12-07T10:00:59.684Z",
+  "updated": "2026-12-07T23:54:10.436Z",
   "count": 64,
   "items": [
     {
       "src": "CNA",
       "col": "#84cc16",
-      "text": "UK extends Digital Securities Sandbox programme to 2032",
-      "link": "https://www.channelnewsasia.com/business/uk-extends-digital-securities-sandbox-programme-2032-6615426",
-      "date": "Mon, 07 Dec 2026 17:38:29 +0800"
-    },
-    {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "Japan’s biggest IPO of 2026 suspended after cyberattack",
-      "link": "https://www.aljazeera.com/economy/2026/12/7/japans-biggest-ipo-of-2026-suspended-after-cyberattack?traffic_source=rss",
-      "date": "Mon, 07 Dec 2026 09:36:45 +0000"
+      "text": "Japan October household spending falls 1.5% year/year",
+      "link": "https://www.channelnewsasia.com/business/japan-october-household-spending-falls-15-yearyear-6618796",
+      "date": "Tue, 08 Dec 2026 07:42:59 +0800"
     },
     {
       "src": "CNA",
       "col": "#84cc16",
-      "text": "China&#039;s Communist Party vows tighter discipline before leadership reshuffle",
-      "link": "https://www.channelnewsasia.com/east-asia/ccp-vows-tighter-discipline-leadership-reshuffle-6615406",
-      "date": "Mon, 07 Dec 2026 17:35:00 +0800"
+      "text": "Japan&#039;s October real wage growth slowest since January",
+      "link": "https://www.channelnewsasia.com/business/japans-october-real-wage-growth-slowest-january-6618776",
+      "date": "Tue, 08 Dec 2026 07:34:41 +0800"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "More than 100 states pledge to uphold rules of war at Jordan conference",
+      "link": "https://www.aljazeera.com/news/2026/12/7/more-than-100-states-pledge-to-uphold-rules-of-war-at-jordan-conference?traffic_source=rss",
+      "date": "Mon, 07 Dec 2026 23:28:56 +0000"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "Is the future of beauty treatments pain-free? What aesthetic doctors want you to know",
+      "link": "https://www.channelnewsasia.com/lifestyle/style-beauty/low-pain-aesthetic-treatments-skin-tightening-6561146",
+      "date": "Tue, 08 Dec 2026 07:22:34 +0800"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "Amazon expected to build UK data center, ITV News reports",
+      "link": "https://www.channelnewsasia.com/business/amazon-expected-build-uk-data-center-itv-news-reports-6618756",
+      "date": "Tue, 08 Dec 2026 07:17:57 +0800"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "Trump threatens Ukraine aid, military shift over budget row with Democrats",
+      "link": "https://www.aljazeera.com/news/2026/12/7/trump-threatens-ukraine-aid-military-shift-over-budget-row-with-democrats?traffic_source=rss",
+      "date": "Mon, 07 Dec 2026 22:59:50 +0000"
+    },
+    {
+      "src": "France 24",
+      "col": "#ef4444",
+      "text": "UK sets May 2027 start date for sweeping social media ban on under-16s",
+      "link": "https://www.france24.com/en/europe/20261207-uk-may-2027-social-media-ban-under-16s",
+      "date": "Mon, 07 Dec 2026 22:52:37 GMT"
+    },
+    {
+      "src": "France 24",
+      "col": "#ef4444",
+      "text": "NASA’s Roman Space Telescope reveals the universe in first images",
+      "link": "https://www.france24.com/en/americas/20261207-nasa-roman-space-telescope-universe-images",
+      "date": "Mon, 07 Dec 2026 22:38:52 GMT"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "What does Chuck Schumer’s retirement in 2028 mean for Democrats?",
+      "link": "https://www.aljazeera.com/news/2026/12/7/what-does-chuck-schumers-retirement-in-2028-mean-for-democrats?traffic_source=rss",
+      "date": "Mon, 07 Dec 2026 22:33:06 +0000"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "Britain&#039;s sweeping social media ban for under-16s to begin in May 2027",
+      "link": "https://www.channelnewsasia.com/business/britains-sweeping-social-media-ban-under-16s-begin-in-may-2027-6618706",
+      "date": "Tue, 08 Dec 2026 06:32:27 +0800"
+    },
+    {
+      "src": "France 24",
+      "col": "#ef4444",
+      "text": "What's behind growing warnings about AI and quantum risks?",
+      "link": "https://www.france24.com/en/tv-shows/business/20261207-what-s-behind-growing-warnings-about-ai-and-quantum-risks",
+      "date": "Mon, 07 Dec 2026 22:19:06 GMT"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "US State Department payment tool &#039;SHIFTS&#039; breached in hack, NBC News reports",
+      "link": "https://www.channelnewsasia.com/business/us-state-department-payment-tool-shifts-breached-in-hack-nbc-news-reports-6618691",
+      "date": "Tue, 08 Dec 2026 06:16:15 +0800"
+    },
+    {
+      "src": "France 24",
+      "col": "#ef4444",
+      "text": "Military exemptions demand by ultra-Orthodox places Eisenkot in bind",
+      "link": "https://www.france24.com/en/tv-shows/a-propos/20261207-military-exemptions-demand-by-ultra-orthodox-places-eisenkot-in-bind",
+      "date": "Mon, 07 Dec 2026 22:07:32 GMT"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "Trading Day: AI, Nvidia jitters set gloomy tone",
+      "link": "https://www.channelnewsasia.com/business/trading-day-ai-nvidia-jitters-set-gloomy-tone-6618686",
+      "date": "Tue, 08 Dec 2026 06:07:24 +0800"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "Lebanese army fires tear gas at Hezbollah supporters",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/lebanese-army-fires-tear-gas-at-hezbollah-supporters?traffic_source=rss",
+      "date": "Mon, 07 Dec 2026 22:06:12 +0000"
+    },
+    {
+      "src": "France 24",
+      "col": "#ef4444",
+      "text": "Military exemptions demand by ultra-Orthodox places Eisenkot in bind",
+      "link": "https://www.france24.com/en/military-exemptions-demand-by-ultra-orthodox-places-eisenkot-in-bind",
+      "date": "Mon, 07 Dec 2026 22:05:57 GMT"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "Christmas 2026: Luxury gift ideas that go beyond the usual",
+      "link": "https://www.channelnewsasia.com/luxury/experiences/luxury-christmas-gift-guide-2026-6591776",
+      "date": "Tue, 08 Dec 2026 06:05:49 +0800"
+    },
+    {
+      "src": "Sky News",
+      "col": "#06b6d4",
+      "text": "Boy, 17, indicted over killing of Chinese chef after thousands-strong protest and Trump&apos;s offer to NYC",
+      "link": "https://news.sky.com/story/boy-17-indicted-over-killing-of-chinese-chef-after-thousands-strong-protest-and-donald-trumps-offer-to-nyc-13621360",
+      "date": "Mon, 07 Dec 2026 21:57:00 +0000"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "Nvidia investor sues board for damage caused by rehiring Huang",
+      "link": "https://www.aljazeera.com/economy/2026/12/7/nvidia-investor-sues-board-for-damage-caused-by-rehiring-huang?traffic_source=rss",
+      "date": "Mon, 07 Dec 2026 21:56:22 +0000"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "Thousands protest election rules that ‘favour the ruling party’ in Mexico",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/thousands-protest-election-rules-that-favour-the-ruling-party-in-mexico?traffic_source=rss",
+      "date": "Mon, 07 Dec 2026 21:54:10 +0000"
+    },
+    {
+      "src": "France 24",
+      "col": "#ef4444",
+      "text": "Zelensky: Russia 'now at its weakest on the battlefield in years' as UK pledges long-range missiles",
+      "link": "https://www.france24.com/en/zelensky-russia-now-at-its-weakest-on-the-battlefield-in-years-as-uk-pledges-long-range-missiles",
+      "date": "Mon, 07 Dec 2026 21:44:09 GMT"
+    },
+    {
+      "src": "Foreign Policy",
+      "col": "#1a73e8",
+      "text": "Israel’s Eisenkot Is Close to Forming a Coalition Government",
+      "link": "https://foreignpolicy.com/2026/12/07/israel-eisenkot-coalition-government-yashar-netanyahu-arabs-ultra-orthodox/",
+      "date": "Mon, 07 Dec 2026 21:42:47 +0000"
+    },
+    {
+      "src": "France 24",
+      "col": "#ef4444",
+      "text": "Three teens indicted over killing of Chinese chef in New York",
+      "link": "https://www.france24.com/en/americas/20261207-three-teens-indicted-over-killing-of-chinese-chef-in-new-york",
+      "date": "Mon, 07 Dec 2026 21:19:43 GMT"
     },
     {
       "src": "BBC World",
       "col": "#bb1919",
-      "text": "Eisenkot says he has formed a government to replace Netanyahu as Israeli PM",
-      "link": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&amp;at_campaign=rss",
-      "date": "Mon, 07 Dec 2026 09:34:52 GMT"
-    },
-    {
-      "src": "France 24",
-      "col": "#ef4444",
-      "text": "Mideast live: Israel’s Eisenkot seeks to consolidate coalition after announcing minority govt",
-      "link": "https://www.france24.com/en/middle-east/20261207-middle-east-live-israel-s-eisenkot-seeks-to-consolidate-coalition-after-announcing-minority-govt",
-      "date": "Mon, 07 Dec 2026 09:34:43 GMT"
+      "text": "Nvidia shares fall further as Huang's affair delays financial filing",
+      "link": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&amp;at_campaign=rss",
+      "date": "Mon, 07 Dec 2026 21:16:30 GMT"
     },
     {
       "src": "Al Jazeera",
       "col": "#f59e0b",
-      "text": "South Korea’s LG battery plants hit by cyberattack: What we know",
-      "link": "https://www.aljazeera.com/news/2026/12/7/south-koreas-lg-battery-plants-hit-by-cyberattack-what-we-know?traffic_source=rss",
-      "date": "Mon, 07 Dec 2026 09:27:39 +0000"
+      "text": "Israeli cruise ship faces pro-Palestinian protests in Italy",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/israeli-cruise-ship-faces-pro-palestinian-protests-in-italy?traffic_source=rss",
+      "date": "Mon, 07 Dec 2026 21:14:02 +0000"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "Hezbollah supporters block roads, burn tyres as protests in Lebanon persist",
+      "link": "https://www.aljazeera.com/news/2026/12/7/hezbollah-supporters-block-roads-burn-tyres-as-protests-in-lebanon-persist?traffic_source=rss",
+      "date": "Mon, 07 Dec 2026 21:11:38 +0000"
+    },
+    {
+      "src": "France 24",
+      "col": "#ef4444",
+      "text": "'An astonishing performance' - David Lisnard's surge in polls upends French presidential race",
+      "link": "https://www.france24.com/en/an-astonishing-performance-david-lisnard-s-surge-in-polls-upends-french-presidential-race",
+      "date": "Mon, 07 Dec 2026 20:59:32 GMT"
     },
     {
       "src": "BBC World",
       "col": "#bb1919",
-      "text": "New Yorkers march to honour immigrant chef killed in subway attack",
-      "link": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&amp;at_campaign=rss",
-      "date": "Mon, 07 Dec 2026 09:27:38 GMT"
+      "text": "White House uses $300m in settlement funds for Trump's DC projects",
+      "link": "https://www.bbc.co.uk/news/articles/cwj05vd72g18o?at_medium=RSS&amp;at_campaign=rss",
+      "date": "Mon, 07 Dec 2026 20:59:09 GMT"
     },
     {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "Meta introduces new safeguards to protect UK teens online, regulator says",
-      "link": "https://www.channelnewsasia.com/business/meta-introduces-new-safeguards-protect-uk-teens-online-regulator-says-6615211",
-      "date": "Mon, 07 Dec 2026 17:22:08 +0800"
-    },
-    {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "FIFA facing ‘moral crisis’, says presidential challenger Philippe Diallo",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/fifa-facing-moral-crisis-says-presidential-challenger-philippe-diallo?traffic_source=rss",
-      "date": "Mon, 07 Dec 2026 09:20:22 +0000"
-    },
-    {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "No respite: Palestinian families struggle as rain floods Gaza camps again",
-      "link": "https://www.aljazeera.com/features/2026/12/7/no-respite-gaza-families-struggle-as-rain-floods-their-tents-again?traffic_source=rss",
-      "date": "Mon, 07 Dec 2026 09:16:45 +0000"
-    },
-    {
-      "src": "France 24",
-      "col": "#ef4444",
-      "text": "Gaza documentary ‘NAZA’ streams online worldwide for free after fierce Israeli response",
-      "link": "https://www.france24.com/en/middle-east/20261207-gaza-documentary-naza-streams-online-worldwide-for-free-after-fierce-israeli-response",
-      "date": "Mon, 07 Dec 2026 09:14:19 GMT"
-    },
-    {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "Nepal flood survivors wait for aid as winter sets in",
-      "link": "https://www.aljazeera.com/news/2026/12/7/nepal-flood-survivors-wait-for-aid-as-winter-sets-in?traffic_source=rss",
-      "date": "Mon, 07 Dec 2026 09:12:26 +0000"
-    },
-    {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "Oil rises almost 2% on supply concerns, tanker attacks",
-      "link": "https://www.channelnewsasia.com/business/oil-rises-almost-2-supply-concerns-tanker-attacks-6608471",
-      "date": "Mon, 07 Dec 2026 17:11:40 +0800"
-    },
-    {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "WiseTech founder Richard White enters financing deal over 42 million shares",
-      "link": "https://www.channelnewsasia.com/business/wisetech-founder-richard-white-enters-financing-deal-over-42-million-shares-6614891",
-      "date": "Mon, 07 Dec 2026 17:10:25 +0800"
-    },
-    {
-      "src": "France 24",
-      "col": "#ef4444",
-      "text": "'Irresponsible rhetoric: Netanyahu accuses Eisenkot of treason for proposing a minority government'",
-      "link": "https://www.france24.com/en/tv-shows/the-interview/20261207-irresponsible-rhetoric-netanyahu-accuses-eisenkot-of-treason-for-proposing-a-minority-government",
-      "date": "Mon, 07 Dec 2026 09:09:22 GMT"
-    },
-    {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "South Korean ski resorts struggle to open slopes amid unusually warm weather",
-      "link": "https://www.channelnewsasia.com/east-asia/south-korean-ski-resorts-struggle-open-slopes-amid-unusually-warm-weather-6612026",
-      "date": "Mon, 07 Dec 2026 17:08:35 +0800"
-    },
-    {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "China vows to push industrial upgrading as exports carry its economy",
-      "link": "https://www.channelnewsasia.com/east-asia/china-vows-push-industrial-upgrading-exports-economy-6609786",
-      "date": "Mon, 07 Dec 2026 16:59:36 +0800"
-    },
-    {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "HRW accuses UAE of training Colombian fighters in Sudan: What we know",
-      "link": "https://www.aljazeera.com/news/2026/12/7/hrw-accuses-uae-of-training-colombian-fighters-in-sudan-what-we-know?traffic_source=rss",
-      "date": "Mon, 07 Dec 2026 08:53:59 +0000"
-    },
-    {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "Fine for man who molested woman at F1 2025 concert, said he wanted to take her home",
-      "link": "https://www.channelnewsasia.com/singapore/man-fined-molest-woman-f1-2025-concert-6612141",
-      "date": "Mon, 07 Dec 2026 16:52:19 +0800"
-    },
-    {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "‘Eisenkot’s new government will be more stable than people think’",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/eisenkots-new-government-will-be-more-stable-than-people?traffic_source=rss",
-      "date": "Mon, 07 Dec 2026 08:51:35 +0000"
-    },
-    {
-      "src": "France 24",
-      "col": "#ef4444",
-      "text": "'Irresponsible rhetoric: Netanyahu accuses Eisenkot of treason for proposing a minority government'",
-      "link": "https://www.france24.com/en/video/20261207-irresponsible-rhetoric-netanyahu-accuses-eisenkot-of-treason-for-proposing-a-minority-government",
-      "date": "Mon, 07 Dec 2026 08:46:03 GMT"
+      "src": "Foreign Policy",
+      "col": "#1a73e8",
+      "text": "Lana Nusseibeh Should Not Lead the U.N.",
+      "link": "https://foreignpolicy.com/2026/12/07/nusseibeh-should-not-lead-un-secretary-general-race-uae-sudan/",
+      "date": "Mon, 07 Dec 2026 20:24:57 +0000"
     },
     {
       "src": "BBC World",
       "col": "#bb1919",
-      "text": "South Africa's ports face fresh disruption after cyber threat",
-      "link": "https://www.bbc.co.uk/news/articles/c3y0x1q0yl8go?at_medium=RSS&amp;at_campaign=rss",
-      "date": "Mon, 07 Dec 2026 08:37:10 GMT"
+      "text": "What we know about New York subway killing of chef Liang Jie Cai",
+      "link": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&amp;at_campaign=rss",
+      "date": "Mon, 07 Dec 2026 20:04:54 GMT"
     },
     {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "US military attacks LPG tanker in Gulf of Oman",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/us-military-attacks-lpg-tanker-in-gulf-of-oman?traffic_source=rss",
-      "date": "Mon, 07 Dec 2026 08:07:35 +0000"
+      "src": "BBC World",
+      "col": "#bb1919",
+      "text": "Belgian murderer swaps clothes with daughter to escape prison",
+      "link": "https://www.bbc.co.uk/news/articles/cw23j99l87y8o?at_medium=RSS&amp;at_campaign=rss",
+      "date": "Mon, 07 Dec 2026 17:08:23 GMT"
+    },
+    {
+      "src": "Foreign Policy",
+      "col": "#1a73e8",
+      "text": "The U.S. Is Stuck in the Middle East Indefinitely",
+      "link": "https://foreignpolicy.com/2026/12/07/trump-gulf-iran-middle-east-strategy-stuck/",
+      "date": "Mon, 07 Dec 2026 15:41:02 +0000"
+    },
+    {
+      "src": "BBC World",
+      "col": "#bb1919",
+      "text": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
+      "link": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&amp;at_campaign=rss",
+      "date": "Mon, 07 Dec 2026 15:21:07 GMT"
+    },
+    {
+      "src": "Foreign Policy",
+      "col": "#1a73e8",
+      "text": "Some Shiites in Lebanon Have Had Enough of Hezbollah",
+      "link": "https://foreignpolicy.com/2026/12/07/lebanon-shiite-hezbollah-israel-iran-war/",
+      "date": "Mon, 07 Dec 2026 14:16:51 +0000"
+    },
+    {
+      "src": "Foreign Policy",
+      "col": "#1a73e8",
+      "text": "How Liberal Is the Liberal International Order?",
+      "link": "https://foreignpolicy.com/2026/12/07/liberal-international-order-jawaharlal-nehru-india-united-states-democratic-norms/",
+      "date": "Mon, 07 Dec 2026 14:00:31 +0000"
+    },
+    {
+      "src": "BBC World",
+      "col": "#bb1919",
+      "text": "New stained-glass windows unveiled in Notre-Dame Cathedral",
+      "link": "https://www.bbc.co.uk/news/articles/cmd71jr7p5qzo?at_medium=RSS&amp;at_campaign=rss",
+      "date": "Mon, 07 Dec 2026 13:43:25 GMT"
+    },
+    {
+      "src": "BBC World",
+      "col": "#bb1919",
+      "text": "Eisenkot's plan could make him Israel's next PM - but it's a gamble",
+      "link": "https://www.bbc.co.uk/news/articles/c6n839em4570o?at_medium=RSS&amp;at_campaign=rss",
+      "date": "Mon, 07 Dec 2026 13:10:26 GMT"
+    },
+    {
+      "src": "UN News",
+      "col": "#3b82f6",
+      "text": "World News in Brief: Heavy rains in Gaza, hunger worsens in Yemen, drone attacks in Sudan",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1168951",
+      "date": "Mon, 07 Dec 2026 12:00:00 +0000"
+    },
+    {
+      "src": "UN News",
+      "col": "#3b82f6",
+      "text": "Security Council LIVE: Updates on Iran’s nuclear programme",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1168949",
+      "date": "Mon, 07 Dec 2026 12:00:00 +0000"
+    },
+    {
+      "src": "UN News",
+      "col": "#3b82f6",
+      "text": "General Assembly reaffirms support for UNRWA and warns against dismantling agency",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1168950",
+      "date": "Mon, 07 Dec 2026 12:00:00 +0000"
+    },
+    {
+      "src": "UN News",
+      "col": "#3b82f6",
+      "text": "Live: Myanmar crisis in the spotlight",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1168947",
+      "date": "Mon, 07 Dec 2026 12:00:00 +0000"
+    },
+    {
+      "src": "UN News",
+      "col": "#3b82f6",
+      "text": "Lebanon: Two years after conflict, return is not recovery for displaced families",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1168946",
+      "date": "Mon, 07 Dec 2026 12:00:00 +0000"
+    },
+    {
+      "src": "UN News",
+      "col": "#3b82f6",
+      "text": "DR Congo: UN Commission calls for urgent action to protect civilians amid renewed violence",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1168945",
+      "date": "Mon, 07 Dec 2026 12:00:00 +0000"
+    },
+    {
+      "src": "UN News",
+      "col": "#3b82f6",
+      "text": "Guterres: International humanitarian law under serious attack worldwide",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1168944",
+      "date": "Mon, 07 Dec 2026 12:00:00 +0000"
+    },
+    {
+      "src": "UN News",
+      "col": "#3b82f6",
+      "text": "Humanitarians seek $37 billion for aid operations in 2027",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1168943",
+      "date": "Mon, 07 Dec 2026 12:00:00 +0000"
+    },
+    {
+      "src": "Sky News",
+      "col": "#06b6d4",
+      "text": "Key member of sadistic online network sentenced for murder in cyber grooming case",
+      "link": "https://news.sky.com/story/key-member-of-sadistic-online-network-sentenced-for-murder-and-other-charges-in-cyber-grooming-case-13621047",
+      "date": "Mon, 07 Dec 2026 11:56:00 +0000"
+    },
+    {
+      "src": "BBC World",
+      "col": "#bb1919",
+      "text": "Search for MH370 plane which vanished 12 years ago resumes as families cling to hope",
+      "link": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&amp;at_campaign=rss",
+      "date": "Mon, 07 Dec 2026 11:28:46 GMT"
+    },
+    {
+      "src": "Sky News",
+      "col": "#06b6d4",
+      "text": "Search for Malaysia Airlines flight MH370 resumes 12 years after disappearance",
+      "link": "https://news.sky.com/story/search-for-malaysia-airlines-flight-mh370-resumes-12-years-after-disappearance-13621082",
+      "date": "Mon, 07 Dec 2026 08:49:00 +0000"
     },
     {
       "src": "Foreign Policy",
       "col": "#1a73e8",
       "text": "To Filibuster Reform or Not to Filibuster Reform",
-      "link": "https://foreignpolicy.com/2026/12/07/filibuster-reform-congress-history/",
+      "link": "https://foreignpolicy.com/2026/12/07/filibuster-reform-us-senate-democrats-congress-history/",
       "date": "Mon, 07 Dec 2026 07:57:17 +0000"
-    },
-    {
-      "src": "France 24",
-      "col": "#ef4444",
-      "text": "French media tycoon Bolloré stands trial over alleged bribery of Togo president",
-      "link": "https://www.france24.com/en/france/20261207-french-media-tycoon-bollor%C3%A9-stands-trial-for-corruption-related-to-togo-guinea-elections",
-      "date": "Mon, 07 Dec 2026 07:55:37 GMT"
-    },
-    {
-      "src": "BBC World",
-      "col": "#bb1919",
-      "text": "Zelensky warns UK that Russia 'hates you'",
-      "link": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&amp;at_campaign=rss",
-      "date": "Mon, 07 Dec 2026 07:41:57 GMT"
-    },
-    {
-      "src": "BBC World",
-      "col": "#bb1919",
-      "text": "Search for missing MH370 plane resumes as families cling to hope for answers",
-      "link": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&amp;at_campaign=rss",
-      "date": "Mon, 07 Dec 2026 07:39:15 GMT"
-    },
-    {
-      "src": "France 24",
-      "col": "#ef4444",
-      "text": "UN appeals for $37 billion aid for 2027 as Ebola, wars, climate change fuel needs",
-      "link": "https://www.france24.com/en/africa/20261207-un-appeals-for-37-billion-aid-for-2027-as-ebola-wars-climate-change-fuel-needs",
-      "date": "Mon, 07 Dec 2026 06:56:25 GMT"
-    },
-    {
-      "src": "France 24",
-      "col": "#ef4444",
-      "text": "Ligue 1: Marseille up to second place after defeating Nice at home",
-      "link": "https://www.france24.com/en/tv-shows/sports/20261207-ligue-1-marseille-up-to-2nd-place-after-defeating-nice-at-home",
-      "date": "Mon, 07 Dec 2026 06:46:11 GMT"
-    },
-    {
-      "src": "France 24",
-      "col": "#ef4444",
-      "text": "Malaysia resumes search for missing flight MH370 in a bid to provide ‘closure’ to families",
-      "link": "https://www.france24.com/en/asia-pacific/20261207-malaysia-resumes-search-for-missing-flight-mh370-in-a-bid-to-provide-closure-to-families",
-      "date": "Mon, 07 Dec 2026 06:27:18 GMT"
-    },
-    {
-      "src": "BBC World",
-      "col": "#bb1919",
-      "text": "New 23-hour-a-day Wall Street trading kicks off in Asia",
-      "link": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&amp;at_campaign=rss",
-      "date": "Mon, 07 Dec 2026 04:25:00 GMT"
-    },
-    {
-      "src": "BBC World",
-      "col": "#bb1919",
-      "text": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
-      "link": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&amp;at_campaign=rss",
-      "date": "Mon, 07 Dec 2026 00:45:21 GMT"
     },
     {
       "src": "Sky News",
@@ -241,13 +360,6 @@
       "date": "Sun, 06 Dec 2026 20:47:00 +0000"
     },
     {
-      "src": "BBC World",
-      "col": "#bb1919",
-      "text": "Iran says women can ride motorcycles - but only if they wear a hijab",
-      "link": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo?at_medium=RSS&amp;at_campaign=rss",
-      "date": "Sun, 06 Dec 2026 16:45:42 GMT"
-    },
-    {
       "src": "RFI",
       "col": "#8b5cf6",
       "text": "Europe has 'no intention' of blockading Russia exclave, France FM says",
@@ -260,27 +372,6 @@
       "text": "Cholera fears grow in Yemen displacement camps as aid groups run short of funds",
       "link": "https://www.rfi.fr/en/international/20261206-cholera-fears-grow-in-yemen-displacement-camps-as-aid-groups-run-short-of-funds",
       "date": "Sun, 06 Dec 2026 13:48:38 GMT"
-    },
-    {
-      "src": "UN News",
-      "col": "#3b82f6",
-      "text": "Malawi: From surviving child marriage to running a business",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1168939",
-      "date": "Sun, 06 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "src": "UN News",
-      "col": "#3b82f6",
-      "text": "When harmony crosses borders",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1168942",
-      "date": "Sun, 06 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "src": "UN News",
-      "col": "#3b82f6",
-      "text": "Deadly fighting derails Ebola response in DR Congo",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1168941",
-      "date": "Sun, 06 Dec 2026 12:00:00 +0000"
     },
     {
       "src": "RFI",
@@ -325,27 +416,6 @@
       "date": "Sat, 05 Dec 2026 12:17:37 GMT"
     },
     {
-      "src": "UN News",
-      "col": "#3b82f6",
-      "text": "Indonesia: HIV treatment coverage jumps by nearly 50%",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1168940",
-      "date": "Sat, 05 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "src": "UN News",
-      "col": "#3b82f6",
-      "text": "World News in Brief: Violence returns to DR Congo, Russian attacks in Ukraine, Soil Day chocolate alert",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1168938",
-      "date": "Sat, 05 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "src": "UN News",
-      "col": "#3b82f6",
-      "text": "‘Paralysed’ Security Council stalls UN chief election",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1168937",
-      "date": "Sat, 05 Dec 2026 12:00:00 +0000"
-    },
-    {
       "src": "Sky News",
       "col": "#06b6d4",
       "text": "Eight hostages among 16 killed after gold mine attack",
@@ -358,20 +428,6 @@
       "text": "The historical and cultural ties that bind France to the Indian city of Pondicherry",
       "link": "https://www.rfi.fr/en/international/20261205-how-history-and-culture-still-bind-france-to-the-indian-city-of-pondicherry-sunayana-panda",
       "date": "Sat, 05 Dec 2026 10:29:19 GMT"
-    },
-    {
-      "src": "Sky News",
-      "col": "#06b6d4",
-      "text": "World may face &apos;unprecedented danger&apos; over &apos;exponential technological change&apos;, MI6 chief warns",
-      "link": "https://news.sky.com/story/british-spies-tracking-catastrophic-risks-involving-ai-and-chemical-weapons-mi6-chief-warns-13620184",
-      "date": "Sat, 05 Dec 2026 08:48:00 +0000"
-    },
-    {
-      "src": "Sky News",
-      "col": "#06b6d4",
-      "text": "Jensen Huang said &apos;I don&apos;t know&apos; more than 100 times in closed-door testimony",
-      "link": "https://news.sky.com/story/jensen-huang-said-i-dont-know-more-than-100-times-in-closed-door-us-government-interview-13620164",
-      "date": "Sat, 05 Dec 2026 07:21:00 +0000"
     },
     {
       "src": "RFI",
@@ -393,62 +449,6 @@
       "text": "A ‘Black Mirror’-Inspired Book for the Age of Runaway AI",
       "link": "https://foreignpolicy.com/2026/12/04/international-fiction-releases-zachary-mason-fabrications-tamer-nafar-3gs/",
       "date": "Fri, 04 Dec 2026 20:21:34 +0000"
-    },
-    {
-      "src": "Foreign Policy",
-      "col": "#1a73e8",
-      "text": "The Paradox of India’s Turn Toward Europe",
-      "link": "https://foreignpolicy.com/2026/12/04/raja-mohan-book-india-pivots-to-europe-modi-russia-ukraine-war-strategy-geopolitics-middle-powers/",
-      "date": "Fri, 04 Dec 2026 20:00:49 +0000"
-    },
-    {
-      "src": "Foreign Policy",
-      "col": "#1a73e8",
-      "text": "The Trouble With ‘La Bola Negra’",
-      "link": "https://foreignpolicy.com/2026/12/04/la-bola-negra-spain-film-movie-review-history/",
-      "date": "Fri, 04 Dec 2026 19:30:16 +0000"
-    },
-    {
-      "src": "Foreign Policy",
-      "col": "#1a73e8",
-      "text": "The U.S.-China AI ‘Race’ Is Practically Meaningless",
-      "link": "https://foreignpolicy.com/2026/12/04/us-china-ai-race-nvidia-jensen-huang-senate-hearing/",
-      "date": "Fri, 04 Dec 2026 18:55:58 +0000"
-    },
-    {
-      "src": "Foreign Policy",
-      "col": "#1a73e8",
-      "text": "Why Socialism Failed in Spain",
-      "link": "https://foreignpolicy.com/2026/12/04/pedro-sanchez-socialism-failed-spain-election/",
-      "date": "Fri, 04 Dec 2026 16:16:12 +0000"
-    },
-    {
-      "src": "Foreign Policy",
-      "col": "#1a73e8",
-      "text": "Ecuadorian Voters Rebuke Noboa in Local Elections",
-      "link": "https://foreignpolicy.com/2026/12/04/ecuador-elections-noboa-trump-us-security-boat-strikes/",
-      "date": "Fri, 04 Dec 2026 13:00:58 +0000"
-    },
-    {
-      "src": "UN News",
-      "col": "#3b82f6",
-      "text": "‘We’re short of scale’: UN food agency seeks nearly $3 billion to help 80 million people produce their own food",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1168936",
-      "date": "Fri, 04 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "src": "UN News",
-      "col": "#3b82f6",
-      "text": "Gaza: Suspected meningitis cases quadruple",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1168934",
-      "date": "Fri, 04 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "src": "Sky News",
-      "col": "#06b6d4",
-      "text": "US fighter jet goes down over Strait of Hormuz",
-      "link": "https://news.sky.com/story/us-fighter-jet-goes-down-over-strait-of-hormuz-13618876",
-      "date": "Fri, 04 Dec 2026 00:01:00 +0000"
     }
   ]
 }
