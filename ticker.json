@@ -1,132 +1,349 @@
 {
-  "updated": "2026-12-08T08:50:24.078Z",
+  "updated": "2026-12-08T20:58:56.970Z",
   "count": 64,
   "items": [
     {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "Changi Airport launches service allowing travellers to skip baggage collection",
-      "link": "https://www.channelnewsasia.com/singapore/changi-airport-arrive-go-baggage-luggage-delivery-hotel-6634181",
-      "date": "Tue, 08 Dec 2026 16:43:47 +0800"
+      "src": "France 24",
+      "col": "#ef4444",
+      "text": "Ukraine's Zelensky urges US pressure on Russia as Trump threatens more funding cuts",
+      "link": "https://www.france24.com/en/ukraine-s-zelensky-urges-us-pressure-on-russia-as-trump-threatens-more-funding-cuts",
+      "date": "Tue, 08 Dec 2026 20:40:47 GMT"
     },
     {
       "src": "CNA",
       "col": "#84cc16",
-      "text": "China says supports global framework to ensure AI safety",
-      "link": "https://www.channelnewsasia.com/east-asia/china-says-supports-global-framework-ensure-ai-safety-6634766",
-      "date": "Tue, 08 Dec 2026 16:39:58 +0800"
+      "text": "McLaren seek review of Norris&#039;s Abu Dhabi GP penalty",
+      "link": "https://www.channelnewsasia.com/sport/mclaren-seek-review-norriss-abu-dhabi-gp-penalty-6641871",
+      "date": "Wed, 09 Dec 2026 04:38:56 +0800"
+    },
+    {
+      "src": "France 24",
+      "col": "#ef4444",
+      "text": "Trump appears to forget midterm elections have already happened",
+      "link": "https://www.france24.com/en/tv-shows/truth-or-fake/20261208-trump-appears-to-forget-midterm-elections-have-already-happened",
+      "date": "Tue, 08 Dec 2026 20:35:29 GMT"
     },
     {
       "src": "Al Jazeera",
       "col": "#f59e0b",
-      "text": "The Gambia shows why Africa must change more than its presidents",
-      "link": "https://www.aljazeera.com/opinions/2026/12/8/the-gambia-shows-why-africa-must-change-more-than-its-presidents?traffic_source=rss",
-      "date": "Tue, 08 Dec 2026 08:37:24 +0000"
+      "text": "Carney silent on attending Modi’s Toronto rally amid Sikh-Canadian concerns",
+      "link": "https://www.aljazeera.com/economy/2026/12/8/carney-silent-on-attending-modis-toronto-rally-amid-sikh-canadian-concerns?traffic_source=rss",
+      "date": "Tue, 08 Dec 2026 20:33:18 +0000"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "Can Qatar still mediate after Iran’s attack on its LNG carrier?",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/can-qatar-still-mediate-after-irans-attack-on-its-lng-carrier?traffic_source=rss",
+      "date": "Tue, 08 Dec 2026 20:32:03 +0000"
+    },
+    {
+      "src": "France 24",
+      "col": "#ef4444",
+      "text": "Satellite images show Russian military infrastructure build-up on Finnish border",
+      "link": "https://www.france24.com/en/satellite-images-show-russian-military-infrastructure-build-up-on-finnish-border",
+      "date": "Tue, 08 Dec 2026 20:29:41 GMT"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "Hezbollah urges nationwide strike in Lebanon over explosives case",
+      "link": "https://www.aljazeera.com/news/2026/12/8/hezbollah-urges-nationwide-strike-in-lebanon-over-explosives-case?traffic_source=rss",
+      "date": "Tue, 08 Dec 2026 20:29:18 +0000"
     },
     {
       "src": "CNA",
       "col": "#84cc16",
-      "text": "AI and cloud services are priority, with more investigations coming, EU&#039;s Ribera says",
-      "link": "https://www.channelnewsasia.com/business/ai-and-cloud-services-are-priority-more-investigations-coming-eus-ribera-says-6634776",
-      "date": "Tue, 08 Dec 2026 16:34:13 +0800"
+      "text": "Global debt hits record US$372 trillion as AI, sovereigns compete for cash",
+      "link": "https://www.channelnewsasia.com/world/global-debt-hits-record-ai-soverigns-china-us-6641721",
+      "date": "Wed, 09 Dec 2026 04:26:00 +0800"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "Jewish student disrupts AfD vote in German state parliament",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/jewish-student-disrupts-afd-vote-in-german-state-parliament?traffic_source=rss",
+      "date": "Tue, 08 Dec 2026 20:20:39 +0000"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "Australia&#039;s Woolworths says online services remain offline after cyberattack",
+      "link": "https://www.channelnewsasia.com/business/australias-woolworths-says-online-services-remain-offline-after-cyberattack-6641831",
+      "date": "Wed, 09 Dec 2026 04:20:23 +0800"
+    },
+    {
+      "src": "France 24",
+      "col": "#ef4444",
+      "text": "UNHCR launches campaign to improve refugees' access to higher education",
+      "link": "https://www.france24.com/en/video/20261208-unhcr-launches-campaign-to-improve-refugees-access-to-higher-education",
+      "date": "Tue, 08 Dec 2026 20:05:06 GMT"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "Nobel laureates urge AI lab employees to define limits of AI development",
+      "link": "https://www.channelnewsasia.com/business/nobel-laureates-urge-ai-lab-employees-define-limits-ai-development-6641816",
+      "date": "Wed, 09 Dec 2026 04:04:36 +0800"
+    },
+    {
+      "src": "France 24",
+      "col": "#ef4444",
+      "text": "Protests in Magdeburg as AfD's Siegmund wins Saxony-Anhalt state premiership",
+      "link": "https://www.france24.com/en/protests-in-magdeburg-as-afd-s-siegmund-wins-saxony-anhalt-state-premiership",
+      "date": "Tue, 08 Dec 2026 19:55:40 GMT"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "NYC Mayor Zohran Mamdani unveils bold tax plan to fund public programmes",
+      "link": "https://www.aljazeera.com/economy/2026/12/8/nyc-mayor-zohran-mamdani-unveils-bold-tax-plan-to-fund-public-programmes?traffic_source=rss",
+      "date": "Tue, 08 Dec 2026 19:51:10 +0000"
+    },
+    {
+      "src": "France 24",
+      "col": "#ef4444",
+      "text": "How to rebuild Syria? Still all to do two years after the fall of Assad",
+      "link": "https://www.france24.com/en/tv-shows/the-debate/20261208-how-to-rebuild-syria-still-all-to-do-two-years-after-the-fall-of-assad",
+      "date": "Tue, 08 Dec 2026 19:46:25 GMT"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "What are Trump’s third-country deportations, and are they legal?",
+      "link": "https://www.aljazeera.com/news/2026/12/8/what-are-trumps-third-country-deportations-and-are-they-legal?traffic_source=rss",
+      "date": "Tue, 08 Dec 2026 19:39:18 +0000"
+    },
+    {
+      "src": "France 24",
+      "col": "#ef4444",
+      "text": "AfD forms Germany's first far-right state govt since World War II",
+      "link": "https://www.france24.com/en/afd-forms-germany-s-first-far-right-state-govt-since-world-war-ii",
+      "date": "Tue, 08 Dec 2026 19:37:33 GMT"
+    },
+    {
+      "src": "France 24",
+      "col": "#ef4444",
+      "text": "Hezbollah calls for nationwide strike as President Aoun vows to pursue explosives case",
+      "link": "https://www.france24.com/en/middle-east/20261208-hezbollah-calls-for-nationwide-strike-as-president-aoun-vows-to-pursue-explosives-case",
+      "date": "Tue, 08 Dec 2026 19:35:20 GMT"
     },
     {
       "src": "BBC World",
       "col": "#bb1919",
-      "text": "Germany facing watershed as far-right AfD nears real power for first time",
+      "text": "Alexandria Ocasio-Cortez to run for Senate in 2028",
+      "link": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&amp;at_campaign=rss",
+      "date": "Tue, 08 Dec 2026 19:31:06 GMT"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "Horse racing-Champion jockey Loughnane breaks 79-year-old British flat wins record",
+      "link": "https://www.channelnewsasia.com/sport/horse-racing-champion-jockey-loughnane-breaks-79-year-old-british-flat-wins-record-6641781",
+      "date": "Wed, 09 Dec 2026 03:30:34 +0800"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "Hadjar ends the season on a high after final day of F1 testing",
+      "link": "https://www.channelnewsasia.com/sport/hadjar-ends-season-high-after-final-day-f1-testing-6641771",
+      "date": "Wed, 09 Dec 2026 03:24:41 +0800"
+    },
+    {
+      "src": "BBC World",
+      "col": "#bb1919",
+      "text": "Batman and Daredevil comic book author Frank Miller dies at 69",
+      "link": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&amp;at_campaign=rss",
+      "date": "Tue, 08 Dec 2026 19:15:56 GMT"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "French startup Alatyr targets first data centre in space by 2030",
+      "link": "https://www.channelnewsasia.com/business/french-startup-alatyr-targets-first-data-centre-in-space-2030-6641746",
+      "date": "Wed, 09 Dec 2026 03:08:50 +0800"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "Syrians celebrate two years since ouster of Assad dynasty",
+      "link": "https://www.aljazeera.com/news/2026/12/8/syrians-celebrate-two-years-since-ouster-of-assad-dynasty?traffic_source=rss",
+      "date": "Tue, 08 Dec 2026 19:08:48 +0000"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "US surveillance agency pledges to work with AI firms against foreign actors",
+      "link": "https://www.aljazeera.com/news/2026/12/8/us-surveillance-agency-pledges-to-work-with-ai-firms-against-foreign-actors?traffic_source=rss",
+      "date": "Tue, 08 Dec 2026 19:06:37 +0000"
+    },
+    {
+      "src": "BBC World",
+      "col": "#bb1919",
+      "text": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+      "link": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&amp;at_campaign=rss",
+      "date": "Tue, 08 Dec 2026 18:58:15 GMT"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "Microsoft sounds alarm on AI risks, urges self-improvement limits",
+      "link": "https://www.channelnewsasia.com/world/microsoft-ai-president-brad-smith-slowdown-anthropic-6641701",
+      "date": "Wed, 09 Dec 2026 02:44:26 +0800"
+    },
+    {
+      "src": "BBC World",
+      "col": "#bb1919",
+      "text": "World on borrowed time with AI safety, Microsoft warns",
+      "link": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&amp;at_campaign=rss",
+      "date": "Tue, 08 Dec 2026 17:47:05 GMT"
+    },
+    {
+      "src": "BBC World",
+      "col": "#bb1919",
+      "text": "Estonia questions whether Nato ready to fend off Russian threat by 2030",
+      "link": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po?at_medium=RSS&amp;at_campaign=rss",
+      "date": "Tue, 08 Dec 2026 17:18:43 GMT"
+    },
+    {
+      "src": "BBC World",
+      "col": "#bb1919",
+      "text": "Far right takes power in German state for first time since World War Two",
       "link": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&amp;at_campaign=rss",
-      "date": "Tue, 08 Dec 2026 08:30:45 GMT"
+      "date": "Tue, 08 Dec 2026 16:56:50 GMT"
     },
     {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "Brazil proposes tax on Big Tech companies",
-      "link": "https://www.aljazeera.com/news/2026/12/8/brazil-proposes-tax-on-big-tech-companies?traffic_source=rss",
-      "date": "Tue, 08 Dec 2026 08:30:43 +0000"
+      "src": "RFI",
+      "col": "#8b5cf6",
+      "text": "French TikTok star under house arrest in Kazakhstan after 'racist' airport clash",
+      "link": "https://www.rfi.fr/en/international/20261208-french-tiktok-star-under-house-arrest-in-kazakhstan-after-racist-airport-clash",
+      "date": "Tue, 08 Dec 2026 15:59:46 GMT"
     },
     {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "Hong Kong police probe 11 reports of unauthorised HSBC ATM withdrawals in Britain",
-      "link": "https://www.channelnewsasia.com/east-asia/hong-kong-police-unauthorised-hsbc-atm-withdrawals-britain-6634511",
-      "date": "Tue, 08 Dec 2026 16:29:00 +0800"
+      "src": "RFI",
+      "col": "#8b5cf6",
+      "text": "Turkey-Africa summit delay exposes Ankara's diplomatic tightrope in Libya",
+      "link": "https://www.rfi.fr/en/podcasts/international-report/20261208-turkey-africa-summit-delay-exposes-ankara-s-diplomatic-tightrope-in-libya",
+      "date": "Tue, 08 Dec 2026 15:54:21 GMT"
     },
     {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "At least 4 dead in southern India in suspected Nipah outbreak",
-      "link": "https://www.channelnewsasia.com/asia/india-nipah-outbreak-dead-telangana-6632836",
-      "date": "Tue, 08 Dec 2026 16:26:00 +0800"
-    },
-    {
-      "src": "France 24",
-      "col": "#ef4444",
-      "text": "'Eisenkot must be on his guard at all times: Master politician Netanyahu will fight to topple govt'",
-      "link": "https://www.france24.com/en/tv-shows/spotlight/20261208-eisenkot-must-be-on-his-guard-at-all-times-master-politician-netanyahu-will-fight-to-topple-govt",
-      "date": "Tue, 08 Dec 2026 08:10:52 GMT"
-    },
-    {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "Amazon, Microsoft ordered to comply with EU’s Big Tech gatekeeper rules",
-      "link": "https://www.channelnewsasia.com/business/amazon-microsoft-ordered-comply-eus-big-tech-gatekeeper-rules-6634091",
-      "date": "Tue, 08 Dec 2026 16:06:08 +0800"
+      "src": "Foreign Policy",
+      "col": "#1a73e8",
+      "text": "Beware a Frozen Water War",
+      "link": "https://foreignpolicy.com/2026/12/08/hormuz-oil-gas-trump-iran-china-blockade-water-war/",
+      "date": "Tue, 08 Dec 2026 15:49:46 +0000"
     },
     {
       "src": "BBC World",
       "col": "#bb1919",
-      "text": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
-      "link": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&amp;at_campaign=rss",
-      "date": "Tue, 08 Dec 2026 08:04:14 GMT"
+      "text": "French right-winger Lisnard shakes up presidential race and challenges front-runners",
+      "link": "https://www.bbc.co.uk/news/articles/cr930x87qz7go?at_medium=RSS&amp;at_campaign=rss",
+      "date": "Tue, 08 Dec 2026 15:16:32 GMT"
     },
     {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "Sandpapergate overshadows Australia&#039;s backyard squabble with New Zealand",
-      "link": "https://www.channelnewsasia.com/sport/sandpapergate-overshadows-australias-backyard-squabble-new-zealand-6633941",
-      "date": "Tue, 08 Dec 2026 16:02:20 +0800"
+      "src": "RFI",
+      "col": "#8b5cf6",
+      "text": "Syria marks two years since Assad's fall as Sharaa vows to rebuild",
+      "link": "https://www.rfi.fr/en/international/20261208-syria-marks-two-years-since-assad-s-fall-as-sharaa-vows-to-rebuild",
+      "date": "Tue, 08 Dec 2026 14:33:11 GMT"
     },
     {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "Afghanistan says at least three soldiers killed in Pakistani strike",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/afghanistan-says-at-least-three-soldiers-killed-in-pakistani-strike?traffic_source=rss",
-      "date": "Tue, 08 Dec 2026 08:00:47 +0000"
+      "src": "Sky News",
+      "col": "#06b6d4",
+      "text": "UK receives first gas shipment loaded since Iran war",
+      "link": "https://news.sky.com/story/uk-receives-first-gas-tanker-loaded-since-iran-war-13621450",
+      "date": "Tue, 08 Dec 2026 13:40:00 +0000"
     },
     {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "Afghan authorities say Pakistani airstrike kills 3 security personnel",
-      "link": "https://www.channelnewsasia.com/asia/afghan-authorities-say-pakistani-airstrike-kills-3-security-personnel-6631821",
-      "date": "Tue, 08 Dec 2026 15:52:40 +0800"
+      "src": "Sky News",
+      "col": "#06b6d4",
+      "text": "Three charged with conspiring to divert Nvidia technology to China",
+      "link": "https://news.sky.com/story/three-people-charged-with-conspiring-to-divert-nvidia-technology-to-china-13621512",
+      "date": "Tue, 08 Dec 2026 12:08:00 +0000"
     },
     {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "Indonesia evacuates more than 3,600 from riot-hit city in Papua",
-      "link": "https://www.aljazeera.com/news/2026/12/8/indonesia-evacuates-more-than-3600-from-riot-hit-city-in-papua?traffic_source=rss",
-      "date": "Tue, 08 Dec 2026 07:51:31 +0000"
+      "src": "UN News",
+      "col": "#3b82f6",
+      "text": "Gender-based violence surges across crises worldwide as UN agency launches critical aid appeal",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1168962",
+      "date": "Tue, 08 Dec 2026 12:00:00 +0000"
     },
     {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "Gunmen storm hospital in bid to free suspected Brazilian crime boss",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/gunmen-storm-hospital-in-bid-to-free-suspected-brazilian-crime-boss?traffic_source=rss",
-      "date": "Tue, 08 Dec 2026 07:50:11 +0000"
+      "src": "UN News",
+      "col": "#3b82f6",
+      "text": "Nearly 4 million Syrians return home two years after political transition",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1168961",
+      "date": "Tue, 08 Dec 2026 12:00:00 +0000"
     },
     {
-      "src": "France 24",
-      "col": "#ef4444",
-      "text": "Two years after Assad’s fall, Syrians face rebuilding challenges",
-      "link": "https://www.france24.com/en/middle-east/20261208-two-years-after-assad-fall-syrians-face-rebuilding-challenges",
-      "date": "Tue, 08 Dec 2026 07:28:42 GMT"
+      "src": "UN News",
+      "col": "#3b82f6",
+      "text": "Ebola patients treated under gunfire as violence threatens DR Congo response",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1168959",
+      "date": "Tue, 08 Dec 2026 12:00:00 +0000"
     },
     {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "Palestine Weekly: Eisenkot announces new coalition, amid settler pogroms",
-      "link": "https://www.aljazeera.com/news/2026/12/8/palestine-weekly-eisenkot-announces-new-coalition-amid-settler-pogroms?traffic_source=rss",
-      "date": "Tue, 08 Dec 2026 07:28:35 +0000"
+      "src": "UN News",
+      "col": "#3b82f6",
+      "text": "Security Council LIVE: Tackling drug trafficking in Africa",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1168958",
+      "date": "Tue, 08 Dec 2026 12:00:00 +0000"
+    },
+    {
+      "src": "UN News",
+      "col": "#3b82f6",
+      "text": "Drone strikes force children underground as Ukraine enters ‘deadliest winter’",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1168957",
+      "date": "Tue, 08 Dec 2026 12:00:00 +0000"
+    },
+    {
+      "src": "UN News",
+      "col": "#3b82f6",
+      "text": "World News in Brief: First UN youth townhall, Security Council adopts tool to protect healthcare in wars, condemns terrorist attacks in Pakistan",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1168955",
+      "date": "Tue, 08 Dec 2026 12:00:00 +0000"
+    },
+    {
+      "src": "UN News",
+      "col": "#3b82f6",
+      "text": "Aiming Higher initiative increases education opportunities for young refugees",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1168954",
+      "date": "Tue, 08 Dec 2026 12:00:00 +0000"
+    },
+    {
+      "src": "UN News",
+      "col": "#3b82f6",
+      "text": "‘Water is life’: From Guterres to Youssou N’Dour, Abu Dhabi conference opens with a call to act",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1168952",
+      "date": "Tue, 08 Dec 2026 12:00:00 +0000"
+    },
+    {
+      "src": "RFI",
+      "col": "#8b5cf6",
+      "text": "AfD forms Germany's first far-right state govt since World War II",
+      "link": "https://www.rfi.fr/en/international/20261208-afd-forms-germany-s-first-far-right-state-govt-since-world-war-ii",
+      "date": "Tue, 08 Dec 2026 11:55:44 GMT"
+    },
+    {
+      "src": "Foreign Policy",
+      "col": "#1a73e8",
+      "text": "Israel Is Settling on Qatar as Its New Enemy",
+      "link": "https://foreignpolicy.com/2026/12/08/israel-qatar-enemy-gaza-hamas-eisenkot-netanyahu/",
+      "date": "Tue, 08 Dec 2026 10:45:42 +0000"
+    },
+    {
+      "src": "Foreign Policy",
+      "col": "#1a73e8",
+      "text": "India’s Great Trade Pivot",
+      "link": "https://foreignpolicy.com/2026/12/08/india-modi-trade-eu-us-canada-west-economy-geopolitics-alignment/",
+      "date": "Tue, 08 Dec 2026 10:03:47 +0000"
+    },
+    {
+      "src": "RFI",
+      "col": "#8b5cf6",
+      "text": "UK to ban social media for under-16s from May",
+      "link": "https://www.rfi.fr/en/international/20261208-uk-to-ban-social-media-for-under-16s-from-may",
+      "date": "Tue, 08 Dec 2026 09:55:48 GMT"
     },
     {
       "src": "RFI",
@@ -136,53 +353,11 @@
       "date": "Tue, 08 Dec 2026 07:05:20 GMT"
     },
     {
-      "src": "France 24",
-      "col": "#ef4444",
-      "text": "Champions League: Paris Saint-Germain and Aston Villa set for rematch",
-      "link": "https://www.france24.com/en/tv-shows/sports/20261208-champions-league-paris-saint-germain-and-aston-villa-set-for-rematch",
-      "date": "Tue, 08 Dec 2026 07:01:27 GMT"
-    },
-    {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "Attacks on water systems are now a common feature of war",
-      "link": "https://www.aljazeera.com/opinions/2026/12/8/attacks-on-water-systems-are-now-a-common-feature-of-war?traffic_source=rss",
-      "date": "Tue, 08 Dec 2026 06:46:53 +0000"
-    },
-    {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "California sentences Park Fire arsonist to 34 years to life in prison",
-      "link": "https://www.aljazeera.com/news/2026/12/8/california-sentences-park-fire-arsonist-to-34-years-to-life-in-prison?traffic_source=rss",
-      "date": "Tue, 08 Dec 2026 06:38:08 +0000"
-    },
-    {
-      "src": "France 24",
-      "col": "#ef4444",
-      "text": "Germany’s AfD on the brink of forming first far-right govt in eastern state since WWII",
-      "link": "https://www.france24.com/en/europe/20261208-far-right-afd-on-brink-of-taking-power-in-east-german-state",
-      "date": "Tue, 08 Dec 2026 06:31:23 GMT"
-    },
-    {
-      "src": "BBC World",
-      "col": "#bb1919",
-      "text": "Two years after Assad, optimism gives way to realism in Syria",
-      "link": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo?at_medium=RSS&amp;at_campaign=rss",
-      "date": "Tue, 08 Dec 2026 05:53:15 GMT"
-    },
-    {
-      "src": "BBC World",
-      "col": "#bb1919",
-      "text": "Ethiopian athlete Frehiwot Gesese found dead at 20",
-      "link": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&amp;at_campaign=rss",
-      "date": "Tue, 08 Dec 2026 05:00:20 GMT"
-    },
-    {
-      "src": "France 24",
-      "col": "#ef4444",
-      "text": "Live: Trump threatens to pull troops, cut Ukraine aid if US government shuts down",
-      "link": "https://www.france24.com/en/europe/20261208-live-trump-threatens-troop-ukraine-cuts-if-us-government-shuts-down",
-      "date": "Tue, 08 Dec 2026 04:23:41 GMT"
+      "src": "Sky News",
+      "col": "#06b6d4",
+      "text": "Far-right party to govern German state for first time since Second World War",
+      "link": "https://news.sky.com/story/far-right-party-to-govern-german-state-for-first-time-since-second-world-war-13621391",
+      "date": "Tue, 08 Dec 2026 06:10:00 +0000"
     },
     {
       "src": "BBC World",
@@ -190,41 +365,6 @@
       "text": "North Koreans told to use app to donate for warships",
       "link": "https://www.bbc.co.uk/news/articles/c9gkl0ekemjko?at_medium=RSS&amp;at_campaign=rss",
       "date": "Tue, 08 Dec 2026 04:19:33 GMT"
-    },
-    {
-      "src": "France 24",
-      "col": "#ef4444",
-      "text": "Amnesty honours ‘extraordinary conscience’ of Gaza war critics",
-      "link": "https://www.france24.com/en/middle-east/20261208-amnesty-hands-rights-prize-to-critics-of-israel-s-gaza-war",
-      "date": "Tue, 08 Dec 2026 03:55:23 GMT"
-    },
-    {
-      "src": "France 24",
-      "col": "#ef4444",
-      "text": "Zelensky urges US to pressure Russia as Trump threatens to slash Ukraine aid",
-      "link": "https://www.france24.com/en/europe/20261208-zelensky-trump-ukraine-aid-russia-war",
-      "date": "Tue, 08 Dec 2026 03:12:40 GMT"
-    },
-    {
-      "src": "BBC World",
-      "col": "#bb1919",
-      "text": "Indigenous deaths in custody jump to record level in Australia",
-      "link": "https://www.bbc.co.uk/news/articles/c8n503dw9lxlo?at_medium=RSS&amp;at_campaign=rss",
-      "date": "Tue, 08 Dec 2026 02:28:45 GMT"
-    },
-    {
-      "src": "France 24",
-      "col": "#ef4444",
-      "text": "Nvidia agreed to undisclosed Chinese conditions to secure key technology",
-      "link": "https://www.france24.com/en/technology/20261208-nvidia-agreed-undisclosed-chinese-conditions-secure-key-technology",
-      "date": "Tue, 08 Dec 2026 01:52:27 GMT"
-    },
-    {
-      "src": "BBC World",
-      "col": "#bb1919",
-      "text": "'Not good' - Nvidia's top lawyer details finding out about Jensen Huang's affair with alleged spy",
-      "link": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&amp;at_campaign=rss",
-      "date": "Tue, 08 Dec 2026 01:09:29 GMT"
     },
     {
       "src": "Sky News",
@@ -255,13 +395,6 @@
       "date": "Mon, 07 Dec 2026 20:24:57 +0000"
     },
     {
-      "src": "BBC World",
-      "col": "#bb1919",
-      "text": "Belgian murderer swaps clothes with daughter to escape prison",
-      "link": "https://www.bbc.co.uk/news/articles/cw23j99l87y8o?at_medium=RSS&amp;at_campaign=rss",
-      "date": "Mon, 07 Dec 2026 17:08:23 GMT"
-    },
-    {
       "src": "Foreign Policy",
       "col": "#1a73e8",
       "text": "The U.S. Is Stuck in the Middle East Indefinitely",
@@ -283,62 +416,6 @@
       "date": "Mon, 07 Dec 2026 14:00:31 +0000"
     },
     {
-      "src": "UN News",
-      "col": "#3b82f6",
-      "text": "World News in Brief: Heavy rains in Gaza, hunger worsens in Yemen, drone attacks in Sudan",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1168951",
-      "date": "Mon, 07 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "src": "UN News",
-      "col": "#3b82f6",
-      "text": "Security Council LIVE: Updates on Iran’s nuclear programme",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1168949",
-      "date": "Mon, 07 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "src": "UN News",
-      "col": "#3b82f6",
-      "text": "General Assembly reaffirms support for UNRWA and warns against dismantling agency",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1168950",
-      "date": "Mon, 07 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "src": "UN News",
-      "col": "#3b82f6",
-      "text": "Live: Myanmar crisis in the spotlight",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1168947",
-      "date": "Mon, 07 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "src": "UN News",
-      "col": "#3b82f6",
-      "text": "Lebanon: Two years after conflict, return is not recovery for displaced families",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1168946",
-      "date": "Mon, 07 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "src": "UN News",
-      "col": "#3b82f6",
-      "text": "DR Congo: UN Commission calls for urgent action to protect civilians amid renewed violence",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1168945",
-      "date": "Mon, 07 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "src": "UN News",
-      "col": "#3b82f6",
-      "text": "Guterres: International humanitarian law under serious attack worldwide",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1168944",
-      "date": "Mon, 07 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "src": "UN News",
-      "col": "#3b82f6",
-      "text": "Humanitarians seek $37 billion for aid operations in 2027",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1168943",
-      "date": "Mon, 07 Dec 2026 12:00:00 +0000"
-    },
-    {
       "src": "Sky News",
       "col": "#06b6d4",
       "text": "Key member of sadistic online network sentenced for murder in cyber grooming case",
@@ -353,13 +430,6 @@
       "date": "Mon, 07 Dec 2026 08:49:00 +0000"
     },
     {
-      "src": "Foreign Policy",
-      "col": "#1a73e8",
-      "text": "To Filibuster Reform or Not to Filibuster Reform",
-      "link": "https://foreignpolicy.com/2026/12/07/filibuster-reform-us-senate-democrats-congress-history/",
-      "date": "Mon, 07 Dec 2026 07:57:17 +0000"
-    },
-    {
       "src": "Sky News",
       "col": "#06b6d4",
       "text": "Eisenkot says he has reached deal to become Israel&apos;s next prime minister",
@@ -367,16 +437,9 @@
       "date": "Mon, 07 Dec 2026 00:05:00 +0000"
     },
     {
-      "src": "Sky News",
-      "col": "#06b6d4",
-      "text": "F-16 went down after &apos;incorrect targeting&apos; by another US aircraft",
-      "link": "https://news.sky.com/story/f-16-went-down-near-strait-of-hormuz-after-incorrect-targeting-by-another-us-aircraft-13620992",
-      "date": "Sun, 06 Dec 2026 20:47:00 +0000"
-    },
-    {
       "src": "RFI",
       "col": "#8b5cf6",
-      "text": "Europe has 'no intention' of blockading Russia exclave, France FM says",
+      "text": "Europe has 'no intention' of blockading Russian exclave, French FM says",
       "link": "https://www.rfi.fr/en/international/20261206-europe-has-no-intention-of-blockading-russia-exclave-france-fm-says",
       "date": "Sun, 06 Dec 2026 14:01:03 GMT"
     },
@@ -386,69 +449,6 @@
       "text": "Cholera fears grow in Yemen displacement camps as aid groups run short of funds",
       "link": "https://www.rfi.fr/en/international/20261206-cholera-fears-grow-in-yemen-displacement-camps-as-aid-groups-run-short-of-funds",
       "date": "Sun, 06 Dec 2026 13:48:38 GMT"
-    },
-    {
-      "src": "RFI",
-      "col": "#8b5cf6",
-      "text": "Northern Cyprus votes in parliamentary, local elections",
-      "link": "https://www.rfi.fr/en/international/20261206-northern-cyprus-votes-in-parliamentary-local-elections",
-      "date": "Sun, 06 Dec 2026 08:55:35 GMT"
-    },
-    {
-      "src": "RFI",
-      "col": "#8b5cf6",
-      "text": "Israel says killed Hamas military commander in Gaza",
-      "link": "https://www.rfi.fr/en/international/20261206-israel-says-killed-hamas-military-commander-in-gaza",
-      "date": "Sun, 06 Dec 2026 08:47:13 GMT"
-    },
-    {
-      "src": "RFI",
-      "col": "#8b5cf6",
-      "text": "France's Le Pen meets Meloni with eye on new European alliances",
-      "link": "https://www.rfi.fr/en/international/20261206-france-s-le-pen-meets-meloni-with-eye-on-new-european-alliances",
-      "date": "Sun, 06 Dec 2026 06:23:42 GMT"
-    },
-    {
-      "src": "Sky News",
-      "col": "#06b6d4",
-      "text": "Human remains found after shark attacks surfer in Australia",
-      "link": "https://news.sky.com/story/human-remains-found-after-shark-attack-on-surfer-in-australia-13620642",
-      "date": "Sun, 06 Dec 2026 02:30:00 +0000"
-    },
-    {
-      "src": "Sky News",
-      "col": "#06b6d4",
-      "text": "MI6 chief warns of weaponised Russian lies boosted by AI during key election year",
-      "link": "https://news.sky.com/story/mi6-chief-blaise-metreweli-warns-of-russian-lies-boosted-by-ai-set-to-sway-key-european-elections-13620602",
-      "date": "Sun, 06 Dec 2026 00:00:00 +0000"
-    },
-    {
-      "src": "RFI",
-      "col": "#8b5cf6",
-      "text": "UK spy chief urges collective action over AI 'peril'",
-      "link": "https://www.rfi.fr/en/international/20261205-uk-spy-chief-urges-collective-action-over-ai-peril",
-      "date": "Sat, 05 Dec 2026 12:17:37 GMT"
-    },
-    {
-      "src": "RFI",
-      "col": "#8b5cf6",
-      "text": "The historical and cultural ties that bind France to the Indian city of Pondicherry",
-      "link": "https://www.rfi.fr/en/international/20261205-how-history-and-culture-still-bind-france-to-the-indian-city-of-pondicherry-sunayana-panda",
-      "date": "Sat, 05 Dec 2026 10:29:19 GMT"
-    },
-    {
-      "src": "Foreign Policy",
-      "col": "#1a73e8",
-      "text": "Russia Cites Fake Phone Call to Nix European Role in Peace Talks",
-      "link": "https://foreignpolicy.com/2026/12/04/burnham-macron-fake-phone-call-ukraine-russia-peace-talks/",
-      "date": "Fri, 04 Dec 2026 22:24:32 +0000"
-    },
-    {
-      "src": "Foreign Policy",
-      "col": "#1a73e8",
-      "text": "A ‘Black Mirror’-Inspired Book for the Age of Runaway AI",
-      "link": "https://foreignpolicy.com/2026/12/04/international-fiction-releases-zachary-mason-fabrications-tamer-nafar-3gs/",
-      "date": "Fri, 04 Dec 2026 20:21:34 +0000"
     }
   ]
 }
