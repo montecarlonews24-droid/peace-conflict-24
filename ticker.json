@@ -1,27 +1,244 @@
 {
-  "updated": "2026-12-16T07:32:41.115Z",
-  "count": 64,
+  "updated": "2026-12-16T18:29:31.807Z",
+  "count": 56,
   "items": [
     {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "Trump’s G20 photo lineup sparks debate as UK’s Burnham put at the back",
-      "link": "https://www.aljazeera.com/news-analysis/2026/12/16/trumps-g20-photo-lineup-sparks-debate-as-uks-burnham-put-at-the-back?traffic_source=rss",
-      "date": "Wed, 16 Dec 2026 07:24:57 +0000"
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "Spain not hosting 2030 World Cup final would be &#039;unfair and unacceptable&#039;, says Louzan",
+      "link": "https://www.channelnewsasia.com/sport/spain-not-hosting-2030-world-cup-final-would-be-unfair-and-unacceptable-says-louzan-6721196",
+      "date": "Thu, 17 Dec 2026 02:13:39 +0800"
+    },
+    {
+      "src": "BBC World",
+      "col": "#bb1919",
+      "text": "Two UN peacekeepers killed by Israeli artillery in southern Syria, Guterres says",
+      "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&amp;at_campaign=rss",
+      "date": "Wed, 16 Dec 2026 18:08:21 GMT"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "JPMorgan, Bank of America to help finance US chip plants, Nikkei reports",
+      "link": "https://www.channelnewsasia.com/business/jpmorgan-bank-america-help-finance-us-chip-plants-nikkei-reports-6721186",
+      "date": "Thu, 17 Dec 2026 02:04:05 +0800"
     },
     {
       "src": "France 24",
       "col": "#ef4444",
-      "text": "Paris-SG eye Intercontinental Cup double as Mamelodi Sundowns dream of upset",
-      "link": "https://www.france24.com/en/tv-shows/sports/20261216-paris-sg-eye-intercontinental-cup-double-as-mamelodi-sundowns-dream-of-upset",
-      "date": "Wed, 16 Dec 2026 07:12:28 GMT"
+      "text": "Is Europe ready to fight a hybrid war?",
+      "link": "https://www.france24.com/en/video/20261216-is-europe-ready-to-fight-a-hybrid-war",
+      "date": "Wed, 16 Dec 2026 18:03:29 GMT"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "Incoming House Speaker Jeffries backs mandatory AI safety tests",
+      "link": "https://www.channelnewsasia.com/business/incoming-house-speaker-jeffries-backs-mandatory-ai-safety-tests-6721171",
+      "date": "Thu, 17 Dec 2026 02:01:14 +0800"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "PSG beat Mamelodi Sundowns to retain Intercontinental Cup",
+      "link": "https://www.channelnewsasia.com/sport/psg-beat-mamelodi-sundowns-retain-intercontinental-cup-6721176",
+      "date": "Thu, 17 Dec 2026 01:59:55 +0800"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "EU countries to vote on &#039;Made in Europe&#039; proposal dropping Japan, South Korea",
+      "link": "https://www.channelnewsasia.com/business/eu-countries-vote-made-in-europe-proposal-dropping-japan-south-korea-6721181",
+      "date": "Thu, 17 Dec 2026 01:58:54 +0800"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "India and the EU sign &#039;mother of all deals&#039; as they build trade partnerships away from the US",
+      "link": "https://www.channelnewsasia.com/world/india-eu-trade-sign-mother-all-deals-6721151",
+      "date": "Thu, 17 Dec 2026 01:58:08 +0800"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "Emerging markets lose their shine as Fed tests two-year rally",
+      "link": "https://www.channelnewsasia.com/business/emerging-markets-lose-their-shine-fed-tests-two-year-rally-6721161",
+      "date": "Thu, 17 Dec 2026 01:55:22 +0800"
     },
     {
       "src": "Al Jazeera",
       "col": "#f59e0b",
-      "text": "Should AI be shaped by faith?",
-      "link": "https://www.aljazeera.com/video/doha-debates/2026/12/16/should-ai-be-shaped-by-faith?traffic_source=rss",
-      "date": "Wed, 16 Dec 2026 07:12:22 +0000"
+      "text": "Palestinian conjoined twins die in Gaza amid shortage of medical supplies",
+      "link": "https://www.aljazeera.com/news/2026/12/16/palestinian-conjoined-twins-die-in-gaza-amid-shortage-of-medical-supplies?traffic_source=rss",
+      "date": "Wed, 16 Dec 2026 17:52:13 +0000"
+    },
+    {
+      "src": "BBC World",
+      "col": "#bb1919",
+      "text": "Florida couple charged after pet raccoon kills baby at nursery",
+      "link": "https://www.bbc.co.uk/news/articles/cxlyl4ey63lqo?at_medium=RSS&amp;at_campaign=rss",
+      "date": "Wed, 16 Dec 2026 17:46:06 GMT"
+    },
+    {
+      "src": "BBC World",
+      "col": "#bb1919",
+      "text": "Cuba says it is releasing more than 700 prisoners ahead of Christmas",
+      "link": "https://www.bbc.co.uk/news/articles/cqvg200n0877o?at_medium=RSS&amp;at_campaign=rss",
+      "date": "Wed, 16 Dec 2026 17:45:34 GMT"
+    },
+    {
+      "src": "France 24",
+      "col": "#ef4444",
+      "text": "\"There is no democracy without free, independent, verified and balanced information\"",
+      "link": "https://www.france24.com/en/europe/20261216-there-is-no-democracy-without-free-independent-verified-and-balanced-information",
+      "date": "Wed, 16 Dec 2026 17:19:41 GMT"
+    },
+    {
+      "src": "France 24",
+      "col": "#ef4444",
+      "text": "\"People need reliable information to make their own opinion based on facts\"",
+      "link": "https://www.france24.com/en/europe/20261216-people-need-reliable-information-to-make-their-own-opinion-based-on-facts",
+      "date": "Wed, 16 Dec 2026 17:19:24 GMT"
+    },
+    {
+      "src": "France 24",
+      "col": "#ef4444",
+      "text": "\"Our media are under attack, especially when our brands are impersonated by fake identities\"",
+      "link": "https://www.france24.com/en/europe/20261216-our-media-are-under-attack-especially-when-our-brands-are-impersonated-by-fake-identities",
+      "date": "Wed, 16 Dec 2026 17:19:06 GMT"
+    },
+    {
+      "src": "France 24",
+      "col": "#ef4444",
+      "text": "\"The Democracy Shield is also about protecting journalists that are more and more under pressure\"",
+      "link": "https://www.france24.com/en/europe/20261216-the-democracy-shield-is-also-about-protecting-journalists-that-are-more-and-more-under-pressure",
+      "date": "Wed, 16 Dec 2026 17:18:46 GMT"
+    },
+    {
+      "src": "France 24",
+      "col": "#ef4444",
+      "text": "\"We can never be complacent about the risk of interference in our elections\"",
+      "link": "https://www.france24.com/en/europe/20261216-we-can-never-be-complacent-about-the-risk-of-interference-in-our-elections",
+      "date": "Wed, 16 Dec 2026 17:18:24 GMT"
+    },
+    {
+      "src": "France 24",
+      "col": "#ef4444",
+      "text": "\"We need independent and trustworthy information so that people can make up their mind\"",
+      "link": "https://www.france24.com/en/europe/20261216-we-need-independent-and-trustworthy-information-so-that-people-can-make-up-their-mind",
+      "date": "Wed, 16 Dec 2026 17:17:57 GMT"
+    },
+    {
+      "src": "France 24",
+      "col": "#ef4444",
+      "text": "Shocking video of farmed Norwegian salmon prompts call for ban",
+      "link": "https://www.france24.com/en/video/20261216-shocking-video-of-farmed-norwegian-salmon-prompts-call-for-ban",
+      "date": "Wed, 16 Dec 2026 17:16:50 GMT"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "Rohit runs riot against Sri Lanka as India roar back to level series",
+      "link": "https://www.channelnewsasia.com/sport/rohit-runs-riot-against-sri-lanka-india-roar-back-level-series-6721051",
+      "date": "Thu, 17 Dec 2026 00:55:27 +0800"
+    },
+    {
+      "src": "BBC World",
+      "col": "#bb1919",
+      "text": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
+      "link": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&amp;at_campaign=rss",
+      "date": "Wed, 16 Dec 2026 16:54:50 GMT"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "Live: Israeli shelling of UN position in Syria kills, wounds peacekeepers",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/16/live-israeli-shelling-of-un-position-in-syria-kills-wounds-peacekeepers?traffic_source=rss",
+      "date": "Wed, 16 Dec 2026 16:20:50 +0000"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "Jerusalem Daily: Israel strikes near Gaza girls’ school",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/jerusalem-daily-israel-strikes-near-gaza-girls-school?traffic_source=rss",
+      "date": "Wed, 16 Dec 2026 16:15:23 +0000"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "International coalition appeals to church leaders to act on Palestine",
+      "link": "https://www.aljazeera.com/news/2026/12/16/international-coalition-appeals-to-church-leaders-to-act-on-palestine?traffic_source=rss",
+      "date": "Wed, 16 Dec 2026 16:14:11 +0000"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "Israeli forces raid school, detain students in occupied West Bank",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/israeli-forces-raid-school-detain-students-in-occupied-west-bank?traffic_source=rss",
+      "date": "Wed, 16 Dec 2026 16:07:43 +0000"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "US states seek moratorium on AI development without safeguards",
+      "link": "https://www.aljazeera.com/news/2026/12/16/us-states-seek-moratorium-on-ai-development-without-safeguards?traffic_source=rss",
+      "date": "Wed, 16 Dec 2026 15:55:41 +0000"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "Beyond politics: Viral moments from this year’s G20 summit",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/beyond-politics-viral-moments-from-this-years-g20-summit?traffic_source=rss",
+      "date": "Wed, 16 Dec 2026 15:47:14 +0000"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "Israeli military ‘inadvertently’ fires on UN facility in southern Syria",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria-2?traffic_source=rss",
+      "date": "Wed, 16 Dec 2026 15:42:52 +0000"
+    },
+    {
+      "src": "RFI",
+      "col": "#8b5cf6",
+      "text": "Macron pushes back at Trump, calling on partners to help Ukraine 'hold ground'",
+      "link": "https://www.rfi.fr/en/international/20261216-macron-pushes-back-at-trump-calling-on-partners-to-help-ukraine-hold-ground",
+      "date": "Wed, 16 Dec 2026 15:40:23 GMT"
+    },
+    {
+      "src": "BBC World",
+      "col": "#bb1919",
+      "text": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+      "link": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&amp;at_campaign=rss",
+      "date": "Wed, 16 Dec 2026 14:22:58 GMT"
+    },
+    {
+      "src": "BBC World",
+      "col": "#bb1919",
+      "text": "France's National Rally criticised over plan to attend tribute to Auschwitz survivor",
+      "link": "https://www.bbc.co.uk/news/articles/cmpqrg33388yo?at_medium=RSS&amp;at_campaign=rss",
+      "date": "Wed, 16 Dec 2026 14:21:56 GMT"
+    },
+    {
+      "src": "BBC World",
+      "col": "#bb1919",
+      "text": "Former Ohio missionary jailed for 33 years for child sexual abuse in Haiti",
+      "link": "https://www.bbc.co.uk/news/articles/cj62pyx0zvlro?at_medium=RSS&amp;at_campaign=rss",
+      "date": "Wed, 16 Dec 2026 13:27:46 GMT"
+    },
+    {
+      "src": "RFI",
+      "col": "#8b5cf6",
+      "text": "EU fishing quota cuts put French coastal communities under pressure",
+      "link": "https://www.rfi.fr/en/international/20261216-eu-fishing-quota-cuts-put-french-coastal-communities-under-pressure",
+      "date": "Wed, 16 Dec 2026 12:04:59 GMT"
+    },
+    {
+      "src": "Foreign Policy",
+      "col": "#1a73e8",
+      "text": "France’s New Hope Is a Different Extreme Right",
+      "link": "https://foreignpolicy.com/2026/12/16/france-lisnard-election-president-le-pen-far-right/",
+      "date": "Wed, 16 Dec 2026 07:44:28 +0000"
     },
     {
       "src": "RFI",
@@ -31,172 +248,11 @@
       "date": "Wed, 16 Dec 2026 07:01:57 GMT"
     },
     {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "China enters 2027 with upper hand as US trade tensions rumble on",
-      "link": "https://www.channelnewsasia.com/east-asia/china-us-geopolitics-wrap-2027-tariffs-ai-critical-minerals-6719841",
-      "date": "Wed, 16 Dec 2026 14:59:39 +0800"
-    },
-    {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "Rowing Australia urges inclusion of beach sprint in Brisbane 2032 programme",
-      "link": "https://www.channelnewsasia.com/sport/rowing-australia-urges-inclusion-beach-sprint-in-brisbane-2032-programme-6719846",
-      "date": "Wed, 16 Dec 2026 14:55:44 +0800"
-    },
-    {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "India coal mine blast death toll rises to 18",
-      "link": "https://www.aljazeera.com/news/2026/12/16/india-coal-mine-blast-death-toll-rises-to-18?traffic_source=rss",
-      "date": "Wed, 16 Dec 2026 06:55:11 +0000"
-    },
-    {
-      "src": "France 24",
-      "col": "#ef4444",
-      "text": "French far-right party to attend Holocaust survivor’s tribute, defying family's wishes",
-      "link": "https://www.france24.com/en/france/20261216-french-far-right-party-to-attend-holocaust-survivor-s-tribute-defying-family-s-wishes",
-      "date": "Wed, 16 Dec 2026 06:41:58 GMT"
-    },
-    {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "Australia investigates wave of cyberattacks as Albanese urges AI safeguards",
-      "link": "https://www.aljazeera.com/news/2026/12/16/australia-investigates-wave-of-cyberattacks-as-albanese-urges-ai-safeguards?traffic_source=rss",
-      "date": "Wed, 16 Dec 2026 06:40:21 +0000"
-    },
-    {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "Iris Koh loses defamation suit against vaccine injury Telegram group founder",
-      "link": "https://www.channelnewsasia.com/singapore/iris-koh-defamation-vaccine-injury-telegram-beatrice-choong-6719421",
-      "date": "Wed, 16 Dec 2026 14:34:00 +0800"
-    },
-    {
-      "src": "France 24",
-      "col": "#ef4444",
-      "text": "How Russia is moving its hybrid warfare into space",
-      "link": "https://www.france24.com/en/technology/20261216-how-russia-is-moving-its-hybrid-warfare-into-space",
-      "date": "Wed, 16 Dec 2026 06:30:23 GMT"
-    },
-    {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "Australia&#039;s Woolworths says online shopping down until 2027 after hack",
-      "link": "https://www.channelnewsasia.com/business/australia-woolworths-online-shopping-delays-cyberattacks-6719796",
-      "date": "Wed, 16 Dec 2026 14:26:00 +0800"
-    },
-    {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "Displaced families returning to Iraq’s al-Awja find solidarity and struggle",
-      "link": "https://www.aljazeera.com/news-analysis/2026/12/16/displaced-families-returning-to-iraqs-al-awja-find-solidarity-and-struggle?traffic_source=rss",
-      "date": "Wed, 16 Dec 2026 06:25:22 +0000"
-    },
-    {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "Father-in-law appeals against conviction in Hong Kong model Abby Choi&#039;s murder case",
-      "link": "https://www.channelnewsasia.com/asia/abby-choi-father-in-law-appeal-murder-verdict-hong-kong-6719786",
-      "date": "Wed, 16 Dec 2026 14:22:32 +0800"
-    },
-    {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "Algeria’s Olympic boxing champ Khelif wins first fight as a pro",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/algerias-olympic-boxing-champ-khelif-wins-first-fight-as-a-pro?traffic_source=rss",
-      "date": "Wed, 16 Dec 2026 06:16:31 +0000"
-    },
-    {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "CNA Explains: Which shopping bag is better for the environment?",
-      "link": "https://www.channelnewsasia.com/singapore/cna-explains-reusable-shopping-bags-environment-sustainable-6717966",
-      "date": "Wed, 16 Dec 2026 14:14:56 +0800"
-    },
-    {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "STMicroelectronics strikes multibillion-dollar Amazon deal for AI data centre laser chips",
-      "link": "https://www.channelnewsasia.com/business/stmicroelectronics-strikes-multibillion-dollar-amazon-deal-ai-data-centre-laser-chips-6719766",
-      "date": "Wed, 16 Dec 2026 14:08:59 +0800"
-    },
-    {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "Chinese microdrama actress Zhao Zao&#039;er dies aged 26 following accident",
-      "link": "https://www.channelnewsasia.com/lifestyle/entertainment/zhao-zao-er-chinese-microdrama-actress-dies-26-6719571",
-      "date": "Wed, 16 Dec 2026 14:08:40 +0800"
-    },
-    {
       "src": "BBC World",
       "col": "#bb1919",
-      "text": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-      "link": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&amp;at_campaign=rss",
-      "date": "Wed, 16 Dec 2026 05:53:15 GMT"
-    },
-    {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "Death toll from India’s mine blast rises to at least 18",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/death-toll-from-indias-mine-blast-rises-to-at-least-18?traffic_source=rss",
-      "date": "Wed, 16 Dec 2026 05:52:18 +0000"
-    },
-    {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "Modi in Brussels: What’s on the agenda as EU, India set to sign trade deal?",
-      "link": "https://www.aljazeera.com/economy/2026/12/16/modi-in-brussels-whats-on-the-agenda-as-eu-india-set-to-sign-trade-deal?traffic_source=rss",
-      "date": "Wed, 16 Dec 2026 05:09:41 +0000"
-    },
-    {
-      "src": "France 24",
-      "col": "#ef4444",
-      "text": "Cuba pardons more than 700 prisoners in agreement with Vatican",
-      "link": "https://www.france24.com/en/americas/20261216-cuba-pardons-more-than-700-prisoners-in-agreement-with-vatican",
-      "date": "Wed, 16 Dec 2026 04:24:56 GMT"
-    },
-    {
-      "src": "France 24",
-      "col": "#ef4444",
-      "text": "Three Salvadoran soldiers killed in clashes with gangs in Haiti",
-      "link": "https://www.france24.com/en/americas/20261216-three-salvadoran-soldiers-killed-in-clashes-with-gangs-in-haiti",
-      "date": "Wed, 16 Dec 2026 03:18:17 GMT"
-    },
-    {
-      "src": "BBC World",
-      "col": "#bb1919",
-      "text": "G20 exposes rifts between Trump and allies on Russia",
-      "link": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&amp;at_campaign=rss",
-      "date": "Wed, 16 Dec 2026 01:44:27 GMT"
-    },
-    {
-      "src": "Sky News",
-      "col": "#06b6d4",
-      "text": "Nvidia boss admits having more affairs - as shares fall further",
-      "link": "https://news.sky.com/story/nvidia-boss-jensen-huang-admits-having-more-affairs-as-shares-fall-further-13624280",
-      "date": "Wed, 16 Dec 2026 01:44:00 +0000"
-    },
-    {
-      "src": "France 24",
-      "col": "#ef4444",
-      "text": "Trump ‘totally rejects’ global AI rules, favours US-China approach",
-      "link": "https://www.france24.com/en/technology/20261216-trump-totally-rejects-global-ai-rules-favours-us-china-approach",
-      "date": "Wed, 16 Dec 2026 00:54:53 GMT"
-    },
-    {
-      "src": "France 24",
-      "col": "#ef4444",
-      "text": "Live: Russian missile attack kills 7 in Ukraine as Trump encourages Zelensky to step down",
-      "link": "https://www.france24.com/en/europe/20261215-live-russian-missile-attack-kills-7-in-ukraine-as-trump-encourages-zelensky-to-step-down",
-      "date": "Tue, 15 Dec 2026 23:02:39 GMT"
-    },
-    {
-      "src": "France 24",
-      "col": "#ef4444",
-      "text": "Tesla's self-driving system wins EU-wide approval",
-      "link": "https://www.france24.com/en/tv-shows/business/20261215-tesla-s-self-driving-system-wins-eu-wide-approval",
-      "date": "Tue, 15 Dec 2026 22:18:38 GMT"
+      "text": "Five dead after eating anthrax-infected hippo meat in Kenya",
+      "link": "https://www.bbc.co.uk/news/articles/c6205rz9np0ro?at_medium=RSS&amp;at_campaign=rss",
+      "date": "Wed, 16 Dec 2026 05:41:11 GMT"
     },
     {
       "src": "Foreign Policy",
@@ -204,13 +260,6 @@
       "text": "Trump, Xi Prepare for High-Stakes Trade Talks",
       "link": "https://foreignpolicy.com/2026/12/15/trump-xi-g20-summit-trade-truce-export-controls-nvidia-soybeans/",
       "date": "Tue, 15 Dec 2026 21:33:58 +0000"
-    },
-    {
-      "src": "BBC World",
-      "col": "#bb1919",
-      "text": "Russia and Ukraine begin largest prisoner exchange of the war",
-      "link": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&amp;at_campaign=rss",
-      "date": "Tue, 15 Dec 2026 21:32:38 GMT"
     },
     {
       "src": "Foreign Policy",
@@ -227,32 +276,11 @@
       "date": "Tue, 15 Dec 2026 20:51:10 +0000"
     },
     {
-      "src": "BBC World",
-      "col": "#bb1919",
-      "text": "Seeing Leonardo da Vinci's Last Supper to get easier - but more expensive",
-      "link": "https://www.bbc.co.uk/news/articles/cjkgke6146yyo?at_medium=RSS&amp;at_campaign=rss",
-      "date": "Tue, 15 Dec 2026 19:32:53 GMT"
-    },
-    {
-      "src": "BBC World",
-      "col": "#bb1919",
-      "text": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
-      "link": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&amp;at_campaign=rss",
-      "date": "Tue, 15 Dec 2026 18:22:58 GMT"
-    },
-    {
       "src": "Foreign Policy",
       "col": "#1a73e8",
       "text": "The Pipeline Threatening Bosnia",
       "link": "https://foreignpolicy.com/2026/12/15/bosnia-pipeline-dodik-putin-trump-property/",
       "date": "Tue, 15 Dec 2026 18:08:05 +0000"
-    },
-    {
-      "src": "BBC World",
-      "col": "#bb1919",
-      "text": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
-      "link": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&amp;at_campaign=rss",
-      "date": "Tue, 15 Dec 2026 18:02:43 GMT"
     },
     {
       "src": "RFI",
@@ -262,25 +290,11 @@
       "date": "Tue, 15 Dec 2026 17:08:52 GMT"
     },
     {
-      "src": "BBC World",
-      "col": "#bb1919",
-      "text": "AfD premier plans office to organise 'remigration' from eastern German state",
-      "link": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&amp;at_campaign=rss",
-      "date": "Tue, 15 Dec 2026 17:02:38 GMT"
-    },
-    {
       "src": "Foreign Policy",
       "col": "#1a73e8",
       "text": "Where Does Myanmar Stand With ASEAN?",
       "link": "https://foreignpolicy.com/2026/12/15/myanmar-asean-engagement-singapore-malaysia-icj-ruling/",
       "date": "Tue, 15 Dec 2026 16:51:07 +0000"
-    },
-    {
-      "src": "BBC World",
-      "col": "#bb1919",
-      "text": "Israel and EU's top diplomats promise to repair strained relations",
-      "link": "https://www.bbc.co.uk/news/articles/c3x29wgd4rewo?at_medium=RSS&amp;at_campaign=rss",
-      "date": "Tue, 15 Dec 2026 14:46:47 GMT"
     },
     {
       "src": "RFI",
@@ -295,55 +309,6 @@
       "text": "Trump Wants a Stronger Government in Baghdad to Counter Iran—But It Could Backfire",
       "link": "https://foreignpolicy.com/2026/12/15/trump-baghdad-iraq-iran-war-kurds-zaidi/",
       "date": "Tue, 15 Dec 2026 12:00:43 +0000"
-    },
-    {
-      "src": "UN News",
-      "col": "#3b82f6",
-      "text": "Be ‘clear-eyed’ about AI risks, embrace opportunities: General Assembly President",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1169009",
-      "date": "Tue, 15 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "src": "UN News",
-      "col": "#3b82f6",
-      "text": "Cuba facing its ‘most difficult year’ in decades",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1169010",
-      "date": "Tue, 15 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "src": "UN News",
-      "col": "#3b82f6",
-      "text": "Security Council LIVE: Young peacebuilders need a seat at the table, funding and protection",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1169008",
-      "date": "Tue, 15 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "src": "UN News",
-      "col": "#3b82f6",
-      "text": "Occupied Ukraine: Russia used schools to erode children’s identity, UN inquiry finds",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1169007",
-      "date": "Tue, 15 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "src": "UN News",
-      "col": "#3b82f6",
-      "text": "Security Council LIVE: ‘Libya must not become an arena for external conflict’",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1169006",
-      "date": "Tue, 15 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "src": "UN News",
-      "col": "#3b82f6",
-      "text": "AI is outpacing the rules, UN chief warns as global internet forum opens in Nairobi",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1169005",
-      "date": "Tue, 15 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "src": "UN News",
-      "col": "#3b82f6",
-      "text": "Child homicide rates in Latin America and Caribbean triple global average",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1169003",
-      "date": "Tue, 15 Dec 2026 12:00:00 +0000"
     },
     {
       "src": "Sky News",
@@ -381,39 +346,11 @@
       "date": "Mon, 14 Dec 2026 16:10:29 GMT"
     },
     {
-      "src": "Foreign Policy",
-      "col": "#1a73e8",
-      "text": "Europe’s ‘China Shock’ Is Really a German Malaise",
-      "link": "https://foreignpolicy.com/2026/12/14/europe-germany-china-shock-eu-economy-electric-cars-quotas-trade/",
-      "date": "Mon, 14 Dec 2026 15:26:24 +0000"
-    },
-    {
-      "src": "UN News",
-      "col": "#3b82f6",
-      "text": "Syria finds two more suspected chemical bombs, watchdog tells Security Council",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1169002",
-      "date": "Mon, 14 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "src": "RFI",
-      "col": "#8b5cf6",
-      "text": "New Israel government approves state inquiry into 7 October failures",
-      "link": "https://www.rfi.fr/en/international/20261214-new-israel-government-approves-state-inquiry-into-7-october-failures",
-      "date": "Mon, 14 Dec 2026 11:51:46 GMT"
-    },
-    {
       "src": "Sky News",
       "col": "#06b6d4",
       "text": "British tourist shot in Krakow reveals he still has bullet fragments in chest",
       "link": "https://news.sky.com/story/british-tourist-shot-in-krakow-reveals-he-still-has-bullet-fragments-in-chest-13623701",
       "date": "Mon, 14 Dec 2026 11:01:00 +0000"
-    },
-    {
-      "src": "RFI",
-      "col": "#8b5cf6",
-      "text": "What is at stake for Africa at Trump’s controversial G20 summit?",
-      "link": "https://www.rfi.fr/en/international/20261214-what-is-at-stake-for-africa-at-trump-s-controversial-g20-summit",
-      "date": "Mon, 14 Dec 2026 06:48:32 GMT"
     },
     {
       "src": "Sky News",
@@ -449,6 +386,13 @@
       "text": "Russia warns Ukraine as details of Christmas and New Year ceasefires released",
       "link": "https://news.sky.com/story/russia-releases-details-of-christmas-and-new-year-ceasefire-but-issues-warning-to-ukraine-13622661",
       "date": "Fri, 11 Dec 2026 11:28:00 +0000"
+    },
+    {
+      "src": "Sky News",
+      "col": "#06b6d4",
+      "text": "Israeli military &apos;inadvertently&apos; strikes UN facility in Syria - killing two peacekeepers",
+      "link": "https://news.sky.com/story/israeli-military-inadvertently-strikes-un-facility-in-syria-13621611",
+      "date": "Tue, 08 Dec 2026 16:54:00 +0000"
     }
   ]
 }
