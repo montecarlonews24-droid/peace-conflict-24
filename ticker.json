@@ -1,48 +1,174 @@
 {
-  "updated": "2026-12-17T00:29:30.459Z",
+  "updated": "2026-12-17T06:22:01.711Z",
   "count": 64,
   "items": [
     {
+      "src": "France 24",
+      "col": "#ef4444",
+      "text": "Luis Enrique claims 14th PSG trophy: 'We have to perform at the highest level'",
+      "link": "https://www.france24.com/en/tv-shows/sports/20261217-luis-enrique-claims-14th-psg-trophy-we-have-to-perform-at-the-highest-level",
+      "date": "Thu, 17 Dec 2026 06:18:44 GMT"
+    },
+    {
+      "src": "BBC World",
+      "col": "#bb1919",
+      "text": "Trump vetoes Epstein files bill minutes before deadline",
+      "link": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&amp;at_campaign=rss",
+      "date": "Thu, 17 Dec 2026 06:10:50 GMT"
+    },
+    {
       "src": "CNA",
       "col": "#84cc16",
-      "text": "Singapore to set up high commission in Canadian capital Ottawa in 2027",
-      "link": "https://www.channelnewsasia.com/singapore/embassy-ottawa-canada-2027-lawrence-wong-bilateral-relations-6720266",
-      "date": "Thu, 17 Dec 2026 08:15:58 +0800"
+      "text": "Indonesia eases death penalty rules, potentially sparing hundreds including foreigners",
+      "link": "https://www.channelnewsasia.com/asia/indonesia-eases-death-penalty-rules-including-foreigners-6722396",
+      "date": "Thu, 17 Dec 2026 14:07:11 +0800"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "TPG-backed digital lender Fibe&#039;s parent rises after muted market debut",
+      "link": "https://www.channelnewsasia.com/business/tpg-backed-digital-lender-fibes-parent-rises-after-muted-market-debut-6722466",
+      "date": "Thu, 17 Dec 2026 14:07:06 +0800"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "China hails US ties after G20 talks, despite tensions",
+      "link": "https://www.channelnewsasia.com/east-asia/china-hails-us-ties-after-g20-talks-6722426",
+      "date": "Thu, 17 Dec 2026 14:01:00 +0800"
     },
     {
       "src": "Al Jazeera",
       "col": "#f59e0b",
-      "text": "Another miserable night in Gaza",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/another-miserable-night-in-gaza?traffic_source=rss",
-      "date": "Thu, 17 Dec 2026 00:07:52 +0000"
+      "text": "Where does Maduro’s trial stand, and is he immune from US prosecution?",
+      "link": "https://www.aljazeera.com/news/2026/12/17/where-does-maduros-trial-stand-and-is-he-immune-from-us-prosecution?traffic_source=rss",
+      "date": "Thu, 17 Dec 2026 05:59:54 +0000"
+    },
+    {
+      "src": "France 24",
+      "col": "#ef4444",
+      "text": "Trump vetoes Epstein files bill minutes before deadline",
+      "link": "https://www.france24.com/en/americas/20261217-trump-vetoes-epstein-files-bill-minutes-before-deadline",
+      "date": "Thu, 17 Dec 2026 05:45:15 GMT"
     },
     {
       "src": "Al Jazeera",
       "col": "#f59e0b",
-      "text": "Iran war live: Houthi attack on Saudi power plant causes limited outage",
-      "link": "https://www.aljazeera.com/news/liveblog/2026/12/17/iran-war-live-houthi-attack-on-saudi-power-plant-causes-limited-outage?traffic_source=rss",
-      "date": "Thu, 17 Dec 2026 00:00:00 +0000"
+      "text": "Why are the Houthis targeting Yemen’s coastguard?",
+      "link": "https://www.aljazeera.com/news/2026/12/17/why-are-the-houthis-targeting-yemens-coastguard?traffic_source=rss",
+      "date": "Thu, 17 Dec 2026 05:40:54 +0000"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "Freed of captaincy, India&#039;s Rohit stakes his claim for last shot at World Cup glory",
+      "link": "https://www.channelnewsasia.com/sport/freed-captaincy-indias-rohit-stakes-his-claim-last-shot-world-cup-glory-6722361",
+      "date": "Thu, 17 Dec 2026 13:31:46 +0800"
     },
     {
       "src": "Al Jazeera",
       "col": "#f59e0b",
-      "text": "Philippine Senate set to vote on impeaching Vice President Sara Duterte",
-      "link": "https://www.aljazeera.com/news/2026/12/16/philippine-senate-set-to-vote-on-impeaching-vice-president-sara-duterte?traffic_source=rss",
-      "date": "Wed, 16 Dec 2026 23:58:38 +0000"
+      "text": "Iraq’s al-Zaidi wins support with bid to tackle corruption and armed groups",
+      "link": "https://www.aljazeera.com/news/2026/12/17/iraqs-al-zaidi-wins-support-with-bid-to-tackle-corruption-and-armed-groups?traffic_source=rss",
+      "date": "Thu, 17 Dec 2026 05:31:23 +0000"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "Trump vetoes new Bill requiring release of Epstein files",
+      "link": "https://www.channelnewsasia.com/world/donald-trump-veto-jeffrey-epstein-files-release-bill-6722316",
+      "date": "Thu, 17 Dec 2026 13:25:00 +0800"
+    },
+    {
+      "src": "France 24",
+      "col": "#ef4444",
+      "text": "Venezuela’s Maduro and wife seek dismissal of US charges on immunity grounds",
+      "link": "https://www.france24.com/en/americas/20261217-venezuela-maduro-wife-seek-dismissal-us-charges-on-immunity-grounds",
+      "date": "Thu, 17 Dec 2026 05:21:21 GMT"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "Police investigate woman for public nuisance, harassment at Yishun MRT station",
+      "link": "https://www.channelnewsasia.com/singapore/woman-yishun-mrt-public-nuisance-harassment-police-6722211",
+      "date": "Thu, 17 Dec 2026 13:16:00 +0800"
     },
     {
       "src": "Al Jazeera",
       "col": "#f59e0b",
-      "text": "Oil tanker sunk, four crew missing after attack off Djibouti",
-      "link": "https://www.aljazeera.com/news/2026/12/16/oil-tanker-sunk-four-crew-missing-after-attack-off-djibouti?traffic_source=rss",
-      "date": "Wed, 16 Dec 2026 23:57:32 +0000"
+      "text": "Trump vetoes Epstein Bill minutes before midnight deadline",
+      "link": "https://www.aljazeera.com/news/2026/12/17/trump-vetos-epstein-bill?traffic_source=rss",
+      "date": "Thu, 17 Dec 2026 05:09:15 +0000"
     },
     {
       "src": "Al Jazeera",
       "col": "#f59e0b",
-      "text": "Malian armed forces rescue 18 Chinese hostages abducted from mines",
-      "link": "https://www.aljazeera.com/news/2026/12/16/malian-armed-forces-rescue-18-chinese-hostages-abducted-from-mines?traffic_source=rss",
-      "date": "Wed, 16 Dec 2026 23:52:44 +0000"
+      "text": "California police recover $200m in stolen Nvidia chips in freeway chase",
+      "link": "https://www.aljazeera.com/news/2026/12/17/california-police-recover-200m-in-stolen-nvidia-chips-in-freeway-chase?traffic_source=rss",
+      "date": "Thu, 17 Dec 2026 05:01:19 +0000"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "Timeline: Asiana Airlines bows out after 38 years in the skies",
+      "link": "https://www.channelnewsasia.com/east-asia/asiana-airlines-final-flight-oz1073-south-korea-aviation-6722076",
+      "date": "Thu, 17 Dec 2026 13:00:00 +0800"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "SpaceX says Musk can gift shares to kids&#039; Trump Accounts after Goldman Sach waiver",
+      "link": "https://www.channelnewsasia.com/business/spacex-says-musk-can-gift-shares-kids-trump-accounts-after-goldman-sach-waiver-6722236",
+      "date": "Thu, 17 Dec 2026 12:48:37 +0800"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "Former marine extradited to US over China pilot training allegations",
+      "link": "https://www.aljazeera.com/news/2026/12/17/former-marine-extradited-to-us-over-china-pilot-training-allegations?traffic_source=rss",
+      "date": "Thu, 17 Dec 2026 04:47:38 +0000"
+    },
+    {
+      "src": "BBC World",
+      "col": "#bb1919",
+      "text": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+      "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&amp;at_campaign=rss",
+      "date": "Thu, 17 Dec 2026 04:43:02 GMT"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "What is ‘AI for All’, South Korea’s free alternative to ChatGPT?",
+      "link": "https://www.aljazeera.com/news/2026/12/17/what-is-ai-for-all-south-koreas-free-alternative-to-chatgpt?traffic_source=rss",
+      "date": "Thu, 17 Dec 2026 04:29:46 +0000"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "Arabs bear the brunt of anti-govt protests in Israel",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/arabs-bear-the-brunt-of-anti-govt-protests-in-israel?traffic_source=rss",
+      "date": "Thu, 17 Dec 2026 04:17:18 +0000"
+    },
+    {
+      "src": "BBC World",
+      "col": "#bb1919",
+      "text": "Former Bachelor Australia star pleads guilty to strangling wife",
+      "link": "https://www.bbc.co.uk/news/articles/cmx288nrnrr2o?at_medium=RSS&amp;at_campaign=rss",
+      "date": "Thu, 17 Dec 2026 02:00:49 GMT"
+    },
+    {
+      "src": "France 24",
+      "col": "#ef4444",
+      "text": "Fragile coral reefs face mass bleaching as El Nino fuels ocean warming",
+      "link": "https://www.france24.com/en/environment/20261217-coral-reefs-mass-bleaching-el-nino-ocean-warming",
+      "date": "Thu, 17 Dec 2026 02:00:14 GMT"
+    },
+    {
+      "src": "BBC World",
+      "col": "#bb1919",
+      "text": "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
+      "link": "https://www.bbc.co.uk/news/articles/cq98xz602kepo?at_medium=RSS&amp;at_campaign=rss",
+      "date": "Thu, 17 Dec 2026 00:59:09 GMT"
     },
     {
       "src": "Foreign Policy",
@@ -50,34 +176,6 @@
       "text": "Violence Mars Nigeria’s Upcoming Elections",
       "link": "https://foreignpolicy.com/2026/12/16/nigeria-pre-election-violence-abubakar-attack-vote/",
       "date": "Wed, 16 Dec 2026 23:30:54 +0000"
-    },
-    {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "TSMC confirms new $22.6 billion factory in Texas",
-      "link": "https://www.channelnewsasia.com/business/tsmc-confirms-new-226-billion-factory-in-texas-6721661",
-      "date": "Thu, 17 Dec 2026 07:30:27 +0800"
-    },
-    {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "K-beauty&#039;s latest skin obsession: What is LDM and what can it do for your skin?",
-      "link": "https://www.channelnewsasia.com/lifestyle/style-beauty/ldm-k-beauty-glass-skin-6591871",
-      "date": "Thu, 17 Dec 2026 07:25:11 +0800"
-    },
-    {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "Chelsea cruise into Women&#039;s Champions League quarters as Arsenal hit Inter for six",
-      "link": "https://www.channelnewsasia.com/sport/chelsea-cruise-womens-champions-league-quarters-arsenal-hit-inter-six-6721626",
-      "date": "Thu, 17 Dec 2026 07:04:55 +0800"
-    },
-    {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "Japan, Australia drive Asia PE revival with surge in take-private deals",
-      "link": "https://www.channelnewsasia.com/business/japan-australia-drive-asia-pe-revival-surge-in-take-private-deals-6721621",
-      "date": "Thu, 17 Dec 2026 07:04:05 +0800"
     },
     {
       "src": "France 24",
@@ -94,13 +192,6 @@
       "date": "Wed, 16 Dec 2026 22:45:20 GMT"
     },
     {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "US to end temporary legal status for Sudan despite humanitarian disaster",
-      "link": "https://www.aljazeera.com/news/2026/12/16/us-to-end-temporary-legal-status-for-sudan-despite-humanitarian-disaster?traffic_source=rss",
-      "date": "Wed, 16 Dec 2026 22:38:57 +0000"
-    },
-    {
       "src": "France 24",
       "col": "#ef4444",
       "text": "Google agrees to $1 billion children's privacy settlement over AI search",
@@ -108,39 +199,11 @@
       "date": "Wed, 16 Dec 2026 22:37:13 GMT"
     },
     {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "Rubbish fills Beirut streets amid Hezbollah protesters’ blockade",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/rubbish-fills-beirut-streets-amid-hezbollah-protesters-blockade?traffic_source=rss",
-      "date": "Wed, 16 Dec 2026 22:32:00 +0000"
-    },
-    {
       "src": "Sky News",
       "col": "#06b6d4",
       "text": "FIFA to &apos;revamp&apos; Peace Prize after Trump controversy",
       "link": "https://news.sky.com/story/fifa-to-revamp-peace-prize-after-trump-controversy-13624644",
       "date": "Wed, 16 Dec 2026 22:28:00 +0000"
-    },
-    {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "Liverpool youngsters shine in League Cup win over Bournemouth as Palace also advance",
-      "link": "https://www.channelnewsasia.com/sport/liverpool-youngsters-shine-in-league-cup-win-over-bournemouth-palace-also-advance-6721566",
-      "date": "Thu, 17 Dec 2026 06:07:42 +0800"
-    },
-    {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "Trading Day: Stocks bounce back, dollar surges",
-      "link": "https://www.channelnewsasia.com/business/trading-day-stocks-bounce-back-dollar-surges-6721571",
-      "date": "Thu, 17 Dec 2026 06:04:49 +0800"
-    },
-    {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "Disney&#039;s ABC extends Jimmy Kimmel&#039;s late-night run through May 2028",
-      "link": "https://www.channelnewsasia.com/business/disneys-abc-extends-jimmy-kimmels-late-night-run-through-may-2028-6721561",
-      "date": "Thu, 17 Dec 2026 06:03:21 +0800"
     },
     {
       "src": "Sky News",
@@ -171,53 +234,11 @@
       "date": "Wed, 16 Dec 2026 21:49:17 +0000"
     },
     {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "Google agrees to $1bn settlement over AI use in schools",
-      "link": "https://www.aljazeera.com/economy/2026/12/16/google-agrees-to-1bn-settlement-over-ai-use-in-schools?traffic_source=rss",
-      "date": "Wed, 16 Dec 2026 21:48:39 +0000"
-    },
-    {
-      "src": "France 24",
-      "col": "#ef4444",
-      "text": "Uganda arrests former army chief on subversion charges",
-      "link": "https://www.france24.com/en/uganda-arrests-former-army-chief-on-subversion-charges",
-      "date": "Wed, 16 Dec 2026 21:33:18 GMT"
-    },
-    {
-      "src": "France 24",
-      "col": "#ef4444",
-      "text": "Hybrid war: 'we have to have consequences that matter to Russia', former CIA officer says",
-      "link": "https://www.france24.com/en/hybrid-war-we-have-to-have-consequences-that-matter-to-russia-former-cia-officer-says",
-      "date": "Wed, 16 Dec 2026 20:52:44 GMT"
-    },
-    {
       "src": "Sky News",
       "col": "#06b6d4",
-      "text": "No agreement on next UN leader - as Guterres prepares to step down",
+      "text": "No deal on next UN leader - as Guterres prepares to step down",
       "link": "https://news.sky.com/story/no-agreement-on-next-un-leader-as-guterres-prepares-to-step-down-13624607",
       "date": "Wed, 16 Dec 2026 20:49:00 +0000"
-    },
-    {
-      "src": "BBC World",
-      "col": "#bb1919",
-      "text": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
-      "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&amp;at_campaign=rss",
-      "date": "Wed, 16 Dec 2026 20:46:34 GMT"
-    },
-    {
-      "src": "France 24",
-      "col": "#ef4444",
-      "text": "🔴French court sets stage for ruling on Le Pen embezzlement appeal before presidential election",
-      "link": "https://www.france24.com/en/france/20261216-le-pen-seeks-to-overturn-embezzlement-conviction-ahead-of-french-presidential-election",
-      "date": "Wed, 16 Dec 2026 20:41:07 GMT"
-    },
-    {
-      "src": "France 24",
-      "col": "#ef4444",
-      "text": "Did Trump really say he has 'no respect' for Emmanuel Macron at the G20?",
-      "link": "https://www.france24.com/en/tv-shows/truth-or-fake/20261216-did-trump-really-say-he-has-no-respect-for-emmanuel-macron-at-the-g20",
-      "date": "Wed, 16 Dec 2026 20:34:51 GMT"
     },
     {
       "src": "Foreign Policy",
@@ -241,20 +262,6 @@
       "date": "Wed, 16 Dec 2026 19:26:16 GMT"
     },
     {
-      "src": "BBC World",
-      "col": "#bb1919",
-      "text": "Florida couple charged after pet raccoon kills baby at nursery",
-      "link": "https://www.bbc.co.uk/news/articles/cxlyl4ey63lqo?at_medium=RSS&amp;at_campaign=rss",
-      "date": "Wed, 16 Dec 2026 17:46:06 GMT"
-    },
-    {
-      "src": "BBC World",
-      "col": "#bb1919",
-      "text": "Cuba says it is releasing more than 700 prisoners ahead of Christmas",
-      "link": "https://www.bbc.co.uk/news/articles/cqvg200n0877o?at_medium=RSS&amp;at_campaign=rss",
-      "date": "Wed, 16 Dec 2026 17:45:34 GMT"
-    },
-    {
       "src": "RFI",
       "col": "#8b5cf6",
       "text": "Macron pushes back at Trump, calling on partners to help Ukraine 'hold ground'",
@@ -274,13 +281,6 @@
       "text": "France's National Rally criticised over plan to attend tribute to Auschwitz survivor",
       "link": "https://www.bbc.co.uk/news/articles/cmpqrg33388yo?at_medium=RSS&amp;at_campaign=rss",
       "date": "Wed, 16 Dec 2026 14:21:56 GMT"
-    },
-    {
-      "src": "BBC World",
-      "col": "#bb1919",
-      "text": "Former Ohio missionary jailed for 33 years for child sexual abuse in Haiti",
-      "link": "https://www.bbc.co.uk/news/articles/cj62pyx0zvlro?at_medium=RSS&amp;at_campaign=rss",
-      "date": "Wed, 16 Dec 2026 13:27:46 GMT"
     },
     {
       "src": "RFI",
