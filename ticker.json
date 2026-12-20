@@ -1,181 +1,230 @@
 {
-  "updated": "2026-12-20T08:49:18.197Z",
-  "count": 72,
+  "updated": "2026-12-20T14:55:53.870Z",
+  "count": 56,
   "items": [
     {
-      "src": "Arab News",
-      "col": "#006400",
-      "text": "Moneymoon closes SR23m Series A funding round",
-      "link": "https://www.arabnews.com/corporate-and-sponsored-content/moneymoon-closes-sr23m-series-a-funding-round-3017145",
-      "date": "Sun, 20 Dec 2026 08:41:06 GMT"
-    },
-    {
-      "src": "Arab News",
-      "col": "#006400",
-      "text": "Al-Ahly lose in volleyball World Championship’s semifinal",
-      "link": "https://www.arabnews.com/sport/al-ahly-lose-in-volleyball-world-championships-semifinal-3017130",
-      "date": "Sun, 20 Dec 2026 08:40:42 GMT"
-    },
-    {
-      "src": "Arab News",
-      "col": "#006400",
-      "text": "History repeats itself as Al-Ahli eliminate Al-Qadsiah from Saudi Super Cup in Kuwait",
-      "link": "https://www.arabnews.com/sport/history-repeats-itself-as-al-ahli-eliminate-al-qadsiah-from-saudi-super-cup-in-kuwait-3017132",
-      "date": "Sun, 20 Dec 2026 08:40:20 GMT"
-    },
-    {
       "src": "CNA",
       "col": "#84cc16",
-      "text": "Canada&#039;s Alberta province says cyberattack on government systems may affect 350,000 people",
-      "link": "https://www.channelnewsasia.com/world/canada-alberta-cyberattack-may-affect-350000-people-6727821",
-      "date": "Sun, 20 Dec 2026 16:39:27 +0800"
-    },
-    {
-      "src": "France 24",
-      "col": "#ef4444",
-      "text": "Hezbollah steps up Beirut protests with rally near Lebanese PM's office",
-      "link": "https://www.france24.com/en/middle-east/20261220-hezbollah-steps-up-beirut-protests-with-rally-near-lebanese-pm-s-office",
-      "date": "Sun, 20 Dec 2026 08:30:52 GMT"
-    },
-    {
-      "src": "Arab News",
-      "col": "#006400",
-      "text": "Iranian lawmakers approve new oil minister",
-      "link": "https://www.arabnews.com/middle-east/iranian-lawmakers-approve-new-oil-minister-3017143",
-      "date": "Sun, 20 Dec 2026 08:12:57 GMT"
-    },
-    {
-      "src": "France 24",
-      "col": "#ef4444",
-      "text": "Russian drones turn Ukrainian city into kill zone",
-      "link": "https://www.france24.com/en/russian-drones-turn-ukrainian-city-into-kill-zone",
-      "date": "Sun, 20 Dec 2026 08:11:49 GMT"
-    },
-    {
-      "src": "Arab News",
-      "col": "#006400",
-      "text": "Israel PM vows no &apos;surrender&apos; after violent anti-government protests",
-      "link": "https://www.arabnews.com/middle-east/israel-pm-vows-no-surrender-after-violent-anti-government-protests-3017142",
-      "date": "Sun, 20 Dec 2026 08:01:13 GMT"
-    },
-    {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "Malaysia says banking system secure, no reported theft of savings through cyberattacks",
-      "link": "https://www.channelnewsasia.com/asia/malaysia-says-banking-system-secure-no-reported-theft-savings-through-cyberattacks-6727811",
-      "date": "Sun, 20 Dec 2026 15:48:51 +0800"
-    },
-    {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "British universities can no longer take international students for granted",
-      "link": "https://www.aljazeera.com/opinions/2026/12/20/british-universities-can-no-longer-take-international-students-for-granted?traffic_source=rss",
-      "date": "Sun, 20 Dec 2026 07:47:06 +0000"
-    },
-    {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "Travis Head offered record $15m deal by PSL’s Multan Sultans – reports",
-      "link": "https://www.aljazeera.com/sports/2026/12/20/travis-head-record-15-million-deal-pakistan-super-league-psl-multan-sultans?traffic_source=rss",
-      "date": "Sun, 20 Dec 2026 07:43:34 +0000"
-    },
-    {
-      "src": "Arab News",
-      "col": "#006400",
-      "text": "Picturesque crematorium of Thai queen mother opens to the public",
-      "link": "https://www.arabnews.com/world/picturesque-crematorium-of-thai-queen-mother-opens-to-the-public-3017140",
-      "date": "Sun, 20 Dec 2026 07:21:04 GMT"
-    },
-    {
-      "src": "Arab News",
-      "col": "#006400",
-      "text": "Sudan army drone strike on refugee camp kills 13: rights group",
-      "link": "https://www.arabnews.com/middle-east/sudan-army-drone-strike-on-refugee-camp-kills-13-rights-group-3017139",
-      "date": "Sun, 20 Dec 2026 07:16:22 GMT"
-    },
-    {
-      "src": "Arab News",
-      "col": "#006400",
-      "text": "Bangladesh deploys security personnel after protest deaths",
-      "link": "https://www.arabnews.com/world/bangladesh-deploys-security-personnel-after-protest-deaths-3017087",
-      "date": "Sun, 20 Dec 2026 07:14:10 GMT"
-    },
-    {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "Raphinha brace helps 10-man Barcelona beat Sociedad and go 11 points clear",
-      "link": "https://www.aljazeera.com/sports/2026/12/20/raphinha-goals-barcelona-real-sociedad-la-liga-gerard-martin-red-card?traffic_source=rss",
-      "date": "Sun, 20 Dec 2026 06:59:54 +0000"
-    },
-    {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "Africa is not poor, but much of its wealth goes uncounted",
-      "link": "https://www.aljazeera.com/opinions/2026/12/20/africa-is-not-poor-but-much-of-its-wealth-goes-uncounted?traffic_source=rss",
-      "date": "Sun, 20 Dec 2026 06:58:01 +0000"
-    },
-    {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "Mexico’s Zapatistas join march for the country’s disappeared",
-      "link": "https://www.aljazeera.com/news/2026/12/20/mexicos-zapatistas-join-march-for-the-countrys-disappeared?traffic_source=rss",
-      "date": "Sun, 20 Dec 2026 06:57:25 +0000"
-    },
-    {
-      "src": "France 24",
-      "col": "#ef4444",
-      "text": "Live: Ukraine launches new attack on key bridge to Crimea, Russia says",
-      "link": "https://www.france24.com/en/europe/20261220-live-ukraine-launches-new-attack-on-key-bridge-to-crimea-russia-says",
-      "date": "Sun, 20 Dec 2026 06:45:19 GMT"
-    },
-    {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "Australia&#039;s Head offered record PSL deal by Multan Sultans, reports say",
-      "link": "https://www.channelnewsasia.com/sport/australias-head-offered-record-psl-deal-multan-sultans-reports-say-6727781",
-      "date": "Sun, 20 Dec 2026 14:35:00 +0800"
-    },
-    {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "Heavy rain triggers powerful mudslide in Ecuador",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/heavy-rain-triggers-powerful-mudslide-in-ecuador?traffic_source=rss",
-      "date": "Sun, 20 Dec 2026 06:26:42 +0000"
-    },
-    {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "Iran bans GTA VI over violence, nudity: gaming regulator",
-      "link": "https://www.channelnewsasia.com/world/iran-bans-gta-vi-over-violence-nudity-gaming-regulator-6727771",
-      "date": "Sun, 20 Dec 2026 14:25:56 +0800"
+      "text": "Alpine skiing-Dominant Pinheiro Braathen beats Meillard to take Alta Badia giant slalom",
+      "link": "https://www.channelnewsasia.com/sport/alpine-skiing-dominant-pinheiro-braathen-beats-meillard-take-alta-badia-giant-slalom-6728086",
+      "date": "Sun, 20 Dec 2026 22:44:50 +0800"
     },
     {
       "src": "BBC World",
       "col": "#bb1919",
-      "text": "Dozens injured as Israel anti-government protests turn violent",
-      "link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&amp;at_campaign=rss",
-      "date": "Sun, 20 Dec 2026 05:48:41 GMT"
+      "text": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+      "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&amp;at_campaign=rss",
+      "date": "Sun, 20 Dec 2026 14:42:11 GMT"
     },
     {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "Virat Kohli, Shubman Gill tons guide India to ODI series win over Sri Lanka",
-      "link": "https://www.aljazeera.com/sports/2026/12/20/virat-kohli-shubman-gill-india-sri-lanka-odi-series-win-cricket?traffic_source=rss",
-      "date": "Sun, 20 Dec 2026 05:44:55 +0000"
-    },
-    {
-      "src": "France 24",
-      "col": "#ef4444",
-      "text": "In Kharkiv, Some People collective keeps culture alive despite war",
-      "link": "https://www.france24.com/en/europe/20261220-kharkiv-some-people-collective-raving-culture-war-ukraine",
-      "date": "Sun, 20 Dec 2026 05:43:51 GMT"
+      "src": "BBC World",
+      "col": "#bb1919",
+      "text": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+      "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&amp;at_campaign=rss",
+      "date": "Sun, 20 Dec 2026 14:38:23 GMT"
     },
     {
       "src": "CNA",
       "col": "#84cc16",
-      "text": "Army divers join India coal mine rescue operations, 42 dead",
-      "link": "https://www.channelnewsasia.com/asia/army-divers-india-coal-mine-rescue-operations-6727756",
-      "date": "Sun, 20 Dec 2026 13:32:00 +0800"
+      "text": "England defeat South Africa by 218 runs to win first test",
+      "link": "https://www.channelnewsasia.com/sport/england-defeat-south-africa-218-runs-win-first-test-6728076",
+      "date": "Sun, 20 Dec 2026 22:37:14 +0800"
+    },
+    {
+      "src": "France 24",
+      "col": "#ef4444",
+      "text": "US Senate confirms more than 100 Trump nominees before GOP loses majority",
+      "link": "https://www.france24.com/en/americas/20261220-us-senate-confirms-more-than-100-trump-nominees-before-gop-loses-majority-to-democrats",
+      "date": "Sun, 20 Dec 2026 14:28:03 GMT"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "Indian federation owes $5.61 million in unpaid dues from international friendlies, president says",
+      "link": "https://www.channelnewsasia.com/sport/indian-federation-owes-561-million-in-unpaid-dues-international-friendlies-president-says-6728051",
+      "date": "Sun, 20 Dec 2026 22:21:50 +0800"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "Alphabet pays $362 million in EU tax outside Ireland despite $100 billion in European sales",
+      "link": "https://www.channelnewsasia.com/business/alphabet-pays-362-million-in-eu-tax-outside-ireland-despite-100-billion-in-european-sales-6728046",
+      "date": "Sun, 20 Dec 2026 22:15:20 +0800"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "Fire kills furniture factory workers in India",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/fire-kills-furniture-factory-workers-in-india?traffic_source=rss",
+      "date": "Sun, 20 Dec 2026 14:04:24 +0000"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "&#039;Where did they go?’: Fewer macaque sightings ease some residents’ concerns, but wildlife groups query culling",
+      "link": "https://www.channelnewsasia.com/singapore/macaques-hotspots-residents-monkeys-culling-sterilisation-6727931",
+      "date": "Sun, 20 Dec 2026 21:48:00 +0800"
+    },
+    {
+      "src": "France 24",
+      "col": "#ef4444",
+      "text": "🔴 French authorities foiled attack targeting political figures and media outlets, interior minister says",
+      "link": "https://www.france24.com/en/france/20261220-french-interior-minister-nunez-says-foiled-terrorist-plot-targeted-political-figures-and-media-outlets",
+      "date": "Sun, 20 Dec 2026 13:44:40 GMT"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "US border security chief vows to ramp up ICE arrests next year",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/us-border-security-chief-vows-to-ramp-up-ice-arrests-next-year?traffic_source=rss",
+      "date": "Sun, 20 Dec 2026 13:35:36 +0000"
+    },
+    {
+      "src": "France 24",
+      "col": "#ef4444",
+      "text": "Christmas cheer in Indonesia masks fears for religious freedom",
+      "link": "https://www.france24.com/en/christmas-cheer-in-indonesia-masks-fears-for-religious-freedom",
+      "date": "Sun, 20 Dec 2026 13:33:48 GMT"
+    },
+    {
+      "src": "France 24",
+      "col": "#ef4444",
+      "text": "Foiled attack targeted political figures and media outlets, French interior minister Nuñez says",
+      "link": "https://www.france24.com/en/france/20261220-french-interior-minister-nunez-says-foiled-terrorist-plot-targeted-political-figures-and-media-outlets",
+      "date": "Sun, 20 Dec 2026 13:32:18 GMT"
+    },
+    {
+      "src": "France 24",
+      "col": "#ef4444",
+      "text": "US Vice President JD Vance booed and heckled during his speech",
+      "link": "https://www.france24.com/en/us-vice-president-jd-vance-booed-and-heckled-during-his-speech",
+      "date": "Sun, 20 Dec 2026 13:31:31 GMT"
+    },
+    {
+      "src": "France 24",
+      "col": "#ef4444",
+      "text": "US Senate confirms more than 100 Trump's executive branch nominees",
+      "link": "https://www.france24.com/en/us-senate-confirms-more-than-100-trump-s-executive-branch-nominees",
+      "date": "Sun, 20 Dec 2026 13:28:53 GMT"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "Arsenal vs Manchester United LIVE: Premier League",
+      "link": "https://www.aljazeera.com/sports/liveblog/2026/12/20/arsenal-vs-manchester-united-live-english-premier-league?traffic_source=rss",
+      "date": "Sun, 20 Dec 2026 13:24:25 +0000"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "Trump admin moves to deport Somali refugees: Why has it raised alarm?",
+      "link": "https://www.aljazeera.com/news/2026/12/20/trump-admin-moves-to-deport-somali-refugees-why-has-it-raised-alarm?traffic_source=rss",
+      "date": "Sun, 20 Dec 2026 13:13:48 +0000"
+    },
+    {
+      "src": "BBC World",
+      "col": "#bb1919",
+      "text": "Maldives says it has documents showing historic claim to Chagos Islands",
+      "link": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&amp;at_campaign=rss",
+      "date": "Sun, 20 Dec 2026 13:11:23 GMT"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "Russian attacks on Zaporizhzhia kill 4; Ukraine attacks Crimea bridge again",
+      "link": "https://www.aljazeera.com/news/2026/12/20/russian-attacks-on-zaporizhzhia-kill-4-ukraine-attacks-crimea-bridge-again?traffic_source=rss",
+      "date": "Sun, 20 Dec 2026 13:05:44 +0000"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "India cricket board says funds recovered after bank cyberattack",
+      "link": "https://www.aljazeera.com/sports/2026/12/20/india-cricket-board-says-funds-recovered-after-bank-cyberattack?traffic_source=rss",
+      "date": "Sun, 20 Dec 2026 13:01:20 +0000"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "Eisenkot’s Gaza strategy mixes Trump diplomacy with renewed war threats",
+      "link": "https://www.aljazeera.com/news/2026/12/20/eisenkots-gaza-strategy-mixes-trump-diplomacy-with-renewed-war-threats?traffic_source=rss",
+      "date": "Sun, 20 Dec 2026 12:46:41 +0000"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "Drone attack in Sudan kills 13 civilians, rights group says",
+      "link": "https://www.aljazeera.com/news/2026/12/20/drone-attack-in-sudan-kills-13-civilians-rights-group-says?traffic_source=rss",
+      "date": "Sun, 20 Dec 2026 12:33:11 +0000"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "Cyberattack disrupts Libyan state websites",
+      "link": "https://www.channelnewsasia.com/business/cyberattack-disrupts-libyan-state-websites-6727971",
+      "date": "Sun, 20 Dec 2026 20:18:34 +0800"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "OpenAI faces harsher demands from lenders, FT reports",
+      "link": "https://www.channelnewsasia.com/business/openai-faces-harsher-demands-lenders-ft-reports-6727936",
+      "date": "Sun, 20 Dec 2026 20:03:22 +0800"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "Pakistan and India in diplomatic spat over border killing",
+      "link": "https://www.channelnewsasia.com/asia/pakistan-and-india-in-diplomatic-spat-over-border-killing-6727896",
+      "date": "Sun, 20 Dec 2026 19:47:00 +0800"
+    },
+    {
+      "src": "BBC World",
+      "col": "#bb1919",
+      "text": "Jordan executes three men over deadly church shooting",
+      "link": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&amp;at_campaign=rss",
+      "date": "Sun, 20 Dec 2026 11:32:25 GMT"
+    },
+    {
+      "src": "BBC World",
+      "col": "#bb1919",
+      "text": "Israeli PM Eisenkot says government 'will not surrender' as protests turn violent",
+      "link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&amp;at_campaign=rss",
+      "date": "Sun, 20 Dec 2026 11:14:22 GMT"
+    },
+    {
+      "src": "France 24",
+      "col": "#ef4444",
+      "text": "73,000 people rallied across France amid heavy police presence",
+      "link": "https://www.france24.com/en/73-000-people-rallied-across-france-amid-heavy-police-presence",
+      "date": "Sun, 20 Dec 2026 11:11:09 GMT"
+    },
+    {
+      "src": "France 24",
+      "col": "#ef4444",
+      "text": "Paris seeks to revive bilateral relations with Tel Aviv",
+      "link": "https://www.france24.com/en/paris-seeks-to-revive-bilateral-relations-with-tel-aviv",
+      "date": "Sun, 20 Dec 2026 11:04:12 GMT"
+    },
+    {
+      "src": "Sky News",
+      "col": "#06b6d4",
+      "text": "Flash flooding fuelled by powerful El Nino kills 12 in Ecuador",
+      "link": "https://news.sky.com/story/flash-flooding-fuelled-by-powerful-el-nino-kills-12-along-ecuadors-coast-13626015",
+      "date": "Sun, 20 Dec 2026 10:18:00 +0000"
+    },
+    {
+      "src": "BBC World",
+      "col": "#bb1919",
+      "text": "Iran bans sale of GTA 6 over violence and nudity",
+      "link": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&amp;at_campaign=rss",
+      "date": "Sun, 20 Dec 2026 09:37:08 GMT"
+    },
+    {
+      "src": "RFI",
+      "col": "#8b5cf6",
+      "text": "Israel PM vows no 'surrender' after violent anti-government protests",
+      "link": "https://www.rfi.fr/en/international/20261220-israel-pm-vows-no-surrender-after-violent-anti-government-protests",
+      "date": "Sun, 20 Dec 2026 08:37:55 GMT"
     },
     {
       "src": "BBC World",
@@ -185,53 +234,11 @@
       "date": "Sun, 20 Dec 2026 05:26:43 GMT"
     },
     {
-      "src": "France 24",
-      "col": "#ef4444",
-      "text": "US suspects Russia was behind deadly Serbia factory explosion, NYT reports",
-      "link": "https://www.france24.com/en/europe/20261220-us-suspects-russia-was-behind-deadly-serbia-factory-explosion-nyt-reports",
-      "date": "Sun, 20 Dec 2026 05:19:35 GMT"
-    },
-    {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "‘Operation Lame’: Muslims targeted as police in India shoot suspects in leg",
-      "link": "https://www.aljazeera.com/features/2026/12/20/operation-lame-muslims-targeted-as-police-in-india-shoot-suspects-in-leg?traffic_source=rss",
-      "date": "Sun, 20 Dec 2026 05:17:46 +0000"
-    },
-    {
       "src": "Sky News",
       "col": "#06b6d4",
       "text": "Australia&apos;s department for national security hit by cyber attack",
       "link": "https://news.sky.com/story/australias-department-for-national-security-hit-by-cyber-attack-13625974",
       "date": "Sun, 20 Dec 2026 04:30:00 +0000"
-    },
-    {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "Jordan hangs nine over terrorism offences, including deadly church attack",
-      "link": "https://www.channelnewsasia.com/world/jordan-hangs-nine-terrorism-offences-deadly-church-attack-6727736",
-      "date": "Sun, 20 Dec 2026 12:19:49 +0800"
-    },
-    {
-      "src": "BBC World",
-      "col": "#bb1919",
-      "text": "Vance calls out hecklers as he's booed at conservative conference",
-      "link": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&amp;at_campaign=rss",
-      "date": "Sun, 20 Dec 2026 04:15:07 GMT"
-    },
-    {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "Cyberattack hits online services at Australia’s Home Affairs Department",
-      "link": "https://www.channelnewsasia.com/world/cyberattack-online-services-australia-home-affairs-department-6727676",
-      "date": "Sun, 20 Dec 2026 11:06:20 +0800"
-    },
-    {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "New Zealand eye drought-breaking victory in second test against Australia",
-      "link": "https://www.channelnewsasia.com/sport/new-zealand-eye-drought-breaking-victory-in-second-test-against-australia-6727666",
-      "date": "Sun, 20 Dec 2026 10:55:53 +0800"
     },
     {
       "src": "BBC World",
@@ -243,37 +250,9 @@
     {
       "src": "Sky News",
       "col": "#06b6d4",
-      "text": "Police officers injured in Israeli anti-government protests encouraged by Netanyahu",
+      "text": "Dozens of protesters arrested and police injured in Israel clashes",
       "link": "https://news.sky.com/story/dozens-of-protesters-arrested-and-police-officers-injured-in-violent-clashes-in-israel-13625972",
       "date": "Sun, 20 Dec 2026 01:55:00 +0000"
-    },
-    {
-      "src": "France 24",
-      "col": "#ef4444",
-      "text": "Why do footballers \"fall down to stay ahead\"? A new study tries to find out...",
-      "link": "https://www.france24.com/en/video/20261219-why-do-footballers-fall-down-to-stay-ahead-a-new-study-tries-to-find-out",
-      "date": "Sat, 19 Dec 2026 22:59:05 GMT"
-    },
-    {
-      "src": "France 24",
-      "col": "#ef4444",
-      "text": "Raving in the face of war: Inside Ukraine’s wartime techno scene",
-      "link": "https://www.france24.com/en/video/20261219-raving-in-the-face-of-war-inside-ukraine-s-wartime-techno-scene",
-      "date": "Sat, 19 Dec 2026 22:56:56 GMT"
-    },
-    {
-      "src": "France 24",
-      "col": "#ef4444",
-      "text": "Nigeria faces widespread electricity outage",
-      "link": "https://www.france24.com/en/nigeria-faces-widespread-electricity-outage",
-      "date": "Sat, 19 Dec 2026 21:17:44 GMT"
-    },
-    {
-      "src": "BBC World",
-      "col": "#bb1919",
-      "text": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
-      "link": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&amp;at_campaign=rss",
-      "date": "Sat, 19 Dec 2026 20:38:17 GMT"
     },
     {
       "src": "RFI",
@@ -283,25 +262,11 @@
       "date": "Sat, 19 Dec 2026 20:17:54 GMT"
     },
     {
-      "src": "BBC World",
-      "col": "#bb1919",
-      "text": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
-      "link": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&amp;at_campaign=rss",
-      "date": "Sat, 19 Dec 2026 19:12:38 GMT"
-    },
-    {
       "src": "Sky News",
       "col": "#06b6d4",
       "text": "Hundreds arrested in French cost-of-living protests",
       "link": "https://news.sky.com/story/hundreds-arrested-as-protesters-take-to-streets-of-france-for-cost-of-living-demonstrations-13625889",
       "date": "Sat, 19 Dec 2026 18:37:00 +0000"
-    },
-    {
-      "src": "BBC World",
-      "col": "#bb1919",
-      "text": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-      "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&amp;at_campaign=rss",
-      "date": "Sat, 19 Dec 2026 17:22:40 GMT"
     },
     {
       "src": "RFI",
@@ -311,25 +276,11 @@
       "date": "Sat, 19 Dec 2026 16:03:28 GMT"
     },
     {
-      "src": "BBC World",
-      "col": "#bb1919",
-      "text": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
-      "link": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&amp;at_campaign=rss",
-      "date": "Sat, 19 Dec 2026 15:59:59 GMT"
-    },
-    {
       "src": "RFI",
       "col": "#8b5cf6",
       "text": "Crewed spaceflight is 'well within Europe's reach', says space chief",
       "link": "https://www.rfi.fr/en/international/20261219-crewed-spaceflight-is-well-within-europe-s-reach-says-space-chief",
       "date": "Sat, 19 Dec 2026 13:42:41 GMT"
-    },
-    {
-      "src": "UN News",
-      "col": "#3b82f6",
-      "text": "Deepfakes: When proving the truth becomes harder than creating a lie",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1169022",
-      "date": "Sat, 19 Dec 2026 12:00:00 +0000"
     },
     {
       "src": "RFI",
@@ -416,48 +367,6 @@
       "date": "Fri, 18 Dec 2026 13:00:42 +0000"
     },
     {
-      "src": "UN News",
-      "col": "#3b82f6",
-      "text": "Newborn dies from extreme cold as storms batter displacement sites in Gaza",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1169035",
-      "date": "Fri, 18 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "src": "UN News",
-      "col": "#3b82f6",
-      "text": "Lebanon warns of ‘vacuum we must avoid’ as UN peacekeepers prepare to leave",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1169034",
-      "date": "Fri, 18 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "src": "UN News",
-      "col": "#3b82f6",
-      "text": "Internet Governance Forum closes with call for inclusive, accountable AI",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1169032",
-      "date": "Fri, 18 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "src": "UN News",
-      "col": "#3b82f6",
-      "text": "Guterres urges continued UN reform as he presents final UN80 progress report",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1169031",
-      "date": "Fri, 18 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "src": "UN News",
-      "col": "#3b82f6",
-      "text": "Afghanistan: ‘More and more children are going to die’ as clinics close",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1169027",
-      "date": "Fri, 18 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "src": "UN News",
-      "col": "#3b82f6",
-      "text": "Anti-migrant sentiment growing worldwide: IOM chief",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1169025",
-      "date": "Fri, 18 Dec 2026 12:00:00 +0000"
-    },
-    {
       "src": "Foreign Policy",
       "col": "#1a73e8",
       "text": "All Ukraine Wants for Christmas Is Weapons",
@@ -484,27 +393,6 @@
       "text": "Israel approves new West Bank settler plans - but orders illegal homes evacuation",
       "link": "https://news.sky.com/story/israel-approves-new-west-bank-settler-plans-but-also-orders-illegal-homes-evacuation-13625105",
       "date": "Thu, 17 Dec 2026 21:20:00 +0000"
-    },
-    {
-      "src": "UN News",
-      "col": "#3b82f6",
-      "text": "Security Council LIVE: Bringing peacekeepers’ killers to justice",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1169024",
-      "date": "Thu, 17 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "src": "Sky News",
-      "col": "#06b6d4",
-      "text": "Blair was keen to build strong relationship with Putin, newly released files reveal",
-      "link": "https://news.sky.com/story/blair-was-keen-to-build-strong-relationship-with-putin-newly-released-files-reveal-13624701",
-      "date": "Thu, 17 Dec 2026 08:05:00 +0000"
-    },
-    {
-      "src": "RFI",
-      "col": "#8b5cf6",
-      "text": "Global wildfire emissions hit lowest level on record, despite European heatwaves",
-      "link": "https://www.rfi.fr/en/international/20261217-global-wildfire-emissions-hit-lowest-level-on-record-despite-european-heatwaves",
-      "date": "Thu, 17 Dec 2026 07:06:29 GMT"
     }
   ]
 }
