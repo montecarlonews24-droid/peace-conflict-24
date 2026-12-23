@@ -1,48 +1,167 @@
 {
-  "updated": "2026-12-22T23:55:25.336Z",
-  "count": 56,
+  "updated": "2026-12-23T03:50:39.901Z",
+  "count": 64,
   "items": [
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "Trump leaves veto open for chip export curb Bill",
+      "link": "https://www.channelnewsasia.com/world/donald-trump-leaves-chip-export-curb-bill-open-6733256",
+      "date": "Wed, 23 Dec 2026 11:40:33 +0800"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "Thai fintech startup Finnomena drops more than 5% on market debut",
+      "link": "https://www.channelnewsasia.com/business/thai-fintech-startup-finnomena-drops-more-5-market-debut-6733266",
+      "date": "Wed, 23 Dec 2026 11:31:43 +0800"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "Santillan banned for seven years for taking banned substance, tampering with investigation",
+      "link": "https://www.channelnewsasia.com/sport/santillan-banned-seven-years-taking-banned-substance-tampering-investigation-6733236",
+      "date": "Wed, 23 Dec 2026 11:27:51 +0800"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "Plane’s dicey landing in Las Vegas",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/planes-dicey-landing-in-las-vegas?traffic_source=rss",
+      "date": "Wed, 23 Dec 2026 03:10:49 +0000"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "Trump backs Israel against Hamas, expects Israeli pullback from Syria",
+      "link": "https://www.channelnewsasia.com/world/donald-trump-backs-israel-pm-gadi-eisenkot-against-hamas-6732951",
+      "date": "Wed, 23 Dec 2026 11:06:00 +0800"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "UN says ‘exceptional’ El Nino will peak in January, then remain strong",
+      "link": "https://www.aljazeera.com/news/2026/12/23/un-says-exceptional-el-nino-will-peak-in-january-then-remain-strong?traffic_source=rss",
+      "date": "Wed, 23 Dec 2026 02:55:49 +0000"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "Anthropic’s safety controls cannot stop rogue AI, report finds",
+      "link": "https://www.aljazeera.com/economy/2026/12/23/anthropics-safety-controls-insufficient-to-stop-rogue-ai-researchers-say?traffic_source=rss",
+      "date": "Wed, 23 Dec 2026 02:55:23 +0000"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "Indonesia’s former religious affairs minister sentenced to 6 years’ jail for haj corruption",
+      "link": "https://www.channelnewsasia.com/asia/indonesia-former-religious-affairs-minister-yaqut-cholil-qoumas-haj-6733136",
+      "date": "Wed, 23 Dec 2026 10:41:29 +0800"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "Japanese dessert chain Warabimochi Kamakura closes all 4 Singapore outlets",
+      "link": "https://www.channelnewsasia.com/lifestyle/dining/warabimochi-kamakura-closes-singapore-outlets-6732981",
+      "date": "Wed, 23 Dec 2026 10:39:46 +0800"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "Singapore’s Christmas markets prepare for wet weather as more showers expected",
+      "link": "https://www.channelnewsasia.com/singapore/christmas-markets-wet-weather-preparations-6729456",
+      "date": "Wed, 23 Dec 2026 10:26:26 +0800"
+    },
+    {
+      "src": "France 24",
+      "col": "#ef4444",
+      "text": "US forces conduct military exercises near Cuba as pressure mounts on Havana",
+      "link": "https://www.france24.com/en/americas/20261223-us-forces-conduct-military-exercises-near-cuba-as-pressure-mounts-on-havana",
+      "date": "Wed, 23 Dec 2026 02:22:24 GMT"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "Tesla sued over fatal 2025 crash tied to driver-assistance technology",
+      "link": "https://www.channelnewsasia.com/business/tesla-sued-over-fatal-2025-crash-tied-driver-assistance-technology-6733116",
+      "date": "Wed, 23 Dec 2026 10:19:43 +0800"
+    },
+    {
+      "src": "France 24",
+      "col": "#ef4444",
+      "text": "Hollywood star and Oscar-winning director Clint Eastwood dies at 96",
+      "link": "https://www.france24.com/en/culture/20261223-hollywood-star-and-oscar-winning-director-clint-eastwood-dies-at-96",
+      "date": "Wed, 23 Dec 2026 02:10:52 GMT"
+    },
+    {
+      "src": "France 24",
+      "col": "#ef4444",
+      "text": "Hollywood star and Oscar-winning director Clint Eastwood dies at 96",
+      "link": "https://www.france24.com/en/culture/20261223-hollywood-star-and-oscar-winning-director-clint-eastwood-dies-at-96",
+      "date": "Wed, 23 Dec 2026 02:09:37 GMT"
+    },
+    {
+      "src": "France 24",
+      "col": "#ef4444",
+      "text": "Senegal secures $2 billion IMF loan as debt restructuring looms",
+      "link": "https://www.france24.com/en/africa/20261223-senegal-secures-2-billion-imf-loan-as-debt-restructuring-looms",
+      "date": "Wed, 23 Dec 2026 01:54:07 GMT"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "Trump meets Israel’s Eisenkot, says he has ‘no immediate plan’ on Iran",
+      "link": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran?traffic_source=rss",
+      "date": "Wed, 23 Dec 2026 01:49:45 +0000"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "Anti-Eisenkot government protests in Israel",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/23-12-msv-eisenkot-protests-ashdod?traffic_source=rss",
+      "date": "Wed, 23 Dec 2026 01:48:47 +0000"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "Eisenkot thanks ‘best friend of Israel’ Trump",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/eisenkot-thanks-best-friend-of-israel-trump?traffic_source=rss",
+      "date": "Wed, 23 Dec 2026 01:20:45 +0000"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "Lebanon’s ex-PM among more than 50 accused of murder over Beirut blast",
+      "link": "https://www.aljazeera.com/news/2026/12/23/lebanons-ex-pm-among-more-than-50-accused-of-murder-over-beirut-blast?traffic_source=rss",
+      "date": "Wed, 23 Dec 2026 01:08:42 +0000"
+    },
     {
       "src": "BBC World",
       "col": "#bb1919",
-      "text": "Trump confirms deal to sell historic building near White House to his library foundation",
+      "text": "Trump confirms deal to sell historic property near White House to his library foundation",
       "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&amp;at_campaign=rss",
-      "date": "Tue, 22 Dec 2026 23:41:27 GMT"
+      "date": "Wed, 23 Dec 2026 01:08:35 GMT"
     },
     {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "Abs, pecs and modesty tape: Inside Crazy Pulse, Singapore’s first male revue",
-      "link": "https://www.channelnewsasia.com/lifestyle/entertainment/crazy-pulse-singapore-first-male-revue-clarke-quay-6717151",
-      "date": "Wed, 23 Dec 2026 07:28:24 +0800"
-    },
-    {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "Texas scores legal win in suit over TikTok&#039;s parental controls",
-      "link": "https://www.channelnewsasia.com/business/texas-scores-legal-win-in-suit-over-tiktoks-parental-controls-6732896",
-      "date": "Wed, 23 Dec 2026 07:08:56 +0800"
+      "src": "France 24",
+      "col": "#ef4444",
+      "text": "Live: Russian ballistic missiles strike Kyiv and Zaporizhzhia ahead of holiday ceasefires",
+      "link": "https://www.france24.com/en/europe/20261223-live-russian-ballistic-missiles-strike-kyiv-and-zaporizhzhia-ahead-of-holiday-ceasefires",
+      "date": "Wed, 23 Dec 2026 00:52:58 GMT"
     },
     {
       "src": "Al Jazeera",
       "col": "#f59e0b",
-      "text": "Eisenkot arrives at Mar-a-Lago for first meeting with Trump",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-arrives-at-mar-a-lago-for-first-meeting-with-trump?traffic_source=rss",
-      "date": "Tue, 22 Dec 2026 22:55:17 +0000"
+      "text": "SpaceX completes historic double-catch of orbital rocket",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/spacex-completes-historic-double-catch-of-orbital-rocket?traffic_source=rss",
+      "date": "Wed, 23 Dec 2026 00:47:26 +0000"
     },
     {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "US approves $12bn ballistic warning system for Saudi Arabia: What we know",
-      "link": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-for-saudi-arabia-what-we-know?traffic_source=rss",
-      "date": "Tue, 22 Dec 2026 22:36:31 +0000"
-    },
-    {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "Crane falls onto six-storey apartment building in Istanbul",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/crane-falls-onto-six-storey-apartment-building-in-istanbul?traffic_source=rss",
-      "date": "Tue, 22 Dec 2026 22:17:06 +0000"
+      "src": "France 24",
+      "col": "#ef4444",
+      "text": "Trump says 'no immediate plan' for new strikes on Iran after meeting Eisenkot",
+      "link": "https://www.france24.com/en/middle-east/20261223-trump-says-no-immediate-plan-for-new-strikes-on-iran-after-meeting-eisenkot",
+      "date": "Wed, 23 Dec 2026 00:39:40 GMT"
     },
     {
       "src": "BBC World",
@@ -52,48 +171,6 @@
       "date": "Tue, 22 Dec 2026 22:17:03 GMT"
     },
     {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "Isaksen double earns Lazio victory over Inter in Italian Super Cup final",
-      "link": "https://www.channelnewsasia.com/sport/isaksen-double-earns-lazio-victory-over-inter-in-italian-super-cup-final-6732851",
-      "date": "Wed, 23 Dec 2026 06:16:22 +0800"
-    },
-    {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "Mexico’s president condemns death of another Mexican in US ICE custody",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/mexicos-president-condemns-death-of-another-mexican-in-us-ice-custody?traffic_source=rss",
-      "date": "Tue, 22 Dec 2026 22:13:39 +0000"
-    },
-    {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "More than 70 quarantined in Swiss border city after measles outbreak",
-      "link": "https://www.aljazeera.com/news/2026/12/22/more-than-70-quarantined-in-swiss-border-city-after-measles-outbreak?traffic_source=rss",
-      "date": "Tue, 22 Dec 2026 22:06:12 +0000"
-    },
-    {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "Commentary: Why we need more negative space in our lives",
-      "link": "https://www.channelnewsasia.com/commentary/productivity-hacks-work-busy-multitask-6731876",
-      "date": "Wed, 23 Dec 2026 06:00:00 +0800"
-    },
-    {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "How charities are adapting to a tougher giving landscape this festive season",
-      "link": "https://www.channelnewsasia.com/singapore/charities-fundraising-festive-season-donations-volunteers-6731546",
-      "date": "Wed, 23 Dec 2026 06:00:00 +0800"
-    },
-    {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "Can China tighten party discipline without leaving officials afraid to act?",
-      "link": "https://www.channelnewsasia.com/east-asia/china-party-discipline-leadership-take-initiative-6729261",
-      "date": "Wed, 23 Dec 2026 06:00:00 +0800"
-    },
-    {
       "src": "France 24",
       "col": "#ef4444",
       "text": "Nigeria partially shuts Niger border over refugee influx",
@@ -101,46 +178,11 @@
       "date": "Tue, 22 Dec 2026 21:45:24 GMT"
     },
     {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "SpaceX lands Starship upper stage and booster in major advance",
-      "link": "https://www.channelnewsasia.com/world/spacex-starship-recovery-elon-musk-rocket-6732821",
-      "date": "Wed, 23 Dec 2026 05:38:00 +0800"
-    },
-    {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "Maradona’s medical team sentenced over football legend’s death",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/maradonas-medical-team-sentenced-over-football-legends-death?traffic_source=rss",
-      "date": "Tue, 22 Dec 2026 21:34:26 +0000"
-    },
-    {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "Where to eat in Penang: Restaurants and bars worth a detour from the hawker stalls",
-      "link": "https://www.channelnewsasia.com/luxury/experiences/where-eat-penang-beyond-street-food-6728801",
-      "date": "Wed, 23 Dec 2026 05:33:48 +0800"
-    },
-    {
       "src": "BBC World",
       "col": "#bb1919",
       "text": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
       "link": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&amp;at_campaign=rss",
       "date": "Tue, 22 Dec 2026 21:32:03 GMT"
-    },
-    {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "Father tries to build a life in Spain after Israel killed his wife and son",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/father-tries-to-build-a-life-in-spain-after-israel-killed-his-wife-and-son?traffic_source=rss",
-      "date": "Tue, 22 Dec 2026 21:31:52 +0000"
-    },
-    {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "Are Hezbollah protests an existential fight?",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/are-hezbollah-protests-an-existential-fight?traffic_source=rss",
-      "date": "Tue, 22 Dec 2026 21:26:19 +0000"
     },
     {
       "src": "Foreign Policy",
@@ -164,13 +206,6 @@
       "date": "Tue, 22 Dec 2026 20:21:40 GMT"
     },
     {
-      "src": "France 24",
-      "col": "#ef4444",
-      "text": "🔴 SpaceX completes historic Starship double-catch in major breakthrough",
-      "link": "https://www.france24.com/en/technology/20261222-spacex-completes-historic-starship-double-catch",
-      "date": "Tue, 22 Dec 2026 20:17:52 GMT"
-    },
-    {
       "src": "Foreign Policy",
       "col": "#1a73e8",
       "text": "2026 Was an Annus Horribilis. Will 2027 Turn Out Better?",
@@ -192,13 +227,6 @@
       "date": "Tue, 22 Dec 2026 20:04:03 GMT"
     },
     {
-      "src": "France 24",
-      "col": "#ef4444",
-      "text": "How the Nvidia scandal rattled the US in the AI race with China",
-      "link": "https://www.france24.com/en/business/20261222-how-the-nvidia-scandal-rattled-the-us-in-the-ai-race-with-china",
-      "date": "Tue, 22 Dec 2026 19:25:05 GMT"
-    },
-    {
       "src": "BBC World",
       "col": "#bb1919",
       "text": "Six members of Maradona's medical team guilty of contributing to his death",
@@ -206,39 +234,11 @@
       "date": "Tue, 22 Dec 2026 17:58:06 GMT"
     },
     {
-      "src": "France 24",
-      "col": "#ef4444",
-      "text": "SpaceX completes historic Starship double-catch in major breakthrough",
-      "link": "https://www.france24.com/en/technology/20261222-spacex-completes-historic-starship-double-catch",
-      "date": "Tue, 22 Dec 2026 17:51:34 GMT"
-    },
-    {
-      "src": "France 24",
-      "col": "#ef4444",
-      "text": "Lebanon: French president has vowed to support government",
-      "link": "https://www.france24.com/en/lebanon-french-president-has-vowed-to-support-government",
-      "date": "Tue, 22 Dec 2026 17:12:37 GMT"
-    },
-    {
-      "src": "France 24",
-      "col": "#ef4444",
-      "text": "Macron pledges support for Lebanese reconstruction",
-      "link": "https://www.france24.com/en/video/20261222-macron-pledges-support-for-lebanese-reconstruction",
-      "date": "Tue, 22 Dec 2026 16:46:12 GMT"
-    },
-    {
       "src": "RFI",
       "col": "#8b5cf6",
       "text": "Macron meets Lebanon’s Aoun to chart a course beyond UN peacekeeping mission",
       "link": "https://www.rfi.fr/en/international/20261222-macron-meets-lebanon-s-aoun-to-chart-a-course-beyond-un-peacekeeping-mission",
       "date": "Tue, 22 Dec 2026 16:35:21 GMT"
-    },
-    {
-      "src": "France 24",
-      "col": "#ef4444",
-      "text": "Knesset to probe claims of Iran strike",
-      "link": "https://www.france24.com/en/knesset-to-probe-claims-of-iran-strike",
-      "date": "Tue, 22 Dec 2026 16:10:32 GMT"
     },
     {
       "src": "Foreign Policy",
@@ -274,6 +274,41 @@
       "text": "The Year That Latin America Turned Toward Trump",
       "link": "https://foreignpolicy.com/2026/12/22/latin-america-top-reads-venezuela-mexico-cuba-brazil/",
       "date": "Tue, 22 Dec 2026 12:00:38 +0000"
+    },
+    {
+      "src": "UN News",
+      "col": "#3b82f6",
+      "text": "World News in Brief: UN aid reaches 95 million people in 2026,Yemen displacement could double, DR Congo Ebola response disrupted",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1169058",
+      "date": "Tue, 22 Dec 2026 12:00:00 +0000"
+    },
+    {
+      "src": "UN News",
+      "col": "#3b82f6",
+      "text": "Catherine Pollard: A career behind the scenes at the United Nations",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1169057",
+      "date": "Tue, 22 Dec 2026 12:00:00 +0000"
+    },
+    {
+      "src": "UN News",
+      "col": "#3b82f6",
+      "text": "Childhood goes underground in Ukraine as fifth Christmas of full-scale war nears",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1169054",
+      "date": "Tue, 22 Dec 2026 12:00:00 +0000"
+    },
+    {
+      "src": "UN News",
+      "col": "#3b82f6",
+      "text": "Worsening conditions in Gaza, West Bank require $4.6 billion in aid: UN",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1169046",
+      "date": "Tue, 22 Dec 2026 12:00:00 +0000"
+    },
+    {
+      "src": "UN News",
+      "col": "#3b82f6",
+      "text": "As super El Niño peaks, impact will last through 2027",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1169045",
+      "date": "Tue, 22 Dec 2026 12:00:00 +0000"
     },
     {
       "src": "RFI",
@@ -313,8 +348,8 @@
     {
       "src": "Sky News",
       "col": "#06b6d4",
-      "text": "Israeli PM to discuss joint action with US during crucial first Trump meeting",
-      "link": "https://news.sky.com/story/israeli-pm-to-discuss-joint-action-with-us-during-crucial-first-trump-meeting-13626693",
+      "text": "&apos;No immediate plan&apos; for new military action against Iran, Trump says after Eisenkot meeting",
+      "link": "https://news.sky.com/story/no-immediate-plan-to-take-new-military-action-against-iran-trump-says-alongside-eisenkot-13626693",
       "date": "Tue, 22 Dec 2026 08:13:00 +0000"
     },
     {
@@ -358,6 +393,27 @@
       "text": "Netanyahu-backed protests test Israel’s hopes for a diplomatic reset",
       "link": "https://www.rfi.fr/en/international/20261221-netanyahu-backed-protests-test-israel-s-hopes-for-a-diplomatic-reset",
       "date": "Mon, 21 Dec 2026 12:50:51 GMT"
+    },
+    {
+      "src": "UN News",
+      "col": "#3b82f6",
+      "text": "World News in Brief: Deadly attacks on Zaporizhzhia, drone strikes in Darfur, concern over MERS deaths in China",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1169043",
+      "date": "Mon, 21 Dec 2026 12:00:00 +0000"
+    },
+    {
+      "src": "UN News",
+      "col": "#3b82f6",
+      "text": "Security Council recommends Catherine Pollard as Caretaker UN Secretary-General",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1169042",
+      "date": "Mon, 21 Dec 2026 12:00:00 +0000"
+    },
+    {
+      "src": "UN News",
+      "col": "#3b82f6",
+      "text": "‘Real’ risk of security vacuum as UN peacekeepers prepare to leave Lebanon",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1169041",
+      "date": "Mon, 21 Dec 2026 12:00:00 +0000"
     },
     {
       "src": "RFI",
