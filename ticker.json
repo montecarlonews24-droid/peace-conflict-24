@@ -1,41 +1,195 @@
 {
-  "updated": "2026-12-23T18:00:12.158Z",
+  "updated": "2026-12-23T22:38:14.211Z",
   "count": 56,
   "items": [
     {
+      "src": "BBC World",
+      "col": "#bb1919",
+      "text": "Severe weather sweeps across US on busiest travel day before Christmas",
+      "link": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&amp;at_campaign=rss",
+      "date": "Wed, 23 Dec 2026 22:16:20 GMT"
+    },
+    {
+      "src": "Foreign Policy",
+      "col": "#1a73e8",
+      "text": "Is the Juice Worth the Squeeze With Export Controls?",
+      "link": "https://foreignpolicy.com/2026/12/23/chips-ai-exports-trump-act-semiconductor/",
+      "date": "Wed, 23 Dec 2026 22:04:14 +0000"
+    },
+    {
       "src": "CNA",
       "col": "#84cc16",
-      "text": "US senator warns Meta, Google, OpenAI, SpaceX against whistleblower retaliation",
-      "link": "https://www.channelnewsasia.com/business/us-senator-warns-meta-google-openai-spacex-against-whistleblower-retaliation-6734716",
-      "date": "Thu, 24 Dec 2026 01:53:57 +0800"
+      "text": "No new cyber defence laws needed for now, but authorities should make fuller use of existing powers: Experts",
+      "link": "https://www.channelnewsasia.com/singapore/pdpc-csa-cybersecurity-data-breach-experts-businesses-6734016",
+      "date": "Thu, 24 Dec 2026 06:00:00 +0800"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "The Christmas shop owner in Geylang keeping a century-old family business going",
+      "link": "https://www.channelnewsasia.com/singapore/henry-christmas-wholesaler-decoration-family-business-6728926",
+      "date": "Thu, 24 Dec 2026 06:00:00 +0800"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "Commentary: Why did the life and death of Punch the baby monkey move so many of us?",
+      "link": "https://www.channelnewsasia.com/commentary/punch-japan-baby-monkey-dies-lesson-empathy-6724831",
+      "date": "Thu, 24 Dec 2026 06:00:00 +0800"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "Commentary: India, Canada&#039;s rapid thaw shows how middle powers are hedging against the US",
+      "link": "https://www.channelnewsasia.com/commentary/india-canada-trade-deal-tariffs-trump-6734011",
+      "date": "Thu, 24 Dec 2026 05:59:00 +0800"
     },
     {
       "src": "Al Jazeera",
       "col": "#f59e0b",
-      "text": "Argentina approves tax breaks to attract AI data centre investment",
-      "link": "https://www.aljazeera.com/economy/2026/12/23/argentina-approves-tax-breaks-to-attract-ai-data-centre-investment?traffic_source=rss",
-      "date": "Wed, 23 Dec 2026 17:36:55 +0000"
-    },
-    {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "France advances 2027 presidential election by a week",
-      "link": "https://www.channelnewsasia.com/world/france-advances-2027-presidential-election-week-6734506",
-      "date": "Thu, 24 Dec 2026 01:22:46 +0800"
-    },
-    {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "Biathlon-IBU ban on Russian athletes remains in place after CAS ruling",
-      "link": "https://www.channelnewsasia.com/sport/biathlon-ibu-ban-russian-athletes-remains-in-place-after-cas-ruling-6734686",
-      "date": "Thu, 24 Dec 2026 01:18:33 +0800"
+      "text": "Why are Democrats calling out Trump’s $25m Red Cross building deal?",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/why-are-democrats-calling-out-trumps-25m-red-cross-building-deal?traffic_source=rss",
+      "date": "Wed, 23 Dec 2026 21:54:24 +0000"
     },
     {
       "src": "Al Jazeera",
       "col": "#f59e0b",
-      "text": "Is NATO still fit for purpose? Military chief on a changing threat",
-      "link": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/23/is-nato-still-fit-for-purpose-military-chief-on-a-changing-threat?traffic_source=rss",
-      "date": "Wed, 23 Dec 2026 17:00:00 +0000"
+      "text": "South Korean students protest ousting of Supreme Court chief justice",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/south-korean-students-protest-ousting-of-supreme-court-chief-justice?traffic_source=rss",
+      "date": "Wed, 23 Dec 2026 21:43:40 +0000"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "International force to deploy to Gaza by February: Board of Peace official",
+      "link": "https://www.aljazeera.com/news/2026/12/23/international-force-to-deploy-to-gaza-by-february-board-of-peace-official?traffic_source=rss",
+      "date": "Wed, 23 Dec 2026 21:43:13 +0000"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "Borrowing to eat: How Yemeni families are surviving on credit",
+      "link": "https://www.aljazeera.com/news/2026/12/23/borrowing-to-eat-how-yemeni-families-are-surviving-on-credit?traffic_source=rss",
+      "date": "Wed, 23 Dec 2026 21:34:45 +0000"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "Beirut port blast: Are victims’ families closer to justice?",
+      "link": "https://www.aljazeera.com/news/2026/12/23/beirut-port-blast-are-victims-families-closer-to-justice?traffic_source=rss",
+      "date": "Wed, 23 Dec 2026 21:33:30 +0000"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "Is Trump planning to invade Cuba? What we know",
+      "link": "https://www.aljazeera.com/news/2026/12/23/is-trump-planning-to-invade-cuba-what-we-know?traffic_source=rss",
+      "date": "Wed, 23 Dec 2026 21:33:27 +0000"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "Record El Nino unleashes deadly South American floods ahead of holidays",
+      "link": "https://www.aljazeera.com/news/2026/12/23/record-el-nino-unleashes-deadly-south-american-floods-ahead-of-holidays?traffic_source=rss",
+      "date": "Wed, 23 Dec 2026 21:32:01 +0000"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "Travel trends 2027: From chasing exchange rates to taking multiple honeymoons",
+      "link": "https://www.channelnewsasia.com/luxury/experiences/travel-trends-2027-singapore-6722201",
+      "date": "Thu, 24 Dec 2026 05:27:48 +0800"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "US and China agree on 6-month extension of Busan trade pact",
+      "link": "https://www.channelnewsasia.com/world/us-and-china-agree-6-month-extension-busan-trade-pact-6734941",
+      "date": "Thu, 24 Dec 2026 05:23:49 +0800"
+    },
+    {
+      "src": "Foreign Policy",
+      "col": "#1a73e8",
+      "text": "Africa’s Tumultuous Year",
+      "link": "https://foreignpolicy.com/2026/12/23/africa-year-review-nigeria-trump-dangote-kenya-democracy-ethiopia-tigray/",
+      "date": "Wed, 23 Dec 2026 21:23:02 +0000"
+    },
+    {
+      "src": "France 24",
+      "col": "#ef4444",
+      "text": "UN gives final approval to Catherine Pollard as caretaker secretary-general",
+      "link": "https://www.france24.com/en/americas/20261223-un-gives-final-approval-to-catherine-pollard-as-caretaker-secretary-general",
+      "date": "Wed, 23 Dec 2026 21:05:23 GMT"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "Russia refuses to compromise ahead of Ukraine Christmas ceasefire",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/russia-refuses-to-compromise-ahead-of-ukraine-christmas-ceasefire?traffic_source=rss",
+      "date": "Wed, 23 Dec 2026 20:45:07 +0000"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "Brazil police raid network suspected of planning violent attacks during Lula&#039;s inauguration",
+      "link": "https://www.channelnewsasia.com/world/brazil-police-raid-network-suspected-planning-violent-attacks-during-lulas-inauguration-6734236",
+      "date": "Thu, 24 Dec 2026 04:33:05 +0800"
+    },
+    {
+      "src": "Foreign Policy",
+      "col": "#1a73e8",
+      "text": "El Salvador Says Its Troops Are Turning the Tide in Haiti. Is That True?",
+      "link": "https://foreignpolicy.com/2026/12/23/haiti-gangs-violence-el-salvador-troops-bukele-gsf/",
+      "date": "Wed, 23 Dec 2026 20:15:26 +0000"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "Trump lauds Clint Eastwood&#039;s conservative politics after actor&#039;s death",
+      "link": "https://www.channelnewsasia.com/world/trump-lauds-clint-eastwoods-conservative-politics-after-actors-death-6734811",
+      "date": "Thu, 24 Dec 2026 03:33:14 +0800"
+    },
+    {
+      "src": "RFI",
+      "col": "#8b5cf6",
+      "text": "Crowds block Beirut roads as Hezbollah ramps up protests against government",
+      "link": "https://www.rfi.fr/en/international/20261223-crowds-block-beirut-roads-as-hezbollah-ramps-up-protests-against-government",
+      "date": "Wed, 23 Dec 2026 19:03:50 GMT"
+    },
+    {
+      "src": "France 24",
+      "col": "#ef4444",
+      "text": "Spain's conservatives take control of new parliament with support from far right",
+      "link": "https://www.france24.com/en/europe/20261223-spain-conservatives-take-control-of-new-parliament-with-support-from-far-right",
+      "date": "Wed, 23 Dec 2026 19:00:10 GMT"
+    },
+    {
+      "src": "France 24",
+      "col": "#ef4444",
+      "text": "How the ‘pink city’ of Toulouse became France’s third largest",
+      "link": "https://www.france24.com/en/france/20261223-you-have-heard-of-paris-but-what-about-france-new-third-most-popular-city-toulouse",
+      "date": "Wed, 23 Dec 2026 18:49:29 GMT"
+    },
+    {
+      "src": "BBC World",
+      "col": "#bb1919",
+      "text": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+      "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&amp;at_campaign=rss",
+      "date": "Wed, 23 Dec 2026 18:43:15 GMT"
+    },
+    {
+      "src": "France 24",
+      "col": "#ef4444",
+      "text": "‘He drew a machete’: Rising tensions in Bangladesh more than 2 years after revolution",
+      "link": "https://www.france24.com/en/asia-pacific/20261223-he-drew-a-machete-rising-tensions-in-bangladesh-more-than-2-years-after-revolution",
+      "date": "Wed, 23 Dec 2026 17:55:11 GMT"
+    },
+    {
+      "src": "France 24",
+      "col": "#ef4444",
+      "text": "Bad weather threatens havoc on US holiday travel",
+      "link": "https://www.france24.com/en/americas/20261223-bad-weather-threatens-havoc-on-us-holiday-travel",
+      "date": "Wed, 23 Dec 2026 17:33:39 GMT"
     },
     {
       "src": "BBC World",
@@ -52,32 +206,11 @@
       "date": "Wed, 23 Dec 2026 16:54:36 GMT"
     },
     {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "People in Lebanon adapt to protests and road closures",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/people-in-lebanon-adapt-to-protests-and-road-closures?traffic_source=rss",
-      "date": "Wed, 23 Dec 2026 16:38:11 +0000"
-    },
-    {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "Settler raids and demolitions mount as Israel pushes ‘Greater Jerusalem’",
-      "link": "https://www.aljazeera.com/news/2026/12/23/settler-raids-and-demolitions-mount-as-israel-pushes-greater-jerusalem?traffic_source=rss",
-      "date": "Wed, 23 Dec 2026 16:34:23 +0000"
-    },
-    {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "Spain withdraws from Eurovision over Gaza for second consecutive year",
-      "link": "https://www.aljazeera.com/news/2026/12/23/spain-withdraws-from-eurovision-over-gaza-for-second-consecutive-year?traffic_source=rss",
-      "date": "Wed, 23 Dec 2026 16:12:58 +0000"
-    },
-    {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "SpaceX says Starlink was extensively used by unauthorized drones in Ukraine",
-      "link": "https://www.channelnewsasia.com/business/spacex-says-starlink-was-extensively-used-unauthorized-drones-in-ukraine-6734581",
-      "date": "Thu, 24 Dec 2026 00:05:52 +0800"
+      "src": "France 24",
+      "col": "#ef4444",
+      "text": "France's 2027 presidential election brought forward to avoid post-May Day vote",
+      "link": "https://www.france24.com/en/france-s-2027-presidential-election-brought-forward-to-avoid-post-may-day-vote",
+      "date": "Wed, 23 Dec 2026 16:23:33 GMT"
     },
     {
       "src": "BBC World",
@@ -94,53 +227,11 @@
       "date": "Wed, 23 Dec 2026 15:55:53 GMT"
     },
     {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "Kenya officially Ebola-free after 42 days with no new case: Health Ministry",
-      "link": "https://www.aljazeera.com/news/2026/12/23/kenya-officially-ebola-free-after-42-days-with-no-new-case-health-ministry?traffic_source=rss",
-      "date": "Wed, 23 Dec 2026 15:52:23 +0000"
-    },
-    {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "England&#039;s Robinson says rise to top of test bowling ranking is surreal",
-      "link": "https://www.channelnewsasia.com/sport/englands-robinson-says-rise-top-test-bowling-ranking-surreal-6734561",
-      "date": "Wed, 23 Dec 2026 23:50:21 +0800"
-    },
-    {
       "src": "Foreign Policy",
       "col": "#1a73e8",
       "text": "The Stories That Stood Out in South Asia This Year",
       "link": "https://foreignpolicy.com/2026/12/23/south-asia-year-review-india-cockroach-pakistan-iran-nepal-floods/",
       "date": "Wed, 23 Dec 2026 15:45:09 +0000"
-    },
-    {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "Iran’s strategy for a wider war and building economic resilience",
-      "link": "https://www.aljazeera.com/opinions/2026/12/23/irans-strategy-for-a-wider-war-and-building-economic-resilience?traffic_source=rss",
-      "date": "Wed, 23 Dec 2026 15:43:05 +0000"
-    },
-    {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "Saka closing in on festive return for Arsenal",
-      "link": "https://www.channelnewsasia.com/sport/saka-closing-in-festive-return-arsenal-6734546",
-      "date": "Wed, 23 Dec 2026 23:38:43 +0800"
-    },
-    {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "Moto2 champion Gonzalez joins MotoGP outfit Trackhouse",
-      "link": "https://www.channelnewsasia.com/sport/moto2-champion-gonzalez-joins-motogp-outfit-trackhouse-6734551",
-      "date": "Wed, 23 Dec 2026 23:36:48 +0800"
-    },
-    {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "Chelsea’s Cole Palmer has home burgled during Premier League game",
-      "link": "https://www.aljazeera.com/sports/2026/12/23/chelseas-cole-palmer-has-london-home-burgled-during-premier-league-game?traffic_source=rss",
-      "date": "Wed, 23 Dec 2026 15:35:54 +0000"
     },
     {
       "src": "BBC World",
@@ -150,18 +241,18 @@
       "date": "Wed, 23 Dec 2026 15:26:37 GMT"
     },
     {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "Pope stays behind to bolster England squad",
-      "link": "https://www.channelnewsasia.com/sport/pope-stays-behind-bolster-england-squad-6734536",
-      "date": "Wed, 23 Dec 2026 23:24:36 +0800"
+      "src": "France 24",
+      "col": "#ef4444",
+      "text": "🔴 France's 2027 presidential election brought forward to April 11-25, avoiding post-May Day vote",
+      "link": "https://www.france24.com/en/france/20261223-france-s-2027-presidential-election-brought-forward-to-avoid-post-may-day-vote",
+      "date": "Wed, 23 Dec 2026 15:26:18 GMT"
     },
     {
-      "src": "BBC World",
-      "col": "#bb1919",
-      "text": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
-      "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&amp;at_campaign=rss",
-      "date": "Wed, 23 Dec 2026 13:37:26 GMT"
+      "src": "France 24",
+      "col": "#ef4444",
+      "text": "France's 2027 presidential election brought forward to avoid post-May Day vote",
+      "link": "https://www.france24.com/en/france/20261223-france-s-2027-presidential-election-brought-forward-to-avoid-post-may-day-vote",
+      "date": "Wed, 23 Dec 2026 15:21:42 GMT"
     },
     {
       "src": "BBC World",
@@ -176,41 +267,6 @@
       "text": "The Best Conversations of the Year",
       "link": "https://foreignpolicy.com/2026/12/23/best-interviews-conversations-year-fp-live-2026/",
       "date": "Wed, 23 Dec 2026 12:00:45 +0000"
-    },
-    {
-      "src": "UN News",
-      "col": "#3b82f6",
-      "text": "UN chief: ‘Choose peace’ as millions face war this holiday season",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1169064",
-      "date": "Wed, 23 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "src": "UN News",
-      "col": "#3b82f6",
-      "text": "Iran: Repression intensifies a year after protest crackdown",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1169062",
-      "date": "Wed, 23 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "src": "UN News",
-      "col": "#3b82f6",
-      "text": "Sudan: 380,000 people now displaced by the escalation amid ‘colossal’ needs",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1169061",
-      "date": "Wed, 23 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "src": "UN News",
-      "col": "#3b82f6",
-      "text": "WHO congratulates Kenya on ending Ebola, but upholds need for vigilance",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1169060",
-      "date": "Wed, 23 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "src": "BBC World",
-      "col": "#bb1919",
-      "text": "Kenya declares itself free of Ebola after 42 days with no new cases",
-      "link": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&amp;at_campaign=rss",
-      "date": "Wed, 23 Dec 2026 11:09:01 GMT"
     },
     {
       "src": "Foreign Policy",
@@ -262,20 +318,6 @@
       "date": "Tue, 22 Dec 2026 21:07:16 +0000"
     },
     {
-      "src": "Foreign Policy",
-      "col": "#1a73e8",
-      "text": "Eisenkot Heads to Mar-a-Lago",
-      "link": "https://foreignpolicy.com/2026/12/22/eisenkot-trump-meeting-us-israel-gaza-iran-security-military-aid-iraq-north-korea/",
-      "date": "Tue, 22 Dec 2026 20:52:59 +0000"
-    },
-    {
-      "src": "Foreign Policy",
-      "col": "#1a73e8",
-      "text": "2026 Was an Annus Horribilis. Will 2027 Turn Out Better?",
-      "link": "https://foreignpolicy.com/2026/12/22/2026-annus-horribilis-2027-lookahead/",
-      "date": "Tue, 22 Dec 2026 20:14:36 +0000"
-    },
-    {
       "src": "RFI",
       "col": "#8b5cf6",
       "text": "Macron meets Lebanon’s Aoun to chart a course beyond UN peacekeeping mission",
@@ -283,46 +325,11 @@
       "date": "Tue, 22 Dec 2026 16:35:21 GMT"
     },
     {
-      "src": "Foreign Policy",
-      "col": "#1a73e8",
-      "text": "The Baltic Sea Sabotage That Wasn’t",
-      "link": "https://foreignpolicy.com/2026/12/22/baltic-sea-sabotage-russia-finland-shadow-fleet/",
-      "date": "Tue, 22 Dec 2026 15:12:24 +0000"
-    },
-    {
       "src": "RFI",
       "col": "#8b5cf6",
       "text": "France reopens Benghazi consulate as Haftar's son prepares to take command of army",
       "link": "https://www.rfi.fr/en/international/20261222-france-reopens-benghazi-consulate-as-haftar-s-son-prepares-to-take-command-of-army",
       "date": "Tue, 22 Dec 2026 13:12:30 GMT"
-    },
-    {
-      "src": "UN News",
-      "col": "#3b82f6",
-      "text": "World News in Brief: UN aid reaches 95 million people in 2026,Yemen displacement could double, DR Congo Ebola response disrupted",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1169058",
-      "date": "Tue, 22 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "src": "UN News",
-      "col": "#3b82f6",
-      "text": "Catherine Pollard: A career behind the scenes at the United Nations",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1169057",
-      "date": "Tue, 22 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "src": "UN News",
-      "col": "#3b82f6",
-      "text": "Childhood goes underground in Ukraine as fifth Christmas of full-scale war nears",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1169054",
-      "date": "Tue, 22 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "src": "UN News",
-      "col": "#3b82f6",
-      "text": "Worsening conditions in Gaza, West Bank require $4.6 billion in aid: UN",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1169046",
-      "date": "Tue, 22 Dec 2026 12:00:00 +0000"
     },
     {
       "src": "RFI",
@@ -351,13 +358,6 @@
       "text": "US Congress approves bill to tighten AI export controls amid Nvidia turmoil",
       "link": "https://news.sky.com/story/us-congress-approves-bill-to-tighten-ai-export-controls-amid-nvidia-turmoil-13626660",
       "date": "Tue, 22 Dec 2026 01:29:00 +0000"
-    },
-    {
-      "src": "RFI",
-      "col": "#8b5cf6",
-      "text": "UK man who raped wife in Pelicot-like case handed minimum 24-year jail term",
-      "link": "https://www.rfi.fr/en/international/20261221-uk-man-who-raped-wife-in-pelicot-like-case-handed-minimum-24-year-jail-term",
-      "date": "Mon, 21 Dec 2026 21:19:59 GMT"
     },
     {
       "src": "Sky News",
