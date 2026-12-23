@@ -1,209 +1,230 @@
 {
-  "updated": "2026-12-23T11:00:45.616Z",
+  "updated": "2026-12-23T18:00:12.158Z",
   "count": 56,
   "items": [
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "US senator warns Meta, Google, OpenAI, SpaceX against whistleblower retaliation",
+      "link": "https://www.channelnewsasia.com/business/us-senator-warns-meta-google-openai-spacex-against-whistleblower-retaliation-6734716",
+      "date": "Thu, 24 Dec 2026 01:53:57 +0800"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "Argentina approves tax breaks to attract AI data centre investment",
+      "link": "https://www.aljazeera.com/economy/2026/12/23/argentina-approves-tax-breaks-to-attract-ai-data-centre-investment?traffic_source=rss",
+      "date": "Wed, 23 Dec 2026 17:36:55 +0000"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "France advances 2027 presidential election by a week",
+      "link": "https://www.channelnewsasia.com/world/france-advances-2027-presidential-election-week-6734506",
+      "date": "Thu, 24 Dec 2026 01:22:46 +0800"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "Biathlon-IBU ban on Russian athletes remains in place after CAS ruling",
+      "link": "https://www.channelnewsasia.com/sport/biathlon-ibu-ban-russian-athletes-remains-in-place-after-cas-ruling-6734686",
+      "date": "Thu, 24 Dec 2026 01:18:33 +0800"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "Is NATO still fit for purpose? Military chief on a changing threat",
+      "link": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/23/is-nato-still-fit-for-purpose-military-chief-on-a-changing-threat?traffic_source=rss",
+      "date": "Wed, 23 Dec 2026 17:00:00 +0000"
+    },
+    {
+      "src": "BBC World",
+      "col": "#bb1919",
+      "text": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
+      "link": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&amp;at_campaign=rss",
+      "date": "Wed, 23 Dec 2026 16:56:28 GMT"
+    },
+    {
+      "src": "BBC World",
+      "col": "#bb1919",
+      "text": "Finland says unmanned object shot down after crossing eastern border with Russia",
+      "link": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&amp;at_campaign=rss",
+      "date": "Wed, 23 Dec 2026 16:54:36 GMT"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "People in Lebanon adapt to protests and road closures",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/people-in-lebanon-adapt-to-protests-and-road-closures?traffic_source=rss",
+      "date": "Wed, 23 Dec 2026 16:38:11 +0000"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "Settler raids and demolitions mount as Israel pushes ‘Greater Jerusalem’",
+      "link": "https://www.aljazeera.com/news/2026/12/23/settler-raids-and-demolitions-mount-as-israel-pushes-greater-jerusalem?traffic_source=rss",
+      "date": "Wed, 23 Dec 2026 16:34:23 +0000"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "Spain withdraws from Eurovision over Gaza for second consecutive year",
+      "link": "https://www.aljazeera.com/news/2026/12/23/spain-withdraws-from-eurovision-over-gaza-for-second-consecutive-year?traffic_source=rss",
+      "date": "Wed, 23 Dec 2026 16:12:58 +0000"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "SpaceX says Starlink was extensively used by unauthorized drones in Ukraine",
+      "link": "https://www.channelnewsasia.com/business/spacex-says-starlink-was-extensively-used-unauthorized-drones-in-ukraine-6734581",
+      "date": "Thu, 24 Dec 2026 00:05:52 +0800"
+    },
+    {
+      "src": "BBC World",
+      "col": "#bb1919",
+      "text": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+      "link": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&amp;at_campaign=rss",
+      "date": "Wed, 23 Dec 2026 16:02:19 GMT"
+    },
+    {
+      "src": "RFI",
+      "col": "#8b5cf6",
+      "text": "France hits out at Russian strikes on Ukraine ahead of Christmas ceasefire",
+      "link": "https://www.rfi.fr/en/international/20261223-france-hits-out-at-russian-strikes-on-ukraine-ahead-of-christmas-ceasefire",
+      "date": "Wed, 23 Dec 2026 15:55:53 GMT"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "Kenya officially Ebola-free after 42 days with no new case: Health Ministry",
+      "link": "https://www.aljazeera.com/news/2026/12/23/kenya-officially-ebola-free-after-42-days-with-no-new-case-health-ministry?traffic_source=rss",
+      "date": "Wed, 23 Dec 2026 15:52:23 +0000"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "England&#039;s Robinson says rise to top of test bowling ranking is surreal",
+      "link": "https://www.channelnewsasia.com/sport/englands-robinson-says-rise-top-test-bowling-ranking-surreal-6734561",
+      "date": "Wed, 23 Dec 2026 23:50:21 +0800"
+    },
+    {
+      "src": "Foreign Policy",
+      "col": "#1a73e8",
+      "text": "The Stories That Stood Out in South Asia This Year",
+      "link": "https://foreignpolicy.com/2026/12/23/south-asia-year-review-india-cockroach-pakistan-iran-nepal-floods/",
+      "date": "Wed, 23 Dec 2026 15:45:09 +0000"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "Iran’s strategy for a wider war and building economic resilience",
+      "link": "https://www.aljazeera.com/opinions/2026/12/23/irans-strategy-for-a-wider-war-and-building-economic-resilience?traffic_source=rss",
+      "date": "Wed, 23 Dec 2026 15:43:05 +0000"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "Saka closing in on festive return for Arsenal",
+      "link": "https://www.channelnewsasia.com/sport/saka-closing-in-festive-return-arsenal-6734546",
+      "date": "Wed, 23 Dec 2026 23:38:43 +0800"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "Moto2 champion Gonzalez joins MotoGP outfit Trackhouse",
+      "link": "https://www.channelnewsasia.com/sport/moto2-champion-gonzalez-joins-motogp-outfit-trackhouse-6734551",
+      "date": "Wed, 23 Dec 2026 23:36:48 +0800"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "Chelsea’s Cole Palmer has home burgled during Premier League game",
+      "link": "https://www.aljazeera.com/sports/2026/12/23/chelseas-cole-palmer-has-london-home-burgled-during-premier-league-game?traffic_source=rss",
+      "date": "Wed, 23 Dec 2026 15:35:54 +0000"
+    },
     {
       "src": "BBC World",
       "col": "#bb1919",
       "text": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
       "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&amp;at_campaign=rss",
-      "date": "Wed, 23 Dec 2026 10:59:03 GMT"
-    },
-    {
-      "src": "BBC World",
-      "col": "#bb1919",
-      "text": "Trump confirms deal to sell historic property near White House to his library foundation",
-      "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&amp;at_campaign=rss",
-      "date": "Wed, 23 Dec 2026 10:54:54 GMT"
-    },
-    {
-      "src": "Arab News",
-      "col": "#006400",
-      "text": "‘Significant progress, but more to do’ — Ben Sulayem promises to build on successful transformation of the FIA’s finances",
-      "link": "https://www.arabnews.com/sport/significant-progress-but-more-to-do-ben-sulayem-promises-to-build-on-successful-transformation-of-the-fias-finances-3017508",
-      "date": "Wed, 23 Dec 2026 10:39:39 GMT"
-    },
-    {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "Israeli attacks kill at least four people in Gaza",
-      "link": "https://www.aljazeera.com/news/2026/12/23/israeli-attacks-kill-at-least-four-people-in-gaza?traffic_source=rss",
-      "date": "Wed, 23 Dec 2026 10:39:05 +0000"
-    },
-    {
-      "src": "Arab News",
-      "col": "#006400",
-      "text": "Saudi low-cost flyadeal welcomes 48th Airbus delivery ahead of major 2027 expansion",
-      "link": "https://www.arabnews.com/tourism-transport/saudi-low-cost-flyadeal-welcomes-48th-airbus-delivery-ahead-of-major-2027-expansion-3017510",
-      "date": "Wed, 23 Dec 2026 10:38:15 GMT"
-    },
-    {
-      "src": "Arab News",
-      "col": "#006400",
-      "text": "Iraq orders team to Iran, implying blame for tanker attacks",
-      "link": "https://www.arabnews.com/middle-east/iraq-orders-team-to-iran-implying-blame-for-tanker-attacks-3017512",
-      "date": "Wed, 23 Dec 2026 10:33:40 GMT"
+      "date": "Wed, 23 Dec 2026 15:26:37 GMT"
     },
     {
       "src": "CNA",
       "col": "#84cc16",
-      "text": "China weighs broader rare earth curbs in response to US chip Bill: Sources",
-      "link": "https://www.channelnewsasia.com/east-asia/china-weighs-broader-rare-earth-curbs-in-response-us-chip-bill-sources-6734031",
-      "date": "Wed, 23 Dec 2026 18:29:15 +0800"
-    },
-    {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "Children killed in Pakistani attack on Afghanistan, says Taliban",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/children-killed-in-pakistani-attack-on-afghanistan-says-taliban?traffic_source=rss",
-      "date": "Wed, 23 Dec 2026 10:27:45 +0000"
-    },
-    {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "First commercial flight departs from Rene Mouawad airport in Lebanon",
-      "link": "https://www.aljazeera.com/news/2026/12/23/first-commercial-flight-departs-from-rene-mouawad-airport-in-lebanon?traffic_source=rss",
-      "date": "Wed, 23 Dec 2026 10:26:58 +0000"
+      "text": "Pope stays behind to bolster England squad",
+      "link": "https://www.channelnewsasia.com/sport/pope-stays-behind-bolster-england-squad-6734536",
+      "date": "Wed, 23 Dec 2026 23:24:36 +0800"
     },
     {
       "src": "BBC World",
       "col": "#bb1919",
-      "text": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+      "text": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
       "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&amp;at_campaign=rss",
-      "date": "Wed, 23 Dec 2026 10:15:38 GMT"
+      "date": "Wed, 23 Dec 2026 13:37:26 GMT"
     },
     {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "Trump says, &#039;We&#039;ll see&#039; when asked if he will sign AI chips export control bill",
-      "link": "https://www.channelnewsasia.com/world/trump-says-well-see-when-asked-if-he-will-sign-ai-chips-export-control-bill-6734021",
-      "date": "Wed, 23 Dec 2026 18:15:34 +0800"
+      "src": "BBC World",
+      "col": "#bb1919",
+      "text": "Anthropic's internal AI agents could cheat safety controls, report says",
+      "link": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&amp;at_campaign=rss",
+      "date": "Wed, 23 Dec 2026 12:36:17 GMT"
     },
     {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "Fewer, pricier durians in Singapore as erratic weather disrupts Malaysian harvests",
-      "link": "https://www.channelnewsasia.com/singapore/durians-supply-drop-price-rise-erratic-weather-malaysian-harvests-6733986",
-      "date": "Wed, 23 Dec 2026 18:11:00 +0800"
+      "src": "Foreign Policy",
+      "col": "#1a73e8",
+      "text": "The Best Conversations of the Year",
+      "link": "https://foreignpolicy.com/2026/12/23/best-interviews-conversations-year-fp-live-2026/",
+      "date": "Wed, 23 Dec 2026 12:00:45 +0000"
     },
     {
-      "src": "Arab News",
-      "col": "#006400",
-      "text": "S.Sudan cattle-raid clashes kill 115, say officials",
-      "link": "https://www.arabnews.com/world/ssudan-cattle-raid-clashes-kill-115-say-officials-3017509",
-      "date": "Wed, 23 Dec 2026 10:10:19 GMT"
+      "src": "UN News",
+      "col": "#3b82f6",
+      "text": "UN chief: ‘Choose peace’ as millions face war this holiday season",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1169064",
+      "date": "Wed, 23 Dec 2026 12:00:00 +0000"
     },
     {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "Are the US and Israel shifting strategy in the war on Iran?",
-      "link": "https://www.aljazeera.com/news/2026/12/23/are-the-us-and-israel-shifting-strategy-in-war-on-iran?traffic_source=rss",
-      "date": "Wed, 23 Dec 2026 10:07:28 +0000"
+      "src": "UN News",
+      "col": "#3b82f6",
+      "text": "Iran: Repression intensifies a year after protest crackdown",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1169062",
+      "date": "Wed, 23 Dec 2026 12:00:00 +0000"
     },
     {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "US backs Israel on Hamas: Key takeaways from Trump-Eisenkot meeting",
-      "link": "https://www.aljazeera.com/news/2026/12/23/us-backs-israel-on-hamas-key-takeaways-from-trump-eisenkot-meeting?traffic_source=rss",
-      "date": "Wed, 23 Dec 2026 10:06:54 +0000"
+      "src": "UN News",
+      "col": "#3b82f6",
+      "text": "Sudan: 380,000 people now displaced by the escalation amid ‘colossal’ needs",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1169061",
+      "date": "Wed, 23 Dec 2026 12:00:00 +0000"
     },
     {
-      "src": "Arab News",
-      "col": "#006400",
-      "text": "Israeli bus drivers threaten strike after Arab colleague attacked",
-      "link": "https://www.arabnews.com/middle-east/israeli-bus-drivers-threaten-strike-after-arab-colleague-attacked-3017506",
-      "date": "Wed, 23 Dec 2026 09:52:14 GMT"
-    },
-    {
-      "src": "Arab News",
-      "col": "#006400",
-      "text": "Coalition intercepts Houthi drone launched toward Riyadh",
-      "link": "https://www.arabnews.com/saudi-arabia/coalition-intercepts-houthi-drone-launched-toward-riyadh-3017507",
-      "date": "Wed, 23 Dec 2026 09:47:46 GMT"
-    },
-    {
-      "src": "Arab News",
-      "col": "#006400",
-      "text": "Amateur stars Josiah Gilbert, Luke Poulter set for 2027 Dubai Desert Classic",
-      "link": "https://www.arabnews.com/sport/amateur-stars-josiah-gilbert-luke-poulter-set-for-2027-dubai-desert-classic-3017501",
-      "date": "Wed, 23 Dec 2026 09:46:02 GMT"
-    },
-    {
-      "src": "Arab News",
-      "col": "#006400",
-      "text": "Oman’s economy grows 5.1% in Q3 as oil sector expands",
-      "link": "https://www.arabnews.com/business/omans-economy-grows-51-in-q3-as-oil-sector-expands-3017500",
-      "date": "Wed, 23 Dec 2026 09:44:10 GMT"
-    },
-    {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "China fines Japanese companies over exports of critical mineral for military technology",
-      "link": "https://www.channelnewsasia.com/east-asia/china-fines-japan-companies-gallium-exports-6733886",
-      "date": "Wed, 23 Dec 2026 17:42:48 +0800"
+      "src": "UN News",
+      "col": "#3b82f6",
+      "text": "WHO congratulates Kenya on ending Ebola, but upholds need for vigilance",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1169060",
+      "date": "Wed, 23 Dec 2026 12:00:00 +0000"
     },
     {
       "src": "BBC World",
       "col": "#bb1919",
       "text": "Kenya declares itself free of Ebola after 42 days with no new cases",
       "link": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&amp;at_campaign=rss",
-      "date": "Wed, 23 Dec 2026 09:34:19 GMT"
+      "date": "Wed, 23 Dec 2026 11:09:01 GMT"
     },
     {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "China says foreign forces ‘exploiting’ hospitalised Jimmy Lai",
-      "link": "https://www.channelnewsasia.com/east-asia/china-says-foreign-forces-exploiting-hospitalised-jimmy-lai-6733941",
-      "date": "Wed, 23 Dec 2026 17:29:53 +0800"
+      "src": "Foreign Policy",
+      "col": "#1a73e8",
+      "text": "This Year’s U.S.-China Summitry Lacked Substance",
+      "link": "https://foreignpolicy.com/2026/12/23/china-us-trump-xi-competition-summits-ai-trade-huang/",
+      "date": "Wed, 23 Dec 2026 11:00:13 +0000"
     },
     {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "Number of undisposed deregistered vehicles nearly doubles amid high COEs, storage constraints",
-      "link": "https://www.channelnewsasia.com/singapore/deregistered-vehicles-cars-coe-dispose-illegal-6733916",
-      "date": "Wed, 23 Dec 2026 17:26:00 +0800"
-    },
-    {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "Deadly Russian strikes hit Ukraine ahead of Christmas ceasefire",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/deadly-russian-strikes-hit-ukraine-ahead-of-christmas-ceasefire?traffic_source=rss",
-      "date": "Wed, 23 Dec 2026 09:22:23 +0000"
-    },
-    {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "Johor bets on nature-based experiences to broaden tourism appeal",
-      "link": "https://www.channelnewsasia.com/asia/johor-nature-eco-experience-tourism-appeal-6733866",
-      "date": "Wed, 23 Dec 2026 17:20:53 +0800"
-    },
-    {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "Jake Paul pledges to test ‘titanium jaw’ as barbs fly before Doumbe clash",
-      "link": "https://www.aljazeera.com/sports/2026/12/23/jake-paul-pledges-to-test-titanium-jaw-as-barbs-fly-before-doumbe-clash?traffic_source=rss",
-      "date": "Wed, 23 Dec 2026 09:11:30 +0000"
-    },
-    {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "Portugal puts cyber crisis office on alert as AI-driven attacks surge",
-      "link": "https://www.channelnewsasia.com/business/portugal-puts-cyber-crisis-office-alert-ai-driven-attacks-surge-6733926",
-      "date": "Wed, 23 Dec 2026 17:08:41 +0800"
-    },
-    {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "‘Outrageous’: Florida blacklists EU nations over Israeli settlement curbs",
-      "link": "https://www.aljazeera.com/news/2026/12/23/outrageous-florida-blacklists-eu-nations-over-israeli-settlement-curbs?traffic_source=rss",
-      "date": "Wed, 23 Dec 2026 08:42:43 +0000"
-    },
-    {
-      "src": "BBC World",
-      "col": "#bb1919",
-      "text": "UK renews calls for release of Jimmy Lai following reports he is in hospital",
-      "link": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&amp;at_campaign=rss",
-      "date": "Wed, 23 Dec 2026 08:04:26 GMT"
+      "src": "RFI",
+      "col": "#8b5cf6",
+      "text": "Eisenkot warns Iran as Trump plays down prospect of renewed conflict",
+      "link": "https://www.rfi.fr/en/international/20261223-eisenkot-warns-iran-as-trump-plays-down-prospect-of-renewed-conflict",
+      "date": "Wed, 23 Dec 2026 09:36:44 GMT"
     },
     {
       "src": "BBC World",
@@ -220,25 +241,18 @@
       "date": "Wed, 23 Dec 2026 07:07:00 +0000"
     },
     {
+      "src": "RFI",
+      "col": "#8b5cf6",
+      "text": "Zelensky picks former foreign minister as Ukraine's next ambassador to France",
+      "link": "https://www.rfi.fr/en/international/20261223-zelensky-picks-former-foreign-minister-as-ukraine-s-next-ambassador-to-france",
+      "date": "Wed, 23 Dec 2026 07:01:44 GMT"
+    },
+    {
       "src": "Foreign Policy",
       "col": "#1a73e8",
       "text": "The Through Lines of an Eventful Year in Southeast Asia",
       "link": "https://foreignpolicy.com/2026/12/23/southeast-asia-2026-year-in-review/",
       "date": "Wed, 23 Dec 2026 06:00:07 +0000"
-    },
-    {
-      "src": "BBC World",
-      "col": "#bb1919",
-      "text": "India-Bangladesh tensions simmer as Hasina signals bid to return",
-      "link": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&amp;at_campaign=rss",
-      "date": "Wed, 23 Dec 2026 01:18:57 GMT"
-    },
-    {
-      "src": "BBC World",
-      "col": "#bb1919",
-      "text": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
-      "link": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&amp;at_campaign=rss",
-      "date": "Wed, 23 Dec 2026 00:36:26 GMT"
     },
     {
       "src": "Foreign Policy",
@@ -262,6 +276,13 @@
       "date": "Tue, 22 Dec 2026 20:14:36 +0000"
     },
     {
+      "src": "RFI",
+      "col": "#8b5cf6",
+      "text": "Macron meets Lebanon’s Aoun to chart a course beyond UN peacekeeping mission",
+      "link": "https://www.rfi.fr/en/international/20261222-macron-meets-lebanon-s-aoun-to-chart-a-course-beyond-un-peacekeeping-mission",
+      "date": "Tue, 22 Dec 2026 16:35:21 GMT"
+    },
+    {
       "src": "Foreign Policy",
       "col": "#1a73e8",
       "text": "The Baltic Sea Sabotage That Wasn’t",
@@ -269,11 +290,11 @@
       "date": "Tue, 22 Dec 2026 15:12:24 +0000"
     },
     {
-      "src": "Foreign Policy",
-      "col": "#1a73e8",
-      "text": "The Year That Latin America Turned Toward Trump",
-      "link": "https://foreignpolicy.com/2026/12/22/latin-america-top-reads-venezuela-mexico-cuba-brazil/",
-      "date": "Tue, 22 Dec 2026 12:00:38 +0000"
+      "src": "RFI",
+      "col": "#8b5cf6",
+      "text": "France reopens Benghazi consulate as Haftar's son prepares to take command of army",
+      "link": "https://www.rfi.fr/en/international/20261222-france-reopens-benghazi-consulate-as-haftar-s-son-prepares-to-take-command-of-army",
+      "date": "Tue, 22 Dec 2026 13:12:30 GMT"
     },
     {
       "src": "UN News",
@@ -304,25 +325,18 @@
       "date": "Tue, 22 Dec 2026 12:00:00 +0000"
     },
     {
-      "src": "UN News",
-      "col": "#3b82f6",
-      "text": "As super El Niño peaks, impact will last through 2027",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1169045",
-      "date": "Tue, 22 Dec 2026 12:00:00 +0000"
+      "src": "RFI",
+      "col": "#8b5cf6",
+      "text": "Israel’s Eisenkot heads to Florida for first talks with Trump on Gaza and Iran",
+      "link": "https://www.rfi.fr/en/international/20261222-israel-s-eisenkot-heads-to-florida-for-first-talks-with-trump-on-gaza-and-iran",
+      "date": "Tue, 22 Dec 2026 11:20:00 GMT"
     },
     {
-      "src": "Foreign Policy",
-      "col": "#1a73e8",
-      "text": "5 Times Tooze in 2026",
-      "link": "https://foreignpolicy.com/2026/12/22/tooze-top-podcast-episodes-economics-iran-war-us-nvidia-2026/",
-      "date": "Tue, 22 Dec 2026 11:00:34 +0000"
-    },
-    {
-      "src": "Foreign Policy",
-      "col": "#1a73e8",
-      "text": "Trump’s Spell Is Breaking Across Europe",
-      "link": "https://foreignpolicy.com/2026/12/22/trump-europe-ukraine-russia-leverage-war-nato-lame-duck/",
-      "date": "Tue, 22 Dec 2026 10:15:53 +0000"
+      "src": "RFI",
+      "col": "#8b5cf6",
+      "text": "Europe turns to Ukraine to build a drone industry free of China and the US",
+      "link": "https://www.rfi.fr/en/international/20261222-europe-turns-to-ukraine-to-build-a-drone-industry-free-of-china-and-the-us",
+      "date": "Tue, 22 Dec 2026 09:29:16 GMT"
     },
     {
       "src": "Sky News",
@@ -339,32 +353,18 @@
       "date": "Tue, 22 Dec 2026 01:29:00 +0000"
     },
     {
+      "src": "RFI",
+      "col": "#8b5cf6",
+      "text": "UK man who raped wife in Pelicot-like case handed minimum 24-year jail term",
+      "link": "https://www.rfi.fr/en/international/20261221-uk-man-who-raped-wife-in-pelicot-like-case-handed-minimum-24-year-jail-term",
+      "date": "Mon, 21 Dec 2026 21:19:59 GMT"
+    },
+    {
       "src": "Sky News",
       "col": "#06b6d4",
       "text": "Netanyahu says decision to cancel Iran strike has &apos;dire ramifications&apos; for Israel",
       "link": "https://news.sky.com/story/netanyahu-says-decision-to-cancel-iran-strike-has-dire-ramifications-for-israel-13626564",
       "date": "Mon, 21 Dec 2026 16:51:00 +0000"
-    },
-    {
-      "src": "UN News",
-      "col": "#3b82f6",
-      "text": "World News in Brief: Deadly attacks on Zaporizhzhia, drone strikes in Darfur, concern over MERS deaths in China",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1169043",
-      "date": "Mon, 21 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "src": "UN News",
-      "col": "#3b82f6",
-      "text": "Security Council recommends Catherine Pollard as Caretaker UN Secretary-General",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1169042",
-      "date": "Mon, 21 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "src": "UN News",
-      "col": "#3b82f6",
-      "text": "‘Real’ risk of security vacuum as UN peacekeepers prepare to leave Lebanon",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1169041",
-      "date": "Mon, 21 Dec 2026 12:00:00 +0000"
     },
     {
       "src": "Sky News",
