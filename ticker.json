@@ -1,223 +1,279 @@
 {
-  "updated": "2026-12-24T09:43:42.412Z",
-  "count": 64,
+  "updated": "2026-12-24T16:54:13.599Z",
+  "count": 56,
   "items": [
+    {
+      "src": "BBC World",
+      "col": "#bb1919",
+      "text": "Sale of Meta smart glasses banned in Netherlands",
+      "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&amp;at_campaign=rss",
+      "date": "Thu, 24 Dec 2026 16:40:54 GMT"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "26 miners rescued from flooded gold mine in northern Bolivia",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/aje-onl-nf_26-bolivian-miners-rescued-from-flooded-gold-mine-241226?traffic_source=rss",
+      "date": "Thu, 24 Dec 2026 16:36:17 +0000"
+    },
     {
       "src": "CNA",
       "col": "#84cc16",
-      "text": "Inspired by their grandmothers, Borneo’s rice wine brewers give tradition a fresh twist",
-      "link": "https://www.channelnewsasia.com/asia/malaysia-sabah-sarawak-traditional-rice-wine-tuak-lihing-young-brewers-6735321",
-      "date": "Thu, 24 Dec 2026 17:39:53 +0800"
+      "text": "England debutant Tribe falls ill two days before start of second test against South Africa",
+      "link": "https://www.channelnewsasia.com/sport/england-debutant-tribe-falls-ill-two-days-start-second-test-against-south-africa-6736361",
+      "date": "Fri, 25 Dec 2026 00:11:14 +0800"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "Two Indian crew missing after tankers struck off Oman coast",
+      "link": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast?traffic_source=rss",
+      "date": "Thu, 24 Dec 2026 16:04:11 +0000"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "Jerusalem Cardinal delivers peace message on Christmas Eve",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/jerusalem-cardinal-delivers-peace-message-on-christmas-eve?traffic_source=rss",
+      "date": "Thu, 24 Dec 2026 15:55:10 +0000"
     },
     {
       "src": "France 24",
       "col": "#ef4444",
-      "text": "UN warns that 340,000 people in Haiti need 'urgent assistance'",
-      "link": "https://www.france24.com/en/americas/20261224-un-warns-that-340-000-people-in-haiti-need-urgent-assistance",
-      "date": "Thu, 24 Dec 2026 09:34:10 GMT"
+      "text": "Ukraine and Russia trade blame over violations as Christmas truce begins",
+      "link": "https://www.france24.com/en/video/20261224-ukraine-and-russia-trade-blame-over-violations-as-christmas-truce-begins",
+      "date": "Thu, 24 Dec 2026 15:54:34 GMT"
     },
     {
-      "src": "Arab News",
-      "col": "#006400",
-      "text": "Honor unveils next-generation imaging technology and flagship Magic9 Series in Saudi Arabia",
-      "link": "https://www.arabnews.com/corporate-and-sponsored-content/honor-unveils-next-generation-imaging-technology-and-flagship-magic9-series-in-saudi-arabia-3017625",
-      "date": "Thu, 24 Dec 2026 09:30:52 GMT"
+      "src": "France 24",
+      "col": "#ef4444",
+      "text": "How to navigate hot-button debates during the Christmas holidays",
+      "link": "https://www.france24.com/en/video/20261224-how-to-navigate-hot-button-debates-during-the-christmas-holidays",
+      "date": "Thu, 24 Dec 2026 15:53:37 GMT"
     },
     {
-      "src": "Arab News",
-      "col": "#006400",
-      "text": "In Bethlehem, wall mural shows Mary in Palestinian keffiyeh",
-      "link": "https://www.arabnews.com/middle-east/in-bethlehem-wall-mural-shows-mary-in-palestinian-keffiyeh-3017624",
-      "date": "Thu, 24 Dec 2026 09:30:34 GMT"
-    },
-    {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "Nippon Light Metal, Kobe Steel sign final deal to merge aluminium extrusion businesses",
-      "link": "https://www.channelnewsasia.com/business/nippon-light-metal-kobe-steel-sign-final-deal-merge-aluminium-extrusion-businesses-6735941",
-      "date": "Thu, 24 Dec 2026 17:09:35 +0800"
-    },
-    {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "Seoul court orders 28 months&#039; jail for Unification Church leader",
-      "link": "https://www.channelnewsasia.com/east-asia/seoul-court-28-months-jail-unification-church-leader-6735911",
-      "date": "Thu, 24 Dec 2026 17:09:02 +0800"
-    },
-    {
-      "src": "Arab News",
-      "col": "#006400",
-      "text": "India to host inaugural round of Total Chess World Championship in March",
-      "link": "https://www.arabnews.com/sport/india-to-host-inaugural-round-of-total-chess-world-championship-in-march-3017619",
-      "date": "Thu, 24 Dec 2026 09:05:54 GMT"
-    },
-    {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "Capital gains beckon for Arsenal in Premier League&#039;s festive fixture pile-up",
-      "link": "https://www.channelnewsasia.com/sport/capital-gains-beckon-arsenal-in-premier-leagues-festive-fixture-pile-up-6735916",
-      "date": "Thu, 24 Dec 2026 17:05:41 +0800"
-    },
-    {
-      "src": "Arab News",
-      "col": "#006400",
-      "text": "The UAE remains in cricket’s limelight as Afghanistan Premier League looms",
-      "link": "https://www.arabnews.com/sport/the-uae-remains-in-crickets-limelight-as-afghanistan-premier-league-looms-3017617",
-      "date": "Thu, 24 Dec 2026 09:05:34 GMT"
-    },
-    {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "South Africa seamer Ngidi ruled out of test series against England",
-      "link": "https://www.channelnewsasia.com/sport/south-africa-seamer-ngidi-ruled-out-test-series-against-england-6735921",
-      "date": "Thu, 24 Dec 2026 17:04:35 +0800"
-    },
-    {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "Death toll from Nepal flood disaster rises to 4,568",
-      "link": "https://www.aljazeera.com/news/2026/12/24/death-toll-from-nepal-flood-disaster-rises-to-4568?traffic_source=rss",
-      "date": "Thu, 24 Dec 2026 08:57:40 +0000"
-    },
-    {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "Goldman Sachs to take control of South Korea&#039;s TMAP Mobility in $449 million deal",
-      "link": "https://www.channelnewsasia.com/business/goldman-sachs-take-control-south-koreas-tmap-mobility-in-449-million-deal-6735891",
-      "date": "Thu, 24 Dec 2026 16:51:45 +0800"
-    },
-    {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "Vietnam warns of power shortages in 2027 as demand surges",
-      "link": "https://www.channelnewsasia.com/business/vietnam-warns-power-shortages-in-2027-demand-surges-6735896",
-      "date": "Thu, 24 Dec 2026 16:51:43 +0800"
-    },
-    {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "Suicide attack kills several at funeral in Pakistan",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/suicide-attack-kills-several-at-funeral-in-pakistan?traffic_source=rss",
-      "date": "Thu, 24 Dec 2026 08:46:50 +0000"
-    },
-    {
-      "src": "Arab News",
-      "col": "#006400",
-      "text": "Syria, Russia hold fresh talks over future of Moscow’s military presence",
-      "link": "https://www.arabnews.com/middle-east/syria-russia-hold-fresh-talks-over-future-of-moscows-military-presence-3017621",
-      "date": "Thu, 24 Dec 2026 08:45:56 GMT"
+      "src": "France 24",
+      "col": "#ef4444",
+      "text": "France's presidential election: Shorter campaigns \"favour better-known candidates\"",
+      "link": "https://www.france24.com/en/video/20261224-france-s-presidential-election-shorter-campaigns-favour-better-known-candidates",
+      "date": "Thu, 24 Dec 2026 15:51:46 GMT"
     },
     {
       "src": "BBC World",
       "col": "#bb1919",
-      "text": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
-      "link": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&amp;at_campaign=rss",
-      "date": "Thu, 24 Dec 2026 08:44:03 GMT"
-    },
-    {
-      "src": "Arab News",
-      "col": "#006400",
-      "text": "Saudi trade surplus more than doubles to $14.8bn as exports jump 28.9%",
-      "link": "https://www.arabnews.com/business/saudi-trade-surplus-more-than-doubles-to-148bn-as-exports-jump-289-3017605",
-      "date": "Thu, 24 Dec 2026 08:30:44 GMT"
-    },
-    {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "China says US chip legislation &#039;severely damages&#039; ties",
-      "link": "https://www.channelnewsasia.com/east-asia/china-us-chip-legislation-severely-damages-ties-6735851",
-      "date": "Thu, 24 Dec 2026 16:28:00 +0800"
-    },
-    {
-      "src": "Arab News",
-      "col": "#006400",
-      "text": "Dubai Basketball continue top form with win over EuroLeague leaders Panathinaikos",
-      "link": "https://www.arabnews.com/sport/dubai-basketball-continue-top-form-with-win-over-euroleague-leaders-panathinaikos-3017614",
-      "date": "Thu, 24 Dec 2026 08:27:51 GMT"
-    },
-    {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "What’s an FP-7, Ukraine’s first locally produced ballistic missile?",
-      "link": "https://www.aljazeera.com/news/2026/12/24/whats-an-fp-7-ukraines-first-indigenously-produced-ballistic-missile?traffic_source=rss",
-      "date": "Thu, 24 Dec 2026 08:25:13 +0000"
-    },
-    {
-      "src": "Arab News",
-      "col": "#006400",
-      "text": "Ukraine’s Zelensky calls to extend Christmas truce",
-      "link": "https://www.arabnews.com/world/ukraines-zelensky-calls-to-extend-christmas-truce-3017618",
-      "date": "Thu, 24 Dec 2026 08:24:42 GMT"
-    },
-    {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "Church vandalised ahead of Christmas in Syria",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/church-vandalised-ahead-of-christmas-in-syria?traffic_source=rss",
-      "date": "Thu, 24 Dec 2026 08:22:59 +0000"
+      "text": "At least 19 people killed in suicide bombing at Pakistan funeral",
+      "link": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&amp;at_campaign=rss",
+      "date": "Thu, 24 Dec 2026 15:31:12 GMT"
     },
     {
       "src": "France 24",
       "col": "#ef4444",
-      "text": "The last supermoon of the year lights up skies around the world",
-      "link": "https://www.france24.com/en/science/20261224-the-last-supermoon-of-the-year-lights-up-skies-around-the-world",
-      "date": "Thu, 24 Dec 2026 08:17:22 GMT"
-    },
-    {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "South Korean students protest against chief justice’s impeachment",
-      "link": "https://www.aljazeera.com/news/2026/12/24/south-korean-students-protest-against-chief-justices-impeachment?traffic_source=rss",
-      "date": "Thu, 24 Dec 2026 08:07:24 +0000"
-    },
-    {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "The Arab world must tame the panther of identity",
-      "link": "https://www.aljazeera.com/opinions/2026/12/24/the-arab-world-must-tame-the-panther-of-identity?traffic_source=rss",
-      "date": "Thu, 24 Dec 2026 08:04:35 +0000"
-    },
-    {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "Can India challenge China’s manufacturing dominance?",
-      "link": "https://www.aljazeera.com/video/counting-the-cost/2026/12/24/can-india-challenge-chinas-manufacturing-dominance?traffic_source=rss",
-      "date": "Thu, 24 Dec 2026 07:46:27 +0000"
-    },
-    {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "Bomb kills at least 18 people at funeral ceremony in northwestern Pakistan",
-      "link": "https://www.aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan?traffic_source=rss",
-      "date": "Thu, 24 Dec 2026 07:41:07 +0000"
+      "text": "ISS astronauts make Christmas Eve spacewalk to replace cooling pump",
+      "link": "https://www.france24.com/en/technology/20261224-astronauts-make-christmas-eve-spacewalk-to-replace-iss-cooling-pump",
+      "date": "Thu, 24 Dec 2026 15:29:38 GMT"
     },
     {
       "src": "France 24",
       "col": "#ef4444",
-      "text": "Heavy rain and snow disrupt holiday air travel across the eastern US",
-      "link": "https://www.france24.com/en/americas/20261224-heavy-rain-and-snow-distrupts-holiday-air-travel-across-the-eastern-us",
-      "date": "Thu, 24 Dec 2026 07:39:57 GMT"
+      "text": "Ukraine: The Christmas truce takes effect after days of intense strikes",
+      "link": "https://www.france24.com/en/video/20261224-ukraine-the-christmas-truce-takes-effect-after-days-of-intense-strikes",
+      "date": "Thu, 24 Dec 2026 15:27:23 GMT"
+    },
+    {
+      "src": "France 24",
+      "col": "#ef4444",
+      "text": "Macron condemns Tehran's 'hostile actions' against France in call with Iranian president",
+      "link": "https://www.france24.com/en/france/20261224-macron-condemns-tehran-hostile-actions-against-france-call-iranian-president-pezeshkian",
+      "date": "Thu, 24 Dec 2026 15:18:33 GMT"
     },
     {
       "src": "Sky News",
       "col": "#06b6d4",
-      "text": "Sir Ben Wallace says he was summoned to appear in a Russian court today on terrorism charges",
-      "link": "https://news.sky.com/story/sir-ben-wallace-told-he-is-set-to-appear-in-a-russian-court-today-sky-news-understands-13627177",
+      "text": "Thousands gather to mark Christmas Eve in Bethlehem",
+      "link": "https://news.sky.com/story/thousands-gather-to-mark-christmas-eve-in-bethlehem-as-region-still-reels-from-violence-and-war-13627306",
+      "date": "Thu, 24 Dec 2026 15:13:00 +0000"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "Stronger safeguards, not bans: Experts urge better mental health checks for vocational drivers after CTE incident",
+      "link": "https://www.channelnewsasia.com/singapore/bus-cte-vocational-driver-stronger-safeguards-mental-health-6736241",
+      "date": "Thu, 24 Dec 2026 23:06:00 +0800"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "Three killed, seven injured in car explosion in Syria’s Damascus",
+      "link": "https://www.aljazeera.com/news/2026/12/24/several-injured-in-car-explosion-in-the-syrias-damascus?traffic_source=rss",
+      "date": "Thu, 24 Dec 2026 15:00:34 +0000"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "Man City, Arsenal footballers top list of most matches and minutes in 2026",
+      "link": "https://www.aljazeera.com/sports/2026/12/24/man-city-arsenal-footballers-top-list-of-most-matches-and-minutes-in-2026?traffic_source=rss",
+      "date": "Thu, 24 Dec 2026 14:47:19 +0000"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "Turkiye drops S-400s for F-35s: Is Russia losing the global arms market?",
+      "link": "https://www.aljazeera.com/news/2026/12/24/turkiye-drops-s-400s-for-f-35s-is-russia-losing-the-global-arms-market?traffic_source=rss",
+      "date": "Thu, 24 Dec 2026 14:39:19 +0000"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "Musk confirms Ukraine Starlink slowdown: Did Kyiv breach SpaceX contract?",
+      "link": "https://www.aljazeera.com/news/2026/12/24/musk-confirms-ukraine-starlink-slowdown-did-kyiv-breach-spacex-contract?traffic_source=rss",
+      "date": "Thu, 24 Dec 2026 14:36:36 +0000"
+    },
+    {
+      "src": "RFI",
+      "col": "#8b5cf6",
+      "text": "EU criticises US chip export legislation, urging reconsideration for allies",
+      "link": "https://www.rfi.fr/en/international/20261224-eu-criticises-us-chip-export-legislation-urging-reconsideration-for-allies",
+      "date": "Thu, 24 Dec 2026 14:31:15 GMT"
+    },
+    {
+      "src": "BBC World",
+      "col": "#bb1919",
+      "text": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
+      "link": "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&amp;at_campaign=rss",
+      "date": "Thu, 24 Dec 2026 14:22:48 GMT"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "‘Ebola hard to contain due to DRC fighting’, says Africa CDC",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/ebola-hard-to-contain-due-to-drc-fighting-says-africa-cdc?traffic_source=rss",
+      "date": "Thu, 24 Dec 2026 14:19:26 +0000"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "Record-breaking Simeone marks 15 years at Atletico amid debate over future",
+      "link": "https://www.channelnewsasia.com/sport/record-breaking-simeone-marks-15-years-atletico-amid-debate-over-future-6736261",
+      "date": "Thu, 24 Dec 2026 22:11:15 +0800"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "South Africa seek test rebound against England at Centurion",
+      "link": "https://www.channelnewsasia.com/sport/south-africa-seek-test-rebound-against-england-centurion-6736231",
+      "date": "Thu, 24 Dec 2026 21:48:05 +0800"
+    },
+    {
+      "src": "BBC World",
+      "col": "#bb1919",
+      "text": "Ukraine and European allies call for 48-hour truce to extend into January",
+      "link": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&amp;at_campaign=rss",
+      "date": "Thu, 24 Dec 2026 13:27:00 GMT"
+    },
+    {
+      "src": "France 24",
+      "col": "#ef4444",
+      "text": "Bethlehem celebrates Christmas with hopes for better future in occupied West Bank",
+      "link": "https://www.france24.com/en/middle-east/20261224-bethlehem-celebrates-christmas-with-hopes-for-post-war-future-in-occupied-west-bank",
+      "date": "Thu, 24 Dec 2026 13:07:40 GMT"
+    },
+    {
+      "src": "Foreign Policy",
+      "col": "#1a73e8",
+      "text": "The Books That Made FP Contributors Reflect This Year",
+      "link": "https://foreignpolicy.com/2026/12/24/international-books-2026-top-reviews/",
+      "date": "Thu, 24 Dec 2026 13:00:08 +0000"
+    },
+    {
+      "src": "BBC World",
+      "col": "#bb1919",
+      "text": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+      "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&amp;at_campaign=rss",
+      "date": "Thu, 24 Dec 2026 12:52:12 GMT"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "From chasing trophies to fearing the drop, Man Utd face mental battle",
+      "link": "https://www.channelnewsasia.com/sport/chasing-trophies-fearing-drop-man-utd-face-mental-battle-6736196",
+      "date": "Thu, 24 Dec 2026 20:51:56 +0800"
+    },
+    {
+      "src": "France 24",
+      "col": "#ef4444",
+      "text": "France prepares for the traditional Christmas Eve feast",
+      "link": "https://www.france24.com/en/europe/20261224-french-celebrants-prepare-for-the-traditional-christmas-eve-feast",
+      "date": "Thu, 24 Dec 2026 12:50:09 GMT"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "Spurs&#039; Richarlison joins Trabzonspor, links up with Salah, Fabinho",
+      "link": "https://www.channelnewsasia.com/sport/spurs-richarlison-joins-trabzonspor-links-up-salah-fabinho-6736186",
+      "date": "Thu, 24 Dec 2026 20:46:23 +0800"
+    },
+    {
+      "src": "BBC World",
+      "col": "#bb1919",
+      "text": "Prominent Zimbabwean anti-sanctions activist shot dead in South Africa",
+      "link": "https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_medium=RSS&amp;at_campaign=rss",
+      "date": "Thu, 24 Dec 2026 12:35:23 GMT"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "ComfortDelGro&#039;s Zig to increase platform fee from Jan 1",
+      "link": "https://www.channelnewsasia.com/singapore/comfortdelgros-zig-increase-platform-fee-jan-1-6736096",
+      "date": "Thu, 24 Dec 2026 20:22:00 +0800"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "Indian tax agency summonses Samsung&#039;s Southwest Asia CEO and others, sources say",
+      "link": "https://www.channelnewsasia.com/business/indian-tax-agency-summonses-samsungs-southwest-asia-ceo-and-others-sources-say-6736121",
+      "date": "Thu, 24 Dec 2026 20:12:16 +0800"
+    },
+    {
+      "src": "Foreign Policy",
+      "col": "#1a73e8",
+      "text": "Why Anger Boiled Over in Europe This Year",
+      "link": "https://foreignpolicy.com/2026/12/24/protest-cost-living-economic-frustration-youth-europe-france-india/",
+      "date": "Thu, 24 Dec 2026 12:00:42 +0000"
+    },
+    {
+      "src": "RFI",
+      "col": "#8b5cf6",
+      "text": "Hundreds of thousands in Haiti displaced by gang violence need urgent assistance",
+      "link": "https://www.rfi.fr/en/international/20261224-hundreds-of-thousands-in-haiti-displaced-by-gang-violence-need-urgent-assistance",
+      "date": "Thu, 24 Dec 2026 11:41:30 GMT"
+    },
+    {
+      "src": "BBC World",
+      "col": "#bb1919",
+      "text": "Australian mainland set for first white Christmas in 20 years",
+      "link": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&amp;at_campaign=rss",
+      "date": "Thu, 24 Dec 2026 11:29:05 GMT"
+    },
+    {
+      "src": "Foreign Policy",
+      "col": "#1a73e8",
+      "text": "In 2026, Israel&#8217;s Ties With the United States Peaked—and Plummeted",
+      "link": "https://foreignpolicy.com/2026/12/24/israel-netanyahu-trump-united-states-gaza-war/",
+      "date": "Thu, 24 Dec 2026 11:00:09 +0000"
+    },
+    {
+      "src": "Sky News",
+      "col": "#06b6d4",
+      "text": "Messi ad agency VCCP to land Goldman as investor",
+      "link": "https://news.sky.com/story/messi-ad-agency-vccp-to-land-goldman-as-investor-13627206",
+      "date": "Thu, 24 Dec 2026 09:08:00 +0000"
+    },
+    {
+      "src": "Sky News",
+      "col": "#06b6d4",
+      "text": "Former defence secretary says he was summoned to appear in a Russian court today on terrorism charges",
+      "link": "https://news.sky.com/story/sir-ben-wallace-says-he-was-summoned-to-appear-in-a-russian-court-today-on-terrorism-charges-13627177",
       "date": "Thu, 24 Dec 2026 07:18:00 +0000"
-    },
-    {
-      "src": "France 24",
-      "col": "#ef4444",
-      "text": "Live: EU, European leaders back Ukraine's call for continuous truce until January 8",
-      "link": "https://www.france24.com/en/europe/20261224-live-ukrainian-drone-strikes-kill-two-people-in-russia-overnight-say-governors",
-      "date": "Thu, 24 Dec 2026 06:56:59 GMT"
-    },
-    {
-      "src": "France 24",
-      "col": "#ef4444",
-      "text": "Cristiano Ronaldo scores 992nd goal as Al-Nassr win Super Cup",
-      "link": "https://www.france24.com/en/tv-shows/sports/20261224-cristiano-ronaldo-scores-992nd-goal-as-al-nassr-win-super-cup",
-      "date": "Thu, 24 Dec 2026 06:29:03 GMT"
     },
     {
       "src": "Foreign Policy",
@@ -229,58 +285,9 @@
     {
       "src": "BBC World",
       "col": "#bb1919",
-      "text": "US and China agree to extend trade truce by six months",
-      "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&amp;at_campaign=rss",
-      "date": "Thu, 24 Dec 2026 04:50:47 GMT"
-    },
-    {
-      "src": "France 24",
-      "col": "#ef4444",
-      "text": "Pakistani air strikes kill several in Afghanistan as cross-border fighting escalates",
-      "link": "https://www.france24.com/en/asia-pacific/20261224-pakistani-airstrikes-kill-several-in-afghanistan-as-cross-border-fighting-escalates",
-      "date": "Thu, 24 Dec 2026 04:19:44 GMT"
-    },
-    {
-      "src": "BBC World",
-      "col": "#bb1919",
-      "text": "Peru landslide death toll jumps as rescue efforts continue",
-      "link": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&amp;at_campaign=rss",
-      "date": "Thu, 24 Dec 2026 03:38:18 GMT"
-    },
-    {
-      "src": "France 24",
-      "col": "#ef4444",
-      "text": "Dozens killed by El Niño-fueled heavy rain in Peru",
-      "link": "https://www.france24.com/en/americas/20261224-dozens-killed-by-el-ni%C3%B1o-fueled-heavy-rain-in-peru",
-      "date": "Thu, 24 Dec 2026 03:31:05 GMT"
-    },
-    {
-      "src": "BBC World",
-      "col": "#bb1919",
-      "text": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
-      "link": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&amp;at_campaign=rss",
-      "date": "Thu, 24 Dec 2026 03:20:17 GMT"
-    },
-    {
-      "src": "BBC World",
-      "col": "#bb1919",
-      "text": "Severe weather sweeps across US on busiest travel day before Christmas",
-      "link": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&amp;at_campaign=rss",
-      "date": "Thu, 24 Dec 2026 01:46:12 GMT"
-    },
-    {
-      "src": "France 24",
-      "col": "#ef4444",
-      "text": "US and China extend trade truce by six months, freezing tariffs until July",
-      "link": "https://www.france24.com/en/americas/20261224-us-and-china-extend-trade-truce-by-six-months-freezing-tariffs-until-july",
-      "date": "Thu, 24 Dec 2026 00:54:09 GMT"
-    },
-    {
-      "src": "BBC World",
-      "col": "#bb1919",
-      "text": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
-      "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&amp;at_campaign=rss",
-      "date": "Wed, 23 Dec 2026 23:54:02 GMT"
+      "text": "Singapore bus driver shot dead by police after dramatic expressway chase",
+      "link": "https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o?at_medium=RSS&amp;at_campaign=rss",
+      "date": "Thu, 24 Dec 2026 04:06:39 GMT"
     },
     {
       "src": "Foreign Policy",
@@ -318,13 +325,6 @@
       "date": "Wed, 23 Dec 2026 20:15:26 +0000"
     },
     {
-      "src": "BBC World",
-      "col": "#bb1919",
-      "text": "'Mass urinal': The backpacker Christmas parties leaving Sydney beaches with a trashy hangover",
-      "link": "https://www.bbc.co.uk/news/articles/cmx22ln4xq17o?at_medium=RSS&amp;at_campaign=rss",
-      "date": "Wed, 23 Dec 2026 19:55:03 GMT"
-    },
-    {
       "src": "RFI",
       "col": "#8b5cf6",
       "text": "Crowds block Beirut roads as Hezbollah ramps up protests against government",
@@ -332,39 +332,11 @@
       "date": "Wed, 23 Dec 2026 19:03:50 GMT"
     },
     {
-      "src": "BBC World",
-      "col": "#bb1919",
-      "text": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
-      "link": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&amp;at_campaign=rss",
-      "date": "Wed, 23 Dec 2026 16:56:28 GMT"
-    },
-    {
       "src": "RFI",
       "col": "#8b5cf6",
       "text": "France hits out at Russian strikes on Ukraine ahead of Christmas ceasefire",
       "link": "https://www.rfi.fr/en/international/20261223-france-hits-out-at-russian-strikes-on-ukraine-ahead-of-christmas-ceasefire",
       "date": "Wed, 23 Dec 2026 15:55:53 GMT"
-    },
-    {
-      "src": "Foreign Policy",
-      "col": "#1a73e8",
-      "text": "The Stories That Stood Out in South Asia This Year",
-      "link": "https://foreignpolicy.com/2026/12/23/south-asia-year-review-india-cockroach-pakistan-iran-nepal-floods/",
-      "date": "Wed, 23 Dec 2026 15:45:09 +0000"
-    },
-    {
-      "src": "Foreign Policy",
-      "col": "#1a73e8",
-      "text": "The Best Conversations of the Year",
-      "link": "https://foreignpolicy.com/2026/12/23/best-interviews-conversations-year-fp-live-2026/",
-      "date": "Wed, 23 Dec 2026 12:00:45 +0000"
-    },
-    {
-      "src": "Foreign Policy",
-      "col": "#1a73e8",
-      "text": "This Year’s U.S.-China Summitry Lacked Substance",
-      "link": "https://foreignpolicy.com/2026/12/23/china-us-trump-xi-competition-summits-ai-trade-huang/",
-      "date": "Wed, 23 Dec 2026 11:00:13 +0000"
     },
     {
       "src": "RFI",
@@ -402,20 +374,6 @@
       "date": "Tue, 22 Dec 2026 13:12:30 GMT"
     },
     {
-      "src": "RFI",
-      "col": "#8b5cf6",
-      "text": "Israel’s Eisenkot heads to Florida for first talks with Trump on Gaza and Iran",
-      "link": "https://www.rfi.fr/en/international/20261222-israel-s-eisenkot-heads-to-florida-for-first-talks-with-trump-on-gaza-and-iran",
-      "date": "Tue, 22 Dec 2026 11:20:00 GMT"
-    },
-    {
-      "src": "RFI",
-      "col": "#8b5cf6",
-      "text": "Europe turns to Ukraine to build a drone industry free of China and the US",
-      "link": "https://www.rfi.fr/en/international/20261222-europe-turns-to-ukraine-to-build-a-drone-industry-free-of-china-and-the-us",
-      "date": "Tue, 22 Dec 2026 09:29:16 GMT"
-    },
-    {
       "src": "Sky News",
       "col": "#06b6d4",
       "text": "Greenland&apos;s PM says he feared Maduro-style US military capture",
@@ -435,20 +393,6 @@
       "text": "Netanyahu says decision to cancel Iran strike has &apos;dire ramifications&apos; for Israel",
       "link": "https://news.sky.com/story/netanyahu-says-decision-to-cancel-iran-strike-has-dire-ramifications-for-israel-13626564",
       "date": "Mon, 21 Dec 2026 16:51:00 +0000"
-    },
-    {
-      "src": "Sky News",
-      "col": "#06b6d4",
-      "text": "OpenAI halts experiment after AI agents start pursuing own goals including &apos;group wedding&apos;",
-      "link": "https://news.sky.com/story/openai-halts-experiment-after-ai-agents-start-pursuing-own-goals-including-group-wedding-13626354",
-      "date": "Mon, 21 Dec 2026 03:31:00 +0000"
-    },
-    {
-      "src": "Sky News",
-      "col": "#06b6d4",
-      "text": "One dead and several injured as gunfire breaks out after pro-Hezbollah rally in Lebanon",
-      "link": "https://news.sky.com/story/one-dead-and-several-injured-as-gunfire-breaks-out-after-pro-hezbollah-rally-in-lebanon-13626239",
-      "date": "Sun, 20 Dec 2026 17:57:00 +0000"
     }
   ]
 }
