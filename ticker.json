@@ -1,34 +1,195 @@
 {
-  "updated": "2026-12-26T13:51:14.227Z",
-  "count": 56,
+  "updated": "2026-12-26T18:30:28.961Z",
+  "count": 64,
   "items": [
+    {
+      "src": "BBC World",
+      "col": "#bb1919",
+      "text": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+      "link": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&amp;at_campaign=rss",
+      "date": "Sat, 26 Dec 2026 18:18:43 GMT"
+    },
     {
       "src": "CNA",
       "col": "#84cc16",
-      "text": "If your boss throws you under the bus, should you speak up or stay silent?",
-      "link": "https://www.channelnewsasia.com/cna-insider/adulting/boss-unfair-blame-scapegoat-workplace-reputation-hr-6681581",
-      "date": "Sat, 26 Dec 2026 21:30:00 +0800"
+      "text": "Two women killed in Riyadh by shrapnel from intercepted Houthi missile",
+      "link": "https://www.channelnewsasia.com/world/two-women-killed-riyadh-houthi-missile-6737761",
+      "date": "Sun, 27 Dec 2026 02:17:35 +0800"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "Canada&#039;s Rogers says cyber incident hit some internet, TV customers; data accessed",
+      "link": "https://www.channelnewsasia.com/business/canadas-rogers-says-cyber-incident-hit-some-internet-tv-customers-data-accessed-6737766",
+      "date": "Sun, 27 Dec 2026 02:09:22 +0800"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "Paraguay evacuates town of 7,500 amid floods linked to El Nino",
+      "link": "https://www.channelnewsasia.com/world/paraguay-evacuate-town-flood-el-nino-6737751",
+      "date": "Sun, 27 Dec 2026 02:02:45 +0800"
     },
     {
       "src": "Al Jazeera",
       "col": "#f59e0b",
-      "text": "Israeli attacks on Gaza kill at least four Palestinians, wound girl",
-      "link": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl?traffic_source=rss",
-      "date": "Sat, 26 Dec 2026 13:13:59 +0000"
+      "text": "Missile debris kills two women in Riyadh as Yemen fighting intensifies",
+      "link": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss",
+      "date": "Sat, 26 Dec 2026 17:54:47 +0000"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "Ruthless Brighton show they belong at the top after 4-0 win over Fulham",
+      "link": "https://www.channelnewsasia.com/sport/ruthless-brighton-show-they-belong-top-after-4-0-win-over-fulham-6737756",
+      "date": "Sun, 27 Dec 2026 01:54:06 +0800"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "Zelenskyy warns of Russia strikes before New Year as thousands without heating in Kyiv",
+      "link": "https://www.channelnewsasia.com/world/zelenksyy-warn-russia-strike-new-year-6737736",
+      "date": "Sun, 27 Dec 2026 01:40:57 +0800"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "Brighton go second with thrashing of Fulham",
+      "link": "https://www.channelnewsasia.com/sport/brighton-go-second-thrashing-fulham-6737746",
+      "date": "Sun, 27 Dec 2026 01:32:38 +0800"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "Peruvians fight on Christmas Day to settle disputes",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_peruvians-fight-on-christmas-day-to-settle-disputes-261226?traffic_source=rss",
+      "date": "Sat, 26 Dec 2026 17:24:30 +0000"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "Brazil retirement home fire kills at least 14 on Christmas Day",
+      "link": "https://www.channelnewsasia.com/world/brazil-fire-retirement-home-kills-14-6737721",
+      "date": "Sun, 27 Dec 2026 01:06:34 +0800"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "Moment landslide crashes down an Indonesian hillside on Christmas Day",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/moment-landslide-crashes-down-an-indonesian-hillside-on-christmas-day?traffic_source=rss",
+      "date": "Sat, 26 Dec 2026 17:05:04 +0000"
+    },
+    {
+      "src": "France 24",
+      "col": "#ef4444",
+      "text": "Serbia to hold presidential election",
+      "link": "https://www.france24.com/en/serbia-to-hold-presidential-election",
+      "date": "Sat, 26 Dec 2026 17:00:48 GMT"
+    },
+    {
+      "src": "France 24",
+      "col": "#ef4444",
+      "text": "Ukraine: One killed, 13 wounded in Kyiv as Christmas ceasefire ends",
+      "link": "https://www.france24.com/en/ukraine-one-killed-13-wounded-in-kyiv-as-christmas-ceasefire-ends",
+      "date": "Sat, 26 Dec 2026 16:58:49 GMT"
+    },
+    {
+      "src": "France 24",
+      "col": "#ef4444",
+      "text": "Boko Haram attacks kill 56 in Chad",
+      "link": "https://www.france24.com/en/boko-haram-attacks-kill-56-in-chad",
+      "date": "Sat, 26 Dec 2026 16:56:53 GMT"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "Iran says oil tanker ablaze after sea mine collision in Hormuz",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss",
+      "date": "Sat, 26 Dec 2026 16:55:29 +0000"
     },
     {
       "src": "BBC World",
       "col": "#bb1919",
-      "text": "Russia resumes strikes across Ukraine after ceasefire ends",
-      "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&amp;at_campaign=rss",
-      "date": "Sat, 26 Dec 2026 13:05:14 GMT"
+      "text": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+      "link": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&amp;at_campaign=rss",
+      "date": "Sat, 26 Dec 2026 16:48:08 GMT"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "Iraq puts nationwide security forces on highest alert after militia threat",
+      "link": "https://www.channelnewsasia.com/world/iraq-nationwide-security-highest-alert-threat-6737711",
+      "date": "Sun, 27 Dec 2026 00:40:53 +0800"
     },
     {
       "src": "Al Jazeera",
       "col": "#f59e0b",
-      "text": "What to expect as Serbia heads to key presidential election?",
-      "link": "https://www.aljazeera.com/news/2026/12/26/what-to-expect-as-serbia-heads-to-key-presidential-election?traffic_source=rss",
-      "date": "Sat, 26 Dec 2026 13:00:57 +0000"
+      "text": "US lawmakers increasingly warn Trump against taking military action in Cuba",
+      "link": "https://www.aljazeera.com/news/2026/12/26/us-lawmakers-increasingly-warn-trump-against-taking-military-action-in-cuba?traffic_source=rss",
+      "date": "Sat, 26 Dec 2026 16:39:26 +0000"
+    },
+    {
+      "src": "Sky News",
+      "col": "#06b6d4",
+      "text": "Almost 40 people killed in crushes in Nigeria",
+      "link": "https://news.sky.com/story/almost-40-people-killed-in-crushes-in-nigeria-13627546",
+      "date": "Sat, 26 Dec 2026 16:32:00 +0000"
+    },
+    {
+      "src": "BBC World",
+      "col": "#bb1919",
+      "text": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+      "link": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&amp;at_campaign=rss",
+      "date": "Sat, 26 Dec 2026 16:14:23 GMT"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "Al Jazeera responds to Pakistan’s closure of its Islamabad bureau",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/al-jazeera-responds-to-pakistans-closure-of-its-islamabad-bureau?traffic_source=rss",
+      "date": "Sat, 26 Dec 2026 15:46:05 +0000"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "At least 20 dead as Nigeria suffers second Christmas crush in two days",
+      "link": "https://www.aljazeera.com/news/2026/12/26/at-least-20-dead-as-nigeria-suffers-second-christmas-crush-in-two-days?traffic_source=rss",
+      "date": "Sat, 26 Dec 2026 15:43:43 +0000"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "Hezbollah supporters block Beirut airport road as protests resume",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-block-beirut-airport-road-as-protests-resume?traffic_source=rss",
+      "date": "Sat, 26 Dec 2026 15:42:01 +0000"
+    },
+    {
+      "src": "BBC World",
+      "col": "#bb1919",
+      "text": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+      "link": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&amp;at_campaign=rss",
+      "date": "Sat, 26 Dec 2026 15:19:58 GMT"
+    },
+    {
+      "src": "France 24",
+      "col": "#ef4444",
+      "text": "Russia restarts strikes across Ukraine",
+      "link": "https://www.france24.com/en/russia-restarts-strikes-across-ukraine",
+      "date": "Sat, 26 Dec 2026 14:18:37 GMT"
+    },
+    {
+      "src": "France 24",
+      "col": "#ef4444",
+      "text": "South America is grappling with El Niño weather phenomenon",
+      "link": "https://www.france24.com/en/video/20261226-south-america-is-grappling-with-el-ni%C3%B1o-weather-phenomenon",
+      "date": "Sat, 26 Dec 2026 14:17:16 GMT"
+    },
+    {
+      "src": "BBC World",
+      "col": "#bb1919",
+      "text": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+      "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&amp;at_campaign=rss",
+      "date": "Sat, 26 Dec 2026 13:05:14 GMT"
     },
     {
       "src": "France 24",
@@ -38,39 +199,18 @@
       "date": "Sat, 26 Dec 2026 12:55:31 GMT"
     },
     {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "Iraq tightens security across Baghdad as Iran-backed fighters issue threats",
-      "link": "https://www.aljazeera.com/news/2026/12/26/iraq-tightens-security-as-kataib-hezbollah-warns-people-to-avoid-us-embassy?traffic_source=rss",
-      "date": "Sat, 26 Dec 2026 12:38:46 +0000"
+      "src": "BBC World",
+      "col": "#bb1919",
+      "text": "At least 14 elderly people killed in retirement home fire in Brazil",
+      "link": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&amp;at_campaign=rss",
+      "date": "Sat, 26 Dec 2026 12:10:29 GMT"
     },
     {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "As the US threatens Cuba, what are the possible scenarios?",
-      "link": "https://www.aljazeera.com/news/2026/12/26/as-the-us-threatens-cuba-what-are-the-possible-scenarios?traffic_source=rss",
-      "date": "Sat, 26 Dec 2026 12:17:42 +0000"
-    },
-    {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "PSL’s overseas spending spree driven by market reality, says Sultans owner",
-      "link": "https://www.aljazeera.com/sports/2026/12/26/pakistan-super-league-psl-mitchell-marsh-travis-head-steve-smith-multan-sultans?traffic_source=rss",
-      "date": "Sat, 26 Dec 2026 11:50:13 +0000"
-    },
-    {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "Ebola death toll surpasses 7,000 in DR Congo",
-      "link": "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo?traffic_source=rss",
-      "date": "Sat, 26 Dec 2026 11:35:49 +0000"
-    },
-    {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "India’s women Gen Z protesters fighting for change",
-      "link": "https://www.aljazeera.com/video/101-east/2026/12/26/indias-women-gen-z-protesters-fighting-for-change?traffic_source=rss",
-      "date": "Sat, 26 Dec 2026 11:30:00 +0000"
+      "src": "UN News",
+      "col": "#3b82f6",
+      "text": "‘It is never the same work’: The field veterans behind the UN’s biggest emergency aid hub",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1169068",
+      "date": "Sat, 26 Dec 2026 12:00:00 +0000"
     },
     {
       "src": "France 24",
@@ -87,13 +227,6 @@
       "date": "Sat, 26 Dec 2026 10:48:12 GMT"
     },
     {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "CTE-BKE bus incident: Family of driver who died after being shot by police asks for help to repatriate body",
-      "link": "https://www.channelnewsasia.com/singapore/bus-driver-family-recover-body-bke-cte-chase-police-expressway-6737516",
-      "date": "Sat, 26 Dec 2026 18:46:00 +0800"
-    },
-    {
       "src": "Sky News",
       "col": "#06b6d4",
       "text": "More than 7,000 dead in DR Congo Ebola outbreak, government data shows",
@@ -101,102 +234,11 @@
       "date": "Sat, 26 Dec 2026 10:42:00 +0000"
     },
     {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "‘The fish almost disappeared’: At the Aral Sea’s edge, a fight for survival",
-      "link": "https://www.aljazeera.com/features/2026/12/26/the-fish-almost-disappeared-at-the-aral-seas-edge-a-fight-for-survival?traffic_source=rss",
-      "date": "Sat, 26 Dec 2026 10:31:39 +0000"
-    },
-    {
-      "src": "France 24",
-      "col": "#ef4444",
-      "text": "Ebola death toll tops 7,000 in record outbreak, government data shows",
-      "link": "https://www.france24.com/en/africa/20261226-ebola-death-toll-tops-7-000-in-record-outbreak-government-data-shows",
-      "date": "Sat, 26 Dec 2026 10:12:49 GMT"
-    },
-    {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "Thousands protest in Bangladesh as ousted former Prime Minister Hasina plans return from exile",
-      "link": "https://www.channelnewsasia.com/asia/bangladesh-protest-thousands-hasina-returns-exile-6737521",
-      "date": "Sat, 26 Dec 2026 18:03:00 +0800"
-    },
-    {
-      "src": "France 24",
-      "col": "#ef4444",
-      "text": "Peru mudslide death toll rises to 73",
-      "link": "https://www.france24.com/en/peru-mudslide-death-toll-rises-to-73",
-      "date": "Sat, 26 Dec 2026 09:37:55 GMT"
-    },
-    {
-      "src": "France 24",
-      "col": "#ef4444",
-      "text": "Ex PM Hasina to return to Bangladesh on Monday",
-      "link": "https://www.france24.com/en/ex-pm-hasina-to-return-to-bangladesh-on-monday",
-      "date": "Sat, 26 Dec 2026 09:36:30 GMT"
-    },
-    {
-      "src": "France 24",
-      "col": "#ef4444",
-      "text": "Vucic's SNS boycotting presidential vote",
-      "link": "https://www.france24.com/en/vucic-s-sns-boycotting-presidential-vote",
-      "date": "Sat, 26 Dec 2026 09:34:27 GMT"
-    },
-    {
-      "src": "France 24",
-      "col": "#ef4444",
-      "text": "Suspected Russian plane near Porvoo",
-      "link": "https://www.france24.com/en/suspected-russian-plane-near-porvoo",
-      "date": "Sat, 26 Dec 2026 09:31:29 GMT"
-    },
-    {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "Snow leads Japanese airlines to scrap over 100 flights",
-      "link": "https://www.channelnewsasia.com/east-asia/japan-snow-airlines-flights-cancelled-6737491",
-      "date": "Sat, 26 Dec 2026 16:49:00 +0800"
-    },
-    {
       "src": "RFI",
       "col": "#8b5cf6",
       "text": "European food producers slam US law threatening protected regional food names",
       "link": "https://www.rfi.fr/en/international/20261226-european-food-producers-slam-us-law-threatening-protected-regional-food-names",
       "date": "Sat, 26 Dec 2026 08:47:20 GMT"
-    },
-    {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "Unlicensed gambling firms face Premier League sponsorship ban from 2027",
-      "link": "https://www.channelnewsasia.com/sport/unlicensed-gambling-firms-face-premier-league-sponsorship-ban-2027-6737481",
-      "date": "Sat, 26 Dec 2026 16:35:50 +0800"
-    },
-    {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "Heavy snowfall, avalanche kill seven in Indian Kashmir",
-      "link": "https://www.channelnewsasia.com/asia/kashmir-snowfall-avalanche-kill-seven-6737471",
-      "date": "Sat, 26 Dec 2026 16:35:00 +0800"
-    },
-    {
-      "src": "BBC World",
-      "col": "#bb1919",
-      "text": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-      "link": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&amp;at_campaign=rss",
-      "date": "Sat, 26 Dec 2026 08:34:20 GMT"
-    },
-    {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "South Africa captain Bavuma leads fightback against England",
-      "link": "https://www.channelnewsasia.com/sport/south-africa-captain-bavuma-leads-fightback-against-england-6737486",
-      "date": "Sat, 26 Dec 2026 16:33:57 +0800"
-    },
-    {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "Indonesia denies planning to buy S-400 air defence from Türkiye",
-      "link": "https://www.channelnewsasia.com/asia/indonesia-denies-buying-s400-turkiye-6737431",
-      "date": "Sat, 26 Dec 2026 16:06:59 +0800"
     },
     {
       "src": "Sky News",
@@ -208,13 +250,6 @@
     {
       "src": "BBC World",
       "col": "#bb1919",
-      "text": "Al Jazeera network banned from operating in Pakistan",
-      "link": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&amp;at_campaign=rss",
-      "date": "Sat, 26 Dec 2026 07:05:51 GMT"
-    },
-    {
-      "src": "BBC World",
-      "col": "#bb1919",
       "text": "Japan's defence minister admits failures over soldier's death",
       "link": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&amp;at_campaign=rss",
       "date": "Sat, 26 Dec 2026 05:10:00 GMT"
@@ -222,16 +257,9 @@
     {
       "src": "BBC World",
       "col": "#bb1919",
-      "text": "US storms leave thousands without power and travel disrupted on Christmas Day",
-      "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&amp;at_campaign=rss",
-      "date": "Fri, 25 Dec 2026 21:15:05 GMT"
-    },
-    {
-      "src": "BBC World",
-      "col": "#bb1919",
-      "text": "Bruce Willis' wife calls for US dementia registry",
-      "link": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo?at_medium=RSS&amp;at_campaign=rss",
-      "date": "Fri, 25 Dec 2026 21:01:04 GMT"
+      "text": "Love Is Blind South Africa fuels debate over paying bride prices",
+      "link": "https://www.bbc.co.uk/news/articles/c6grrygj2ndwo?at_medium=RSS&amp;at_campaign=rss",
+      "date": "Sat, 26 Dec 2026 00:02:20 GMT"
     },
     {
       "src": "RFI",
@@ -239,13 +267,6 @@
       "text": "Bangladeshis fear violence as ex-leader Hasina plans return from exile",
       "link": "https://www.rfi.fr/en/international/20261225-bangladeshis-fear-violence-as-ex-leader-hasina-plans-return-from-exile",
       "date": "Fri, 25 Dec 2026 17:59:14 GMT"
-    },
-    {
-      "src": "BBC World",
-      "col": "#bb1919",
-      "text": "Harry Potter fans and critics give their verdicts on new TV show",
-      "link": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&amp;at_campaign=rss",
-      "date": "Fri, 25 Dec 2026 17:42:42 GMT"
     },
     {
       "src": "Foreign Policy",
@@ -274,6 +295,20 @@
       "text": "The Political Aftermath of This Year’s Energy Shock",
       "link": "https://foreignpolicy.com/2026/12/25/us-iran-war-energy-oil-hormuz-top-reads/",
       "date": "Fri, 25 Dec 2026 12:00:04 +0000"
+    },
+    {
+      "src": "UN News",
+      "col": "#3b82f6",
+      "text": "Christmas in Gaza: Wishes of peace and justice for all",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1169074",
+      "date": "Fri, 25 Dec 2026 12:00:00 +0000"
+    },
+    {
+      "src": "UN News",
+      "col": "#3b82f6",
+      "text": "Yemen: Women forced into roadside births amid funding cuts",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1169056",
+      "date": "Fri, 25 Dec 2026 12:00:00 +0000"
     },
     {
       "src": "RFI",
@@ -325,13 +360,6 @@
       "date": "Fri, 25 Dec 2026 04:22:05 GMT"
     },
     {
-      "src": "BBC World",
-      "col": "#bb1919",
-      "text": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
-      "link": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&amp;at_campaign=rss",
-      "date": "Fri, 25 Dec 2026 00:22:28 GMT"
-    },
-    {
       "src": "Sky News",
       "col": "#06b6d4",
       "text": "Ukraine-Russia ceasefire largely holding despite accusations from both sides of frontline violations",
@@ -360,6 +388,41 @@
       "date": "Thu, 24 Dec 2026 12:00:42 +0000"
     },
     {
+      "src": "UN News",
+      "col": "#3b82f6",
+      "text": "UN rights chief ‘appalled’ by US plan to deport Somali refugees",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1169073",
+      "date": "Thu, 24 Dec 2026 12:00:00 +0000"
+    },
+    {
+      "src": "UN News",
+      "col": "#3b82f6",
+      "text": "Making Christmas miracles possible in Ukraine’s frontline communities",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1169063",
+      "date": "Thu, 24 Dec 2026 12:00:00 +0000"
+    },
+    {
+      "src": "UN News",
+      "col": "#3b82f6",
+      "text": "WHO supports national emergency medical teams in conflict-ravaged Yemen",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1169071",
+      "date": "Thu, 24 Dec 2026 12:00:00 +0000"
+    },
+    {
+      "src": "UN News",
+      "col": "#3b82f6",
+      "text": "War-torn Sudan launches polio vaccine drive in 12 states",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1169070",
+      "date": "Thu, 24 Dec 2026 12:00:00 +0000"
+    },
+    {
+      "src": "UN News",
+      "col": "#3b82f6",
+      "text": "UN urges ratification of cybercrime treaty as threat grows",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1169069",
+      "date": "Thu, 24 Dec 2026 12:00:00 +0000"
+    },
+    {
       "src": "Foreign Policy",
       "col": "#1a73e8",
       "text": "In 2026, Israel&#8217;s Ties With the United States Peaked—and Plummeted",
@@ -379,13 +442,6 @@
       "text": "UK calls for release of Jimmy Lai after pro-democracy activist &apos;taken to hospital in Hong Kong&apos;",
       "link": "https://news.sky.com/story/uk-calls-for-release-of-jimmy-lai-after-pro-democracy-activist-taken-to-hospital-in-hong-kong-13626962",
       "date": "Wed, 23 Dec 2026 07:07:00 +0000"
-    },
-    {
-      "src": "Sky News",
-      "col": "#06b6d4",
-      "text": "Netanyahu says decision to cancel Iran strike has &apos;dire ramifications&apos; for Israel",
-      "link": "https://news.sky.com/story/netanyahu-says-decision-to-cancel-iran-strike-has-dire-ramifications-for-israel-13626564",
-      "date": "Mon, 21 Dec 2026 16:51:00 +0000"
     },
     {
       "src": "Sky News",
