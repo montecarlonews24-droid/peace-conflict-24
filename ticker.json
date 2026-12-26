@@ -1,41 +1,146 @@
 {
-  "updated": "2026-12-25T20:58:13.269Z",
-  "count": 64,
+  "updated": "2026-12-26T00:50:15.415Z",
+  "count": 56,
   "items": [
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "King Charles warns of technology’s potential for harm in Christmas message",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/king-charles-warns-of-technologys-potential-for-harm-in-christmas-message?traffic_source=rss",
+      "date": "Sat, 26 Dec 2026 00:19:26 +0000"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "Commentary: Luxury needs to shrink or die in new China",
+      "link": "https://www.channelnewsasia.com/commentary/china-luxury-louis-vuitton-gucci-richemont-local-brands-6735846",
+      "date": "Sat, 26 Dec 2026 08:13:00 +0800"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "Iran war live: Air strike hits vessel at Yemen’s Houthi-run Ras Isa port",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port?traffic_source=rss",
+      "date": "Sat, 26 Dec 2026 00:00:00 +0000"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "Pro-unification parties agree to form Northern Cyprus government",
+      "link": "https://www.aljazeera.com/news/2026/12/25/pro-unification-parties-agree-to-form-northern-cyprus-government?traffic_source=rss",
+      "date": "Fri, 25 Dec 2026 23:50:58 +0000"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "Russian missiles target Kyiv after Christmas truce ends",
+      "link": "https://www.channelnewsasia.com/world/russian-missile-kyiv-christmas-truce-ends-6737251",
+      "date": "Sat, 26 Dec 2026 07:34:51 +0800"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "Want to improve your flexibility? Weightlifting might be the unexpected answer",
+      "link": "https://www.channelnewsasia.com/lifestyle/wellness/strength-training-improves-flexibility-6723996",
+      "date": "Sat, 26 Dec 2026 07:32:18 +0800"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "AI Disaster Deadlines",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ai-disaster-deadlines?traffic_source=rss",
+      "date": "Fri, 25 Dec 2026 23:31:32 +0000"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "Her three children were national ju-jitsu athletes – so this mother became one herself at 41 to support them",
+      "link": "https://www.channelnewsasia.com/lifestyle/women/singapore-mum-ju-jitsu-national-athlete-6650191",
+      "date": "Sat, 26 Dec 2026 07:31:32 +0800"
+    },
+    {
+      "src": "BBC World",
+      "col": "#bb1919",
+      "text": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+      "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&amp;at_campaign=rss",
+      "date": "Fri, 25 Dec 2026 23:21:36 GMT"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "New Zealand win toss, to field in third test v Australia",
+      "link": "https://www.channelnewsasia.com/sport/new-zealand-win-toss-field-in-third-test-v-australia-6737246",
+      "date": "Sat, 26 Dec 2026 07:11:04 +0800"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "Brazil swelters on Christmas Day as Rio hits its highest heat alert",
+      "link": "https://www.aljazeera.com/news/2026/12/25/brazil-swelters-on-christmas-day-as-rio-hits-its-highest-heat-alert?traffic_source=rss",
+      "date": "Fri, 25 Dec 2026 23:08:46 +0000"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "Iran threatens US AI infrastructure if war resumes. What is at stake?",
+      "link": "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake?traffic_source=rss",
+      "date": "Fri, 25 Dec 2026 22:13:39 +0000"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "His father built a Singapore home appliance business 50 years ago. Now Stefan Lim is taking it in a new direction",
+      "link": "https://www.channelnewsasia.com/luxury/people/stefan-lim-ceo-casa-holdings-singapore-6731146",
+      "date": "Sat, 26 Dec 2026 06:09:08 +0800"
+    },
+    {
+      "src": "France 24",
+      "col": "#ef4444",
+      "text": "Al Jazeera slams Pakistan's 'serious escalation' against press freedom after operations ban",
+      "link": "https://www.france24.com/en/asia-pacific/20261225-al-jazeera-slams-pakistan-serious-escalation-against-press-freedom-after-operations-ban",
+      "date": "Fri, 25 Dec 2026 22:07:57 GMT"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "&#039;They hang up and cancel the ride&#039;: Why getting around is still a struggle for people with disabilities",
+      "link": "https://www.channelnewsasia.com/singapore/disabilities-transport-accessibility-ride-hailing-taxis-private-hire-drivers-fares-6735531",
+      "date": "Sat, 26 Dec 2026 06:00:00 +0800"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "Powered by wind, crafted by hand – inside Singapore&#039;s jong boat racing scene",
+      "link": "https://www.channelnewsasia.com/cna-insider/in-pixels/jong-boat-racing-singapore-tradition-heritage-6729186",
+      "date": "Sat, 26 Dec 2026 06:00:00 +0800"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "Analyst criticises closure of Al Jazeera in Pakistan",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/analyst-criticises-closure-of-al-jazeera-in-pakistan?traffic_source=rss",
+      "date": "Fri, 25 Dec 2026 21:58:09 +0000"
+    },
+    {
+      "src": "BBC World",
+      "col": "#bb1919",
+      "text": "US storms leave thousands without power and travel disrupted on Christmas Day",
+      "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&amp;at_campaign=rss",
+      "date": "Fri, 25 Dec 2026 21:15:05 GMT"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "UK homeless remain on streets despite PM’s festive pledge",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/aje-onl-nf_uk-homeless-remain-on-streets-despite-pms-pledge-251226?traffic_source=rss",
+      "date": "Fri, 25 Dec 2026 20:56:10 +0000"
+    },
     {
       "src": "France 24",
       "col": "#ef4444",
       "text": "French superstar Wembanyama scores 41 to blast Spurs past Knicks in NBA Finals rematch",
       "link": "https://www.france24.com/en/sport/20261225-french-superstar-wembanyama-scores-41-blast-spurs-past-knicks-christmas-nba-finals-rematch",
       "date": "Fri, 25 Dec 2026 20:29:56 GMT"
-    },
-    {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "Ukrainians fear renewed attacks as Christmas ceasefire ends",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss",
-      "date": "Fri, 25 Dec 2026 20:18:38 +0000"
-    },
-    {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "As Trump again threatens Iran, what are the war’s prospects in 2027?",
-      "link": "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027?traffic_source=rss",
-      "date": "Fri, 25 Dec 2026 20:12:52 +0000"
-    },
-    {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "Pope prays for Gaza, Sudan, Ukraine in Christmas blessing",
-      "link": "https://www.channelnewsasia.com/world/pope-prays-gaza-sudan-ukraine-in-christmas-blessing-6737196",
-      "date": "Sat, 26 Dec 2026 04:06:43 +0800"
-    },
-    {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "Pakistan shuts Al Jazeera bureau in Islamabad",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pakistan-shuts-al-jazeera-bureau-in-islamabad?traffic_source=rss",
-      "date": "Fri, 25 Dec 2026 19:45:43 +0000"
     },
     {
       "src": "BBC World",
@@ -45,27 +150,6 @@
       "date": "Fri, 25 Dec 2026 19:26:38 GMT"
     },
     {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "King Charles warns AI must not eclipse humanity in Christmas message",
-      "link": "https://www.channelnewsasia.com/world/king-charles-warns-ai-must-not-eclipse-humanity-in-christmas-message-6737186",
-      "date": "Sat, 26 Dec 2026 03:17:28 +0800"
-    },
-    {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "Israeli strikes leave widespread destruction across Gaza",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/israeli-strikes-leave-widespread-destruction-across-gaza?traffic_source=rss",
-      "date": "Fri, 25 Dec 2026 19:15:44 +0000"
-    },
-    {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "Trump says ‘MERRY CHRISTMAS’ while railing against criminals, immigration",
-      "link": "https://www.aljazeera.com/economy/2026/12/25/trump-says-merry-christmas-while-railing-against-criminals-immigration?traffic_source=rss",
-      "date": "Fri, 25 Dec 2026 19:12:43 +0000"
-    },
-    {
       "src": "France 24",
       "col": "#ef4444",
       "text": "Peru's mudslide death toll rises to more than 70, with scores still missing",
@@ -73,39 +157,11 @@
       "date": "Fri, 25 Dec 2026 18:45:39 GMT"
     },
     {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "Jerusalem Daily: 74-year-old Palestinian woman assaulted at Israeli base",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/jerusalem-daily-74-year-old-palestinian-woman-assaulted-at-israeli-base?traffic_source=rss",
-      "date": "Fri, 25 Dec 2026 18:45:31 +0000"
-    },
-    {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "Al Jazeera ‘strongly condemns’ Pakistan move to close its Islamabad bureau",
-      "link": "https://www.aljazeera.com/news/2026/12/25/al-jazeera-condemns-pakistan-decision-to-close-its-islamabad-bureau?traffic_source=rss",
-      "date": "Fri, 25 Dec 2026 18:23:08 +0000"
-    },
-    {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "How is Iran exporting oil despite the US naval blockade?",
-      "link": "https://www.aljazeera.com/news/2026/12/25/how-is-iran-exporting-oil-despite-the-us-naval-blockade?traffic_source=rss",
-      "date": "Fri, 25 Dec 2026 18:18:20 +0000"
-    },
-    {
       "src": "RFI",
       "col": "#8b5cf6",
       "text": "Bangladeshis fear violence as ex-leader Hasina plans return from exile",
       "link": "https://www.rfi.fr/en/international/20261225-bangladeshis-fear-violence-as-ex-leader-hasina-plans-return-from-exile",
       "date": "Fri, 25 Dec 2026 17:59:14 GMT"
-    },
-    {
-      "src": "BBC World",
-      "col": "#bb1919",
-      "text": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
-      "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&amp;at_campaign=rss",
-      "date": "Fri, 25 Dec 2026 17:30:13 GMT"
     },
     {
       "src": "France 24",
@@ -120,13 +176,6 @@
       "text": "Ex-PM Hasina plans to enter Bangladesh",
       "link": "https://www.france24.com/en/ex-pm-hasina-plans-to-enter-bangladesh",
       "date": "Fri, 25 Dec 2026 16:42:59 GMT"
-    },
-    {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "Hackers stole payment data in cyber incident at Italy&#039;s Nexi, company blog says",
-      "link": "https://www.channelnewsasia.com/business/hackers-stole-payment-data-in-cyber-incident-italys-nexi-company-blog-says-6737161",
-      "date": "Sat, 26 Dec 2026 00:34:33 +0800"
     },
     {
       "src": "BBC World",
@@ -164,27 +213,6 @@
       "date": "Fri, 25 Dec 2026 13:54:41 GMT"
     },
     {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "My fourth child is starting Primary 1. I’m more worried but better prepared",
-      "link": "https://www.channelnewsasia.com/cna-insider/voices/primary-1-preparation-school-readiness-parenting-6728811",
-      "date": "Fri, 25 Dec 2026 21:30:00 +0800"
-    },
-    {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "He came home broke after his Game of Thrones venture failed. Now he&#039;s bringing fictional worlds to life in Singapore",
-      "link": "https://www.channelnewsasia.com/cna-insider/up-close/game-thrones-venture-failed-immersive-gaming-experiences-6714116",
-      "date": "Fri, 25 Dec 2026 21:30:00 +0800"
-    },
-    {
-      "src": "BBC World",
-      "col": "#bb1919",
-      "text": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
-      "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&amp;at_campaign=rss",
-      "date": "Fri, 25 Dec 2026 13:03:48 GMT"
-    },
-    {
       "src": "Foreign Policy",
       "col": "#1a73e8",
       "text": "Our Best Profiles of 2026",
@@ -199,13 +227,6 @@
       "date": "Fri, 25 Dec 2026 13:00:00 +0000"
     },
     {
-      "src": "France 24",
-      "col": "#ef4444",
-      "text": "From the ISS to Paris concert halls: Some of the women who made history in 2026",
-      "link": "https://www.france24.com/en/culture/20261225-from-the-iss-to-paris-s-concert-halls-some-of-the-women-who-made-history-in-2026",
-      "date": "Fri, 25 Dec 2026 12:50:00 GMT"
-    },
-    {
       "src": "RFI",
       "col": "#8b5cf6",
       "text": "Pope Leo XIV prays for Gaza, Sudan, Ukraine in Christmas blessing",
@@ -213,46 +234,11 @@
       "date": "Fri, 25 Dec 2026 12:39:51 GMT"
     },
     {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "Japan says data of 300,000 people exposed after cyberattack",
-      "link": "https://www.channelnewsasia.com/east-asia/japan-cyberattack-data-exposed-government-6737026",
-      "date": "Fri, 25 Dec 2026 20:29:00 +0800"
-    },
-    {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "SIA flight to Delhi returns to Singapore due to landing gear door issue",
-      "link": "https://www.channelnewsasia.com/singapore/sia-flight-delhi-returns-singapore-due-landing-gear-door-issue-6736996",
-      "date": "Fri, 25 Dec 2026 20:04:00 +0800"
-    },
-    {
       "src": "Foreign Policy",
       "col": "#1a73e8",
       "text": "The Political Aftermath of This Year’s Energy Shock",
       "link": "https://foreignpolicy.com/2026/12/25/us-iran-war-energy-oil-hormuz-top-reads/",
       "date": "Fri, 25 Dec 2026 12:00:04 +0000"
-    },
-    {
-      "src": "UN News",
-      "col": "#3b82f6",
-      "text": "Christmas in Gaza: Wishes of peace and justice for all",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1169074",
-      "date": "Fri, 25 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "src": "UN News",
-      "col": "#3b82f6",
-      "text": "Yemen: Women forced into roadside births amid funding cuts",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1169056",
-      "date": "Fri, 25 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "South African sprinter Munyai dies aged 28",
-      "link": "https://www.channelnewsasia.com/sport/south-african-sprinter-munyai-dies-aged-28-6737006",
-      "date": "Fri, 25 Dec 2026 19:59:47 +0800"
     },
     {
       "src": "RFI",
@@ -306,9 +292,9 @@
     {
       "src": "BBC World",
       "col": "#bb1919",
-      "text": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
-      "link": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&amp;at_campaign=rss",
-      "date": "Thu, 24 Dec 2026 20:56:02 GMT"
+      "text": "DR Congo floods kill at least 115 in Kinshasa",
+      "link": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&amp;at_campaign=rss",
+      "date": "Thu, 24 Dec 2026 23:14:26 GMT"
     },
     {
       "src": "BBC World",
@@ -353,41 +339,6 @@
       "date": "Thu, 24 Dec 2026 12:00:42 +0000"
     },
     {
-      "src": "UN News",
-      "col": "#3b82f6",
-      "text": "UN rights chief ‘appalled’ by US plan to deport Somali refugees",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1169073",
-      "date": "Thu, 24 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "src": "UN News",
-      "col": "#3b82f6",
-      "text": "Making Christmas miracles possible in Ukraine’s frontline communities",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1169063",
-      "date": "Thu, 24 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "src": "UN News",
-      "col": "#3b82f6",
-      "text": "WHO supports national emergency medical teams in conflict-ravaged Yemen",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1169071",
-      "date": "Thu, 24 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "src": "UN News",
-      "col": "#3b82f6",
-      "text": "War-torn Sudan launches polio vaccine drive in 12 states",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1169070",
-      "date": "Thu, 24 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "src": "UN News",
-      "col": "#3b82f6",
-      "text": "UN urges ratification of cybercrime treaty as threat grows",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1169069",
-      "date": "Thu, 24 Dec 2026 12:00:00 +0000"
-    },
-    {
       "src": "RFI",
       "col": "#8b5cf6",
       "text": "Hundreds of thousands in Haiti displaced by gang violence need urgent assistance",
@@ -414,13 +365,6 @@
       "text": "Former defence secretary says he was summoned to appear in a Russian court on terrorism charges",
       "link": "https://news.sky.com/story/sir-ben-wallace-says-he-was-summoned-to-appear-in-a-russian-court-today-on-terrorism-charges-13627177",
       "date": "Thu, 24 Dec 2026 07:18:00 +0000"
-    },
-    {
-      "src": "UN News",
-      "col": "#3b82f6",
-      "text": "World News in Brief: Deadly attacks in Ukraine, civilians killed in Afghanistan airstrike, Haiti appeal, record West Bank settler attacks",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1169066",
-      "date": "Wed, 23 Dec 2026 12:00:00 +0000"
     },
     {
       "src": "Sky News",
