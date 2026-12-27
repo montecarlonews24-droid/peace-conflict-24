@@ -1,13 +1,153 @@
 {
-  "updated": "2026-12-27T19:16:06.328Z",
+  "updated": "2026-12-27T23:01:20.657Z",
   "count": 64,
   "items": [
     {
       "src": "CNA",
       "col": "#84cc16",
-      "text": "Houthis say 18 killed in strike on Taiz, Yemen govt denies blame",
-      "link": "https://www.channelnewsasia.com/world/houthi-kill-strike-yemen-taiz-6738556",
-      "date": "Mon, 28 Dec 2026 03:08:46 +0800"
+      "text": "Trump says he won&#039;t sign chip export control bill, but will allow it to become law",
+      "link": "https://www.channelnewsasia.com/world/us-trump-chip-export-control-bill-law-6738721",
+      "date": "Mon, 28 Dec 2026 07:00:39 +0800"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "Darts-Greaves becomes first woman to reach last 16 at world championship",
+      "link": "https://www.channelnewsasia.com/sport/darts-greaves-becomes-first-woman-reach-last-16-world-championship-6738711",
+      "date": "Mon, 28 Dec 2026 06:42:09 +0800"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "US lawmakers warn against launching Cuba military action",
+      "link": "https://www.channelnewsasia.com/world/us-lawmakers-warn-cuba-military-action-6738696",
+      "date": "Mon, 28 Dec 2026 06:42:00 +0800"
+    },
+    {
+      "src": "France 24",
+      "col": "#ef4444",
+      "text": "Trump says he will not sign bill tightening AI chip export restrictions",
+      "link": "https://www.france24.com/en/technology/20261227-trump-bill-ai-chip-export-restrictions",
+      "date": "Sun, 27 Dec 2026 22:38:00 GMT"
+    },
+    {
+      "src": "BBC World",
+      "col": "#bb1919",
+      "text": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+      "link": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&amp;at_campaign=rss",
+      "date": "Sun, 27 Dec 2026 22:37:54 GMT"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "Radomir Saicic, from chemistry professor to Serbia&#039;s president",
+      "link": "https://www.channelnewsasia.com/world/radomir-saici-serbia-presidential-election-6738671",
+      "date": "Mon, 28 Dec 2026 06:00:12 +0800"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "High rewards, shifting tactics: Malaysia battles increasingly brazen cable thieves",
+      "link": "https://www.channelnewsasia.com/asia/malaysia-cable-theft-copper-prices-penalties-enforcement-traceability-6736021",
+      "date": "Mon, 28 Dec 2026 06:00:00 +0800"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "Commentary: My father spends hours watching AI dramas. Should I be worried?",
+      "link": "https://www.channelnewsasia.com/commentary/seniors-ai-dramas-social-media-addiction-scams-6731081",
+      "date": "Mon, 28 Dec 2026 06:00:00 +0800"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "Preserving dialogue, advancing defence cooperation key tests for Singapore as 2027 ADMM chair",
+      "link": "https://www.channelnewsasia.com/singapore/chairmanship-2027-asean-admm-defence-success-united-states-china-6717271",
+      "date": "Mon, 28 Dec 2026 06:00:00 +0800"
+    },
+    {
+      "src": "BBC World",
+      "col": "#bb1919",
+      "text": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
+      "link": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&amp;at_campaign=rss",
+      "date": "Sun, 27 Dec 2026 21:55:31 GMT"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "Where to eat in Puglia: 8 places Singapore-based chef Mirko Febbrile returns to when he goes home",
+      "link": "https://www.channelnewsasia.com/luxury/experiences/where-eat-puglia-italy-chef-mirko-febbrile-6465881",
+      "date": "Mon, 28 Dec 2026 05:48:30 +0800"
+    },
+    {
+      "src": "France 24",
+      "col": "#ef4444",
+      "text": "Russian strikes kill at least 12 in Ukraine as neighbouring countries report airspace incursions",
+      "link": "https://www.france24.com/en/europe/20261227-russian-strikes-kill-at-least-12-in-ukraine-as-neighbouring-countries-report-airspace-incursions",
+      "date": "Sun, 27 Dec 2026 21:11:34 GMT"
+    },
+    {
+      "src": "BBC World",
+      "col": "#bb1919",
+      "text": "Serbia's student-led movement declares victory in presidential election",
+      "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&amp;at_campaign=rss",
+      "date": "Sun, 27 Dec 2026 21:08:48 GMT"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "Serbia’s student-backed Saicic projected to win presidential election",
+      "link": "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election?traffic_source=rss",
+      "date": "Sun, 27 Dec 2026 20:50:19 +0000"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "Trump threatens US remittance ban to stop alleged Somali ‘scammers’",
+      "link": "https://www.aljazeera.com/news/2026/12/27/trump-threatens-us-remittance-ban-to-stop-alleged-somali-scammers?traffic_source=rss",
+      "date": "Sun, 27 Dec 2026 20:45:19 +0000"
+    },
+    {
+      "src": "France 24",
+      "col": "#ef4444",
+      "text": "🔴Serbia's student movement declares victory of candidate Radomir Saicic in presidential election",
+      "link": "https://www.france24.com/en/europe/20261227-polls-close-in-serbia-s-presidential-election-with-student-backed-candidate-seen-as-favorite",
+      "date": "Sun, 27 Dec 2026 20:41:01 GMT"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "Houthis launch 14 ballistic missiles, drones towards Yemen’s Taiz",
+      "link": "https://www.aljazeera.com/news/2026/12/27/chk-houthis-launch-14-ballistic-missiles-drones-towards-yemens-taiz?traffic_source=rss",
+      "date": "Sun, 27 Dec 2026 20:37:26 +0000"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "Can Iraq’s PM bring armed factions under government control?",
+      "link": "https://www.aljazeera.com/video/inside-story/2026/12/27/can-iraqs-pm-bring-armed-factions-under-government-control?traffic_source=rss",
+      "date": "Sun, 27 Dec 2026 19:53:49 +0000"
+    },
+    {
+      "src": "France 24",
+      "col": "#ef4444",
+      "text": "Serbia's student movement declares victory of candidate Radomir Saicic in presidential election",
+      "link": "https://www.france24.com/en/europe/20261227-polls-close-in-serbia-s-presidential-election-with-student-backed-candidate-seen-as-favorite",
+      "date": "Sun, 27 Dec 2026 19:33:40 GMT"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "Sudan declares Ethiopia an aggressor state over alleged attacks",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-attacks?traffic_source=rss",
+      "date": "Sun, 27 Dec 2026 19:27:35 +0000"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "CARICOM offers to mediate between Cuba and the US amid rising tensions",
+      "link": "https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions?traffic_source=rss",
+      "date": "Sun, 27 Dec 2026 19:20:39 +0000"
     },
     {
       "src": "France 24",
@@ -19,86 +159,16 @@
     {
       "src": "Al Jazeera",
       "col": "#f59e0b",
+      "text": "Manchester United beat Nottingham Forest 2-0 to move out of relegation zone",
+      "link": "https://www.aljazeera.com/sports/2026/12/27/manchester-united-beat-nottingham-forest-2-0-to-move-out-of-relegation-zone?traffic_source=rss",
+      "date": "Sun, 27 Dec 2026 19:04:23 +0000"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
       "text": "Rival protests erupt in Bangladesh over Hasina’s return plans",
       "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/rival-protests-erupt-in-bangladesh-over-hasinas-return-plans?traffic_source=rss",
       "date": "Sun, 27 Dec 2026 18:46:51 +0000"
-    },
-    {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "Rashford helps fire Man Utd out of drop zone, Joao Pedro treble lifts Chelsea",
-      "link": "https://www.channelnewsasia.com/sport/rashford-helps-fire-man-utd-out-drop-zone-joao-pedro-treble-lifts-chelsea-6738546",
-      "date": "Mon, 28 Dec 2026 02:45:11 +0800"
-    },
-    {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "Axis Bank says it detected cybersecurity incident but no impact on operations",
-      "link": "https://www.channelnewsasia.com/business/axis-bank-says-it-detected-cybersecurity-incident-no-impact-operations-6738541",
-      "date": "Mon, 28 Dec 2026 02:37:02 +0800"
-    },
-    {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "Goalkeeping blunder costs Al-Nassr in Asian Champions League",
-      "link": "https://www.channelnewsasia.com/sport/goalkeeping-blunder-costs-al-nassr-in-asian-champions-league-6738531",
-      "date": "Mon, 28 Dec 2026 02:33:28 +0800"
-    },
-    {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "Three dead as migrant boat sinks off Crete: Greek coast guard",
-      "link": "https://www.channelnewsasia.com/world/three-dead-greece-migrant-boat-sink-6738526",
-      "date": "Mon, 28 Dec 2026 02:32:31 +0800"
-    },
-    {
-      "src": "BBC World",
-      "col": "#bb1919",
-      "text": "Record Himalayan snow and rain raises threat of avalanches and landslides",
-      "link": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&amp;at_campaign=rss",
-      "date": "Sun, 27 Dec 2026 18:18:37 GMT"
-    },
-    {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "Slovak PM Fico visits Moscow: media reports",
-      "link": "https://www.channelnewsasia.com/world/slovak-pm-fico-visit-moscow-putin-6738511",
-      "date": "Mon, 28 Dec 2026 02:14:03 +0800"
-    },
-    {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "Ethiopia insists ‘RSF didn’t launch an attack from Ethiopia’s territory’",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/ethiopia-insists-rsf-didnt-launch-an-attack-from-ethiopias?traffic_source=rss",
-      "date": "Sun, 27 Dec 2026 18:04:36 +0000"
-    },
-    {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "Ebola cases soar to 14,000 in DR Congo",
-      "link": "https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo?traffic_source=rss",
-      "date": "Sun, 27 Dec 2026 18:01:45 +0000"
-    },
-    {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "Helicopter crash in Nepal kills all four on board",
-      "link": "https://www.aljazeera.com/news/2026/12/27/helicopter-crash-in-nepal-kills-all-four-on-board?traffic_source=rss",
-      "date": "Sun, 27 Dec 2026 17:59:10 +0000"
-    },
-    {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "Israel central bank chief to step down, warns of economic challenges",
-      "link": "https://www.channelnewsasia.com/world/israel-central-bank-chief-step-down-6738501",
-      "date": "Mon, 28 Dec 2026 01:57:47 +0800"
-    },
-    {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "Wartime budget leaves Iranian workers facing runaway inflation",
-      "link": "https://www.aljazeera.com/economy/2026/12/27/wartime-budget-leaves-iranian-workers-facing-runaway-inflation?traffic_source=rss",
-      "date": "Sun, 27 Dec 2026 17:54:48 +0000"
     },
     {
       "src": "RFI",
@@ -113,34 +183,6 @@
       "text": "Funeral held for Hezbollah commander killed in Israeli strike",
       "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&amp;at_campaign=rss",
       "date": "Sun, 27 Dec 2026 17:51:10 GMT"
-    },
-    {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "Israeli forces kill four in Gaza including girl: civil defence",
-      "link": "https://www.channelnewsasia.com/world/israel-force-kill-four-gaza-girl-6738491",
-      "date": "Mon, 28 Dec 2026 01:40:25 +0800"
-    },
-    {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "Estonian FM Tsahkna: ‘Putin is boiling Europe like a frog’",
-      "link": "https://www.aljazeera.com/video/the-bottom-line/2026/12/27/estonian-fm-tsahkna-putin-is-boiling-europe-like-a?traffic_source=rss",
-      "date": "Sun, 27 Dec 2026 17:00:00 +0000"
-    },
-    {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "Anti-drone netting installed on Kharkiv’s outdoor ice rink",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/anti-drone-netting-installed-on-kharkivs-outdoor-ice-rink?traffic_source=rss",
-      "date": "Sun, 27 Dec 2026 16:36:01 +0000"
-    },
-    {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "Gaza’s displaced children share their wishes for 2027",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/gazas-displaced-children-share-their-wishes-for-2027?traffic_source=rss",
-      "date": "Sun, 27 Dec 2026 16:31:03 +0000"
     },
     {
       "src": "BBC World",
@@ -171,13 +213,6 @@
       "date": "Sun, 27 Dec 2026 15:41:04 GMT"
     },
     {
-      "src": "BBC World",
-      "col": "#bb1919",
-      "text": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
-      "link": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&amp;at_campaign=rss",
-      "date": "Sun, 27 Dec 2026 15:37:15 GMT"
-    },
-    {
       "src": "France 24",
       "col": "#ef4444",
       "text": "The week in pictures: Solstice at Stonehenge, a winter supermoon and Santa comes to town",
@@ -185,46 +220,11 @@
       "date": "Sun, 27 Dec 2026 14:23:39 GMT"
     },
     {
-      "src": "France 24",
-      "col": "#ef4444",
-      "text": "France designates de Gaulle home a historic monument",
-      "link": "https://www.france24.com/en/france/20261227-france-designates-de-gaulle-home-a-historic-monument",
-      "date": "Sun, 27 Dec 2026 14:21:48 GMT"
-    },
-    {
-      "src": "France 24",
-      "col": "#ef4444",
-      "text": "Hezbollah commander killed near Beirut",
-      "link": "https://www.france24.com/en/hezbollah-commander-killed-near-beirut",
-      "date": "Sun, 27 Dec 2026 13:36:18 GMT"
-    },
-    {
       "src": "BBC World",
       "col": "#bb1919",
       "text": "El Niño-linked heatwave in Bolivia kills 13, president says",
       "link": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&amp;at_campaign=rss",
       "date": "Sun, 27 Dec 2026 13:34:38 GMT"
-    },
-    {
-      "src": "France 24",
-      "col": "#ef4444",
-      "text": "Ex PM Hasina to return to Bangladesh",
-      "link": "https://www.france24.com/en/ex-pm-hasina-to-return-to-bangladesh",
-      "date": "Sun, 27 Dec 2026 13:17:31 GMT"
-    },
-    {
-      "src": "France 24",
-      "col": "#ef4444",
-      "text": "Voting underway in Serbia",
-      "link": "https://www.france24.com/en/voting-underway-in-serbia",
-      "date": "Sun, 27 Dec 2026 13:16:36 GMT"
-    },
-    {
-      "src": "BBC World",
-      "col": "#bb1919",
-      "text": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
-      "link": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&amp;at_campaign=rss",
-      "date": "Sun, 27 Dec 2026 12:01:12 GMT"
     },
     {
       "src": "UN News",
@@ -278,7 +278,7 @@
     {
       "src": "Sky News",
       "col": "#06b6d4",
-      "text": "Almost 40 people killed in crushes in Nigeria",
+      "text": "More than 50 people killed in three crushes in Nigeria",
       "link": "https://news.sky.com/story/almost-40-people-killed-in-crushes-in-nigeria-13627546",
       "date": "Sat, 26 Dec 2026 16:32:00 +0000"
     },
