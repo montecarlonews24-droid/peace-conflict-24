@@ -1,104 +1,230 @@
 {
-  "updated": "2026-12-28T03:00:08.013Z",
+  "updated": "2026-12-28T10:55:13.922Z",
   "count": 64,
   "items": [
     {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "Japan hangs two death-row inmates: Justice minister",
-      "link": "https://www.channelnewsasia.com/east-asia/japan-hangs-death-row-inmates-6738971",
-      "date": "Mon, 28 Dec 2026 10:52:00 +0800"
+      "src": "UN News",
+      "col": "#3b82f6",
+      "text": "12 reasons to be optimistic about global health in 2026",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1169075",
+      "date": "Mon, 28 Dec 2026 12:00:00 +0000"
     },
     {
       "src": "CNA",
       "col": "#84cc16",
-      "text": "Trump calls Fed the &#039;biggest&#039; US enemy over China or Russia",
-      "link": "https://www.channelnewsasia.com/world/trump-calls-fed-biggest-us-enemy-over-china-or-russia-6738676",
-      "date": "Mon, 28 Dec 2026 10:49:10 +0800"
+      "text": "World reacts to US military strikes on Cuba announced by Trump",
+      "link": "https://www.channelnewsasia.com/world/united-states-cuba-military-strikes-trump-reaction-6739396",
+      "date": "Mon, 28 Dec 2026 18:45:43 +0800"
+    },
+    {
+      "src": "France 24",
+      "col": "#ef4444",
+      "text": "🔴 Live: Cuba poses 'no threat' to US, island's foreign ministry says after strikes",
+      "link": "https://www.france24.com/en/americas/20261228-us-military-launches-a-precision-strike-against-cuba-trump-announces",
+      "date": "Mon, 28 Dec 2026 10:35:17 GMT"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "Bedingham ton puts South Africa 180 runs ahead of England",
+      "link": "https://www.channelnewsasia.com/sport/bedingham-ton-puts-south-africa-180-runs-ahead-england-6739531",
+      "date": "Mon, 28 Dec 2026 18:33:26 +0800"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "Cuba’s ambassador to Qatar strongly condemns US attack on Cuba",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/cubas-ambassador-to-qatar-strongly-condemns-us-attack-on-cuba?traffic_source=rss",
+      "date": "Mon, 28 Dec 2026 10:29:32 +0000"
+    },
+    {
+      "src": "France 24",
+      "col": "#ef4444",
+      "text": "From Fidel Castro's revolution to US strikes: Five key moments in Cuba's history",
+      "link": "https://www.france24.com/en/americas/20261228-fidel-castro-revolution-us-strikes-five-key-moments-cuba-history",
+      "date": "Mon, 28 Dec 2026 10:17:17 GMT"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "As Yemen’s war escalates, consumers cut spending and businesses suffer",
+      "link": "https://www.aljazeera.com/features/2026/12/28/as-yemens-war-escalates-consumers-cut-spending-and-businesses-suffer?traffic_source=rss",
+      "date": "Mon, 28 Dec 2026 10:15:52 +0000"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "About 12,300 Mount Alvernia Hospital patient records potentially compromised in IT security incident",
+      "link": "https://www.channelnewsasia.com/singapore/mount-alvernia-hospital-data-breach-patient-records-6739411",
+      "date": "Mon, 28 Dec 2026 18:12:48 +0800"
+    },
+    {
+      "src": "France 24",
+      "col": "#ef4444",
+      "text": "Bazar no more: Historic Paris department store BHV shuts for good",
+      "link": "https://www.france24.com/en/video/20261228-bazar-no-more-historic-paris-department-store-bhv-shuts-for-good",
+      "date": "Mon, 28 Dec 2026 09:54:09 GMT"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "US strikes Cuba: The Caribbean island explained in maps and charts",
+      "link": "https://www.aljazeera.com/news/2026/12/28/us-strikes-cuba-the-caribbean-island-explained-in-maps-and-charts?traffic_source=rss",
+      "date": "Mon, 28 Dec 2026 09:50:18 +0000"
+    },
+    {
+      "src": "France 24",
+      "col": "#ef4444",
+      "text": "Bangladesh: Who is Sheikh Hasina, the former PM barred from returning to her own country?",
+      "link": "https://www.france24.com/en/video/20261228-bangladesh-who-is-sheikh-hasina-the-former-pm-barred-from-returning-to-her-own-country",
+      "date": "Mon, 28 Dec 2026 09:49:20 GMT"
+    },
+    {
+      "src": "France 24",
+      "col": "#ef4444",
+      "text": "Student-backed professor Radomir Saicic wins Serbia presidential vote",
+      "link": "https://www.france24.com/en/video/20261228-student-backed-professor-radomir-saicic-wins-serbia-presidential-vote",
+      "date": "Mon, 28 Dec 2026 09:47:14 GMT"
+    },
+    {
+      "src": "France 24",
+      "col": "#ef4444",
+      "text": "US strikes on Cuba: Will Havana respond militarily?",
+      "link": "https://www.france24.com/en/video/20261228-us-strikes-on-cuba-will-havana-respond-militarily",
+      "date": "Mon, 28 Dec 2026 09:44:02 GMT"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "Basketball court set on fire by flares during Turkish women’s cup final",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/basketball-court-set-on-fire-by-flares-during-turkish-womens-cup-final?traffic_source=rss",
+      "date": "Mon, 28 Dec 2026 09:41:47 +0000"
+    },
+    {
+      "src": "France 24",
+      "col": "#ef4444",
+      "text": "Havana port strikes: Trump talks of 'freeing Cuba'",
+      "link": "https://www.france24.com/en/video/20261228-havana-port-strikes-trump-talks-of-freeing-cuba",
+      "date": "Mon, 28 Dec 2026 09:41:04 GMT"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "Cybersecurity teams in Singapore clock longer hours amid spate of data breaches",
+      "link": "https://www.channelnewsasia.com/singapore/cybersecurity-teams-data-breaches-manpower-shortage-6739321",
+      "date": "Mon, 28 Dec 2026 17:25:18 +0800"
+    },
+    {
+      "src": "France 24",
+      "col": "#ef4444",
+      "text": "🔴 Live: Kremlin condemns 'unprovoked' US strikes on Cuba as 'blatant aggression'",
+      "link": "https://www.france24.com/en/americas/20261228-us-military-launches-a-precision-strike-against-cuba-trump-announces",
+      "date": "Mon, 28 Dec 2026 09:17:47 GMT"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "Taiwan rejects ‘erroneous remarks’ after Trump calls it part of China",
+      "link": "https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china?traffic_source=rss",
+      "date": "Mon, 28 Dec 2026 09:06:26 +0000"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "Europe’s political centre under pressure as voters turn to the extremes",
+      "link": "https://www.channelnewsasia.com/world/europe-politics-far-right-parties-ideologies-6739336",
+      "date": "Mon, 28 Dec 2026 16:58:12 +0800"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "Sudan recalls ambassador to Ethiopia as border tensions escalate",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/sudan-recalls-ambassador-to-ethiopia-as-border-tensions-escalate?traffic_source=rss",
+      "date": "Mon, 28 Dec 2026 08:55:21 +0000"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "Lao Huo Tang founder and daughter win S$100,000 in lawsuit against former business associates",
+      "link": "https://www.channelnewsasia.com/singapore/lao-huo-tang-founder-win-suit-bu-shen-xi-6739316",
+      "date": "Mon, 28 Dec 2026 16:40:35 +0800"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "Smoke rises and explosions heard above Cuba after US strikes",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/smoke-rises-and-explosions-heard-above-cuba-after-us-strikes?traffic_source=rss",
+      "date": "Mon, 28 Dec 2026 08:35:44 +0000"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "Prysmian to acquire TKH Group&#039;s optical fibre business for $240 million",
+      "link": "https://www.channelnewsasia.com/business/prysmian-acquire-tkh-groups-optical-fibre-business-240-million-6739356",
+      "date": "Mon, 28 Dec 2026 16:30:47 +0800"
+    },
+    {
+      "src": "BBC World",
+      "col": "#bb1919",
+      "text": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+      "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&amp;at_campaign=rss",
+      "date": "Mon, 28 Dec 2026 08:29:23 GMT"
+    },
+    {
+      "src": "RFI",
+      "col": "#8b5cf6",
+      "text": "US strike on Cuba prompts calls for France to act at UN Security Council",
+      "link": "https://www.rfi.fr/en/international/20261228-french-left-calls-for-action-as-trump-launches-military-strike-on-cuba",
+      "date": "Mon, 28 Dec 2026 08:07:34 GMT"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "Global equity funds draw largest weekly inflow in five weeks",
+      "link": "https://www.channelnewsasia.com/business/global-equity-funds-draw-largest-weekly-inflow-in-five-weeks-6739331",
+      "date": "Mon, 28 Dec 2026 16:05:53 +0800"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "Political earthquake: Serbia elects student-backed professor as president",
+      "link": "https://www.aljazeera.com/news/2026/12/28/political-earthquake-serbia-elects-student-backed-professor-as-president?traffic_source=rss",
+      "date": "Mon, 28 Dec 2026 07:51:47 +0000"
+    },
+    {
+      "src": "BBC World",
+      "col": "#bb1919",
+      "text": "Japan executes man who stabbed 19 people in a care home",
+      "link": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&amp;at_campaign=rss",
+      "date": "Mon, 28 Dec 2026 07:15:27 GMT"
+    },
+    {
+      "src": "Sky News",
+      "col": "#06b6d4",
+      "text": "Ousted Bangladeshi leader, threatened with death penalty, says she was blocked from returning",
+      "link": "https://news.sky.com/story/ousted-bangladeshi-leader-threatened-with-death-penalty-blocked-from-crossing-border-to-home-country-13627998",
+      "date": "Mon, 28 Dec 2026 06:25:00 +0000"
     },
     {
       "src": "BBC World",
       "col": "#bb1919",
       "text": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
       "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&amp;at_campaign=rss",
-      "date": "Mon, 28 Dec 2026 02:47:31 GMT"
+      "date": "Mon, 28 Dec 2026 03:37:58 GMT"
     },
     {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "Singapore Motorshow 2027 to feature new brands, model debuts and Mediacorp celebs",
-      "link": "https://www.channelnewsasia.com/lifestyle/living/singapore-motorshow-2027-6737011",
-      "date": "Mon, 28 Dec 2026 10:27:36 +0800"
+      "src": "BBC World",
+      "col": "#bb1919",
+      "text": "Serbia's student-led movement declares victory in presidential election",
+      "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&amp;at_campaign=rss",
+      "date": "Mon, 28 Dec 2026 03:10:33 GMT"
     },
     {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "Three explosions in Beirut’s southern suburbs",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/three-explosions-in-beiruts-southern-suburbs?traffic_source=rss",
-      "date": "Mon, 28 Dec 2026 02:16:37 +0000"
-    },
-    {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "Japanese education minister resigns over fundraising scandal",
-      "link": "https://www.channelnewsasia.com/east-asia/japanese-education-minister-resigns-fundraising-scandal-6738926",
-      "date": "Mon, 28 Dec 2026 10:14:13 +0800"
-    },
-    {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "Finland confirms downed object was Russian cruise missile",
-      "link": "https://www.channelnewsasia.com/world/finland-confirms-downed-object-was-russian-cruise-missile-6738216",
-      "date": "Mon, 28 Dec 2026 10:10:42 +0800"
-    },
-    {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "Hackers breached Samsung Electronics&#039; systems by infiltrating vendor, MP says",
-      "link": "https://www.channelnewsasia.com/business/hackers-breached-samsung-electronics-systems-infiltrating-vendor-mp-says-6738921",
-      "date": "Mon, 28 Dec 2026 10:06:12 +0800"
-    },
-    {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "China’s economy is entering 2027 burdened by consumers who won’t spend",
-      "link": "https://www.aljazeera.com/economy/2026/12/28/chinas-economy-is-entering-2027-burdened-by-consumers-who-wont-spend?traffic_source=rss",
-      "date": "Mon, 28 Dec 2026 02:04:35 +0000"
-    },
-    {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "Former Nvidia customer Megaspeed charged over conspiracy to transfer servers worth US$161.8 million",
-      "link": "https://www.channelnewsasia.com/singapore/nvidia-megaspeed-charged-alleged-criminal-proceeds-6738441",
-      "date": "Mon, 28 Dec 2026 10:02:00 +0800"
-    },
-    {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "LIVE: Bangladesh on edge before Sheikh Hasina’s potential return from India",
-      "link": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-bangladesh-sheikh-hasina?traffic_source=rss",
-      "date": "Mon, 28 Dec 2026 02:00:39 +0000"
-    },
-    {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "Euro set for worst year since 2015; yen on intervention watch",
-      "link": "https://www.channelnewsasia.com/business/euro-set-worst-year-2015-yen-intervention-watch-6738901",
-      "date": "Mon, 28 Dec 2026 09:53:51 +0800"
-    },
-    {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "Three blasts destroy buildings in Lebanon’s Beirut suburbs",
-      "link": "https://www.aljazeera.com/news/2026/12/28/three-blasts-destroy-buildings-in-lebanons-beirut-suburbs?traffic_source=rss",
-      "date": "Mon, 28 Dec 2026 01:52:16 +0000"
-    },
-    {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "Third Christmas stampede in Nigeria kills 12",
-      "link": "https://www.aljazeera.com/news/2026/12/28/third-christmas-stampede-in-nigeria-kills-12?traffic_source=rss",
-      "date": "Mon, 28 Dec 2026 01:29:16 +0000"
+      "src": "Sky News",
+      "col": "#06b6d4",
+      "text": "&apos;A war is not the answer&apos;: Trump urged not to invade Cuba as opposition grows",
+      "link": "https://news.sky.com/story/trump-urged-not-to-invade-cuba-as-several-republicans-join-opposition-13627988",
+      "date": "Mon, 28 Dec 2026 03:07:00 +0000"
     },
     {
       "src": "BBC World",
@@ -108,46 +234,11 @@
       "date": "Mon, 28 Dec 2026 01:13:42 GMT"
     },
     {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "Key Malaysian political coalition heeds king, agrees to stay in government",
-      "link": "https://www.aljazeera.com/news/2026/12/28/key-malaysian-political-coalition-heeds-king-agrees-to-stay-in-government?traffic_source=rss",
-      "date": "Mon, 28 Dec 2026 00:52:59 +0000"
-    },
-    {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "Serbia’s Saicic set to win presidential vote",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/serbias-saicic-set-to-win-presidential-vote?traffic_source=rss",
-      "date": "Mon, 28 Dec 2026 00:37:14 +0000"
-    },
-    {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "After France, who will shape the Sahel?",
-      "link": "https://www.aljazeera.com/news/2026/12/28/after-france-who-will-shape-the-sahel?traffic_source=rss",
-      "date": "Mon, 28 Dec 2026 00:33:07 +0000"
-    },
-    {
-      "src": "France 24",
-      "col": "#ef4444",
-      "text": "US lawmakers warn against military action in Cuba as fears of attack grow",
-      "link": "https://www.france24.com/en/americas/20261228-us-lawmakers-warn-against-cuba-military-action",
-      "date": "Mon, 28 Dec 2026 00:31:23 GMT"
-    },
-    {
       "src": "Sky News",
       "col": "#06b6d4",
-      "text": "Trump refuses to sign &apos;ridiculous&apos; AI chip export bill - but it will become law anyway",
+      "text": "Trump refuses to sign AI chip export bill - as he calls Taiwan part of China",
       "link": "https://news.sky.com/story/trump-wont-sign-ai-chip-export-bill-over-china-concerns-but-it-will-become-law-anyway-13627980",
       "date": "Mon, 28 Dec 2026 00:24:00 +0000"
-    },
-    {
-      "src": "France 24",
-      "col": "#ef4444",
-      "text": "Ousted Bangladesh PM Sheikh Hasina plans return from exile despite death sentence",
-      "link": "https://www.france24.com/en/asia-pacific/20261227-bangladesh-sheikh-hasina-return-exile-death-sentence",
-      "date": "Sun, 27 Dec 2026 23:43:00 GMT"
     },
     {
       "src": "BBC World",
@@ -157,34 +248,6 @@
       "date": "Sun, 27 Dec 2026 23:05:52 GMT"
     },
     {
-      "src": "BBC World",
-      "col": "#bb1919",
-      "text": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-      "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&amp;at_campaign=rss",
-      "date": "Sun, 27 Dec 2026 22:57:46 GMT"
-    },
-    {
-      "src": "France 24",
-      "col": "#ef4444",
-      "text": "Trump says he will not sign bill tightening AI chip export restrictions",
-      "link": "https://www.france24.com/en/technology/20261227-trump-bill-ai-chip-export-restrictions",
-      "date": "Sun, 27 Dec 2026 22:38:00 GMT"
-    },
-    {
-      "src": "BBC World",
-      "col": "#bb1919",
-      "text": "Record Himalayan snow and rain raises threat of avalanches and landslides",
-      "link": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&amp;at_campaign=rss",
-      "date": "Sun, 27 Dec 2026 22:37:54 GMT"
-    },
-    {
-      "src": "France 24",
-      "col": "#ef4444",
-      "text": "Russian strikes kill at least 12 in Ukraine as neighbouring countries report airspace incursions",
-      "link": "https://www.france24.com/en/europe/20261227-russian-strikes-kill-at-least-12-in-ukraine-as-neighbouring-countries-report-airspace-incursions",
-      "date": "Sun, 27 Dec 2026 21:11:34 GMT"
-    },
-    {
       "src": "Sky News",
       "col": "#06b6d4",
       "text": "Israel warns it will strike &apos;without mercy&apos; after killing Hezbollah commander in Lebanon",
@@ -192,32 +255,11 @@
       "date": "Sun, 27 Dec 2026 21:11:00 +0000"
     },
     {
-      "src": "BBC World",
-      "col": "#bb1919",
-      "text": "Serbia's student-led movement declares victory in presidential election",
-      "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&amp;at_campaign=rss",
-      "date": "Sun, 27 Dec 2026 21:08:48 GMT"
-    },
-    {
-      "src": "France 24",
-      "col": "#ef4444",
-      "text": "🔴Serbia's student movement declares victory of candidate Radomir Saicic in presidential election",
-      "link": "https://www.france24.com/en/europe/20261227-polls-close-in-serbia-s-presidential-election-with-student-backed-candidate-seen-as-favorite",
-      "date": "Sun, 27 Dec 2026 20:41:01 GMT"
-    },
-    {
-      "src": "France 24",
-      "col": "#ef4444",
-      "text": "Serbia's student movement declares victory of candidate Radomir Saicic in presidential election",
-      "link": "https://www.france24.com/en/europe/20261227-polls-close-in-serbia-s-presidential-election-with-student-backed-candidate-seen-as-favorite",
-      "date": "Sun, 27 Dec 2026 19:33:40 GMT"
-    },
-    {
-      "src": "France 24",
-      "col": "#ef4444",
-      "text": "Inside the student movement reshaping Serbia",
-      "link": "https://www.france24.com/en/video/20261227-inside-the-student-movement-reshaping-serbia",
-      "date": "Sun, 27 Dec 2026 19:06:15 GMT"
+      "src": "RFI",
+      "col": "#8b5cf6",
+      "text": "Ousted Bangladesh PM Hasina says blocked from returning home",
+      "link": "https://www.rfi.fr/en/international/20261227-ousted-bangladesh-pm-hasina-says-blocked-from-returning-home",
+      "date": "Sun, 27 Dec 2026 20:20:13 GMT"
     },
     {
       "src": "RFI",
@@ -232,13 +274,6 @@
       "text": "Funeral held for Hezbollah commander killed in Israeli strike",
       "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&amp;at_campaign=rss",
       "date": "Sun, 27 Dec 2026 17:51:10 GMT"
-    },
-    {
-      "src": "France 24",
-      "col": "#ef4444",
-      "text": "Hasina faces arrest threat from Bangladeshi government",
-      "link": "https://www.france24.com/en/hasina-faces-arrest-threat-from-bangladeshi-government",
-      "date": "Sun, 27 Dec 2026 15:59:07 GMT"
     },
     {
       "src": "Sky News",
@@ -288,13 +323,6 @@
       "text": "Serbians vote in presidential election overshadowed by a deadly factory blast",
       "link": "https://www.rfi.fr/en/international/20261227-serbians-vote-in-presidential-election-overshadowed-by-a-deadly-factory-blast",
       "date": "Sun, 27 Dec 2026 08:53:02 GMT"
-    },
-    {
-      "src": "Sky News",
-      "col": "#06b6d4",
-      "text": "Diesel barrels to Cuba seized as US builds up forces",
-      "link": "https://news.sky.com/story/thousands-of-gallons-of-diesel-to-cuba-seized-as-us-builds-up-forces-amid-possible-military-action-13627764",
-      "date": "Sat, 26 Dec 2026 23:41:00 +0000"
     },
     {
       "src": "Sky News",
@@ -381,13 +409,6 @@
       "date": "Fri, 25 Dec 2026 12:00:00 +0000"
     },
     {
-      "src": "RFI",
-      "col": "#8b5cf6",
-      "text": "Ukraine and Russia accuse each other of violating Christmas truce",
-      "link": "https://www.rfi.fr/en/international/20261225-ukraine-and-russia-accuse-each-other-of-violating-christmas-truce",
-      "date": "Fri, 25 Dec 2026 11:43:30 GMT"
-    },
-    {
       "src": "Foreign Policy",
       "col": "#1a73e8",
       "text": "How Countries Navigated Washington’s Absence in 2026",
@@ -400,13 +421,6 @@
       "text": "What Has Trump’s Trade War Ever Done For Us?",
       "link": "https://foreignpolicy.com/2026/12/25/trump-trade-war-tariffs-second-term-deficit-china/",
       "date": "Fri, 25 Dec 2026 11:00:04 +0000"
-    },
-    {
-      "src": "RFI",
-      "col": "#8b5cf6",
-      "text": "From Turkey to New Amsterdam to the North Pole: the journey of Father Christmas",
-      "link": "https://www.rfi.fr/en/international/20261225-from-turkey-to-new-amsterdam-to-the-north-pole-the-journey-of-father-christmas",
-      "date": "Fri, 25 Dec 2026 09:26:45 GMT"
     },
     {
       "src": "Foreign Policy",
@@ -430,25 +444,11 @@
       "date": "Thu, 24 Dec 2026 12:00:00 +0000"
     },
     {
-      "src": "UN News",
-      "col": "#3b82f6",
-      "text": "Making Christmas miracles possible in Ukraine’s frontline communities",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1169063",
-      "date": "Thu, 24 Dec 2026 12:00:00 +0000"
-    },
-    {
       "src": "Foreign Policy",
       "col": "#1a73e8",
       "text": "In 2026, Israel&#8217;s Ties With the United States Peaked—and Plummeted",
       "link": "https://foreignpolicy.com/2026/12/24/israel-netanyahu-trump-united-states-gaza-war/",
       "date": "Thu, 24 Dec 2026 11:00:09 +0000"
-    },
-    {
-      "src": "Sky News",
-      "col": "#06b6d4",
-      "text": "Russian ​military aircraft suspected ‌of violating ​Finnish airspace",
-      "link": "https://news.sky.com/story/russian-military-aircraft-suspected-of-violating-finnish-airspace-13624507",
-      "date": "Wed, 16 Dec 2026 15:10:00 +0000"
     }
   ]
 }
