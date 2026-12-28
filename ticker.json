@@ -1,167 +1,265 @@
 {
-  "updated": "2026-12-28T10:55:13.922Z",
+  "updated": "2026-12-28T21:14:36.340Z",
   "count": 64,
   "items": [
     {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "Who are January’s top 10 transfer window targets? Vinicius, Nusa, Rashford?",
+      "link": "https://www.aljazeera.com/sports/2026/12/28/who-are-the-top-ten-transfer-targets-in-the-january-transfer-window?traffic_source=rss",
+      "date": "Mon, 28 Dec 2026 20:42:01 +0000"
+    },
+    {
+      "src": "France 24",
+      "col": "#ef4444",
+      "text": "‘What is the plan?’: Even Trump allies are weary over new foreign intervention in Cuba",
+      "link": "https://www.france24.com/en/americas/20261228-strikes-on-cuba-met-with-scattered-support-but-widespread-doubt-in-the-united-states",
+      "date": "Mon, 28 Dec 2026 20:29:21 GMT"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "What difficulties does Sheikh Hasina pose for Bangladesh and India?",
+      "link": "https://www.aljazeera.com/video/inside-story/2026/12/28/what-difficulties-does-sheikh-hasina-pose-for-bangladesh-and-india?traffic_source=rss",
+      "date": "Mon, 28 Dec 2026 20:28:14 +0000"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "Six injured in ‘targeted’ attack at a Sikh temple in California",
+      "link": "https://www.aljazeera.com/news/2026/12/28/six-injured-in-targeted-attack-at-a-sikh-temple-in-california?traffic_source=rss",
+      "date": "Mon, 28 Dec 2026 20:28:00 +0000"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "Yemeni army commander leading troops against Houthis killed in Taiz",
+      "link": "https://www.aljazeera.com/news/2026/12/28/yemeni-army-commander-leading-troops-against-houthis-killed-in-taiz?traffic_source=rss",
+      "date": "Mon, 28 Dec 2026 20:23:58 +0000"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "Experts say US strike on Cuba violates domestic and international law",
+      "link": "https://www.aljazeera.com/news/2026/12/28/experts-say-us-strike-on-cuba-violates-domestic-and-international-law?traffic_source=rss",
+      "date": "Mon, 28 Dec 2026 20:02:11 +0000"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "Why is Sudan accusing Ethiopia of supporting the RSF?",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/why-is-sudan-accusing-ethiopia-of-supporting-the-rsf?traffic_source=rss",
+      "date": "Mon, 28 Dec 2026 19:57:42 +0000"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "Cuba calls for emergency meeting of UN Security Council after US strikes",
+      "link": "https://www.channelnewsasia.com/world/cuba-calls-emergency-meeting-un-security-council-after-us-strikes-6740096",
+      "date": "Tue, 29 Dec 2026 03:33:49 +0800"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "Russia&#039;s Putin admits Finland missile incursion, blames technical fault",
+      "link": "https://www.channelnewsasia.com/world/russias-putin-admits-finland-missile-incursion-blames-technical-fault-6740201",
+      "date": "Tue, 29 Dec 2026 03:09:10 +0800"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "US removes CXMT from Pentagon&#039;s list of Chinese military companies, notice shows",
+      "link": "https://www.channelnewsasia.com/world/us-removes-cxmt-pentagons-list-chinese-military-companies-notice-shows-6739981",
+      "date": "Tue, 29 Dec 2026 02:48:00 +0800"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "Thailand’s Supreme Court suspends 25 senators in alleged vote-rigging case",
+      "link": "https://www.aljazeera.com/news/2026/12/28/thailands-supreme-court-suspends-25-senators-in-alleged-vote-rigging-case?traffic_source=rss",
+      "date": "Mon, 28 Dec 2026 18:41:07 +0000"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "‘Treacherous attack’: Cuba severs diplomatic ties with US",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/treacherous-attack-cuba-severs-diplomatic-ties-with-us?traffic_source=rss",
+      "date": "Mon, 28 Dec 2026 18:40:56 +0000"
+    },
+    {
+      "src": "Sky News",
+      "col": "#06b6d4",
+      "text": "Putin admits Russian missile crossed into Finland",
+      "link": "https://news.sky.com/story/putin-admits-russian-missile-crossed-into-finland-following-technical-malfunction-13628188",
+      "date": "Mon, 28 Dec 2026 18:39:00 +0000"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "Eight shy of 1,000 goals, Ronaldo is feeling the pressure",
+      "link": "https://www.channelnewsasia.com/sport/eight-shy-1000-goals-ronaldo-feeling-pressure-6740136",
+      "date": "Tue, 29 Dec 2026 01:48:59 +0800"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "TIM drops board review of Italy&#039;s bid for EU-backed AI gigafactory, sources say",
+      "link": "https://www.channelnewsasia.com/business/tim-drops-board-review-italys-bid-eu-backed-ai-gigafactory-sources-say-6740121",
+      "date": "Tue, 29 Dec 2026 01:16:57 +0800"
+    },
+    {
+      "src": "France 24",
+      "col": "#ef4444",
+      "text": "Trump gives shifting justifications for Cuba strikes",
+      "link": "https://www.france24.com/en/americas/20261228-trump-gives-shifting-justifications-for-cuba-strikes",
+      "date": "Mon, 28 Dec 2026 17:15:40 GMT"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "Ski jumping-Kvandal beats Prevc to win inaugural women&#039;s Four Hills event",
+      "link": "https://www.channelnewsasia.com/sport/ski-jumping-kvandal-beats-prevc-win-inaugural-womens-four-hills-event-6740111",
+      "date": "Tue, 29 Dec 2026 01:10:46 +0800"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "South Africa hero Bedingham thought his test career was over",
+      "link": "https://www.channelnewsasia.com/sport/south-africa-hero-bedingham-thought-his-test-career-was-over-6740116",
+      "date": "Tue, 29 Dec 2026 01:10:38 +0800"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show",
+      "link": "https://www.channelnewsasia.com/business/former-openai-anthropic-researchers-detail-effort-lower-safety-standards-court-documents-show-6740106",
+      "date": "Tue, 29 Dec 2026 01:07:31 +0800"
+    },
+    {
+      "src": "France 24",
+      "col": "#ef4444",
+      "text": "Russian strikes on Ukraine kill at least 4, cut power in Kyiv ahead of planned holiday ceasefire",
+      "link": "https://www.france24.com/en/europe/20261228-russian-strikes-ukraine-kill-at-least-4-cut-power-kyiv-ahead-planned-holiday-ceasefire",
+      "date": "Mon, 28 Dec 2026 17:07:01 GMT"
+    },
+    {
+      "src": "RFI",
+      "col": "#8b5cf6",
+      "text": "Iranians caught between war and repression, one year on from mass protests",
+      "link": "https://www.rfi.fr/en/international/20261228-iranians-caught-between-war-and-repression-one-year-after-mass-protests-grand-bazaar",
+      "date": "Mon, 28 Dec 2026 17:02:56 GMT"
+    },
+    {
+      "src": "France 24",
+      "col": "#ef4444",
+      "text": "US strikes Cuba in a major escalation leading to a diplomatic rupture",
+      "link": "https://www.france24.com/en/video/20261228-us-strikes-cuba-in-a-major-escalation-leading-to-a-diplomatic-rupture",
+      "date": "Mon, 28 Dec 2026 16:45:10 GMT"
+    },
+    {
+      "src": "France 24",
+      "col": "#ef4444",
+      "text": "No, Israel isn’t getting ready to ban Christianity",
+      "link": "https://www.france24.com/en/middle-east/20261228-israel-ready-ban-christianity",
+      "date": "Mon, 28 Dec 2026 16:42:36 GMT"
+    },
+    {
+      "src": "France 24",
+      "col": "#ef4444",
+      "text": "Trump says Cuba had 'unbelievably sophisticated' weapons",
+      "link": "https://www.france24.com/en/video/20261228-trump-says-cuba-had-unbelievably-sophisticated-weapons",
+      "date": "Mon, 28 Dec 2026 16:41:25 GMT"
+    },
+    {
+      "src": "France 24",
+      "col": "#ef4444",
+      "text": "Cuba: Trump issues stark warning after US airstrikes",
+      "link": "https://www.france24.com/en/video/20261228-cuba-trump-issues-stark-warning-after-us-airstrikes",
+      "date": "Mon, 28 Dec 2026 16:38:37 GMT"
+    },
+    {
+      "src": "France 24",
+      "col": "#ef4444",
+      "text": "Putin blames 'malfunction', accepts 'responsibility' for Russian missile incursion into Finland",
+      "link": "https://www.france24.com/en/europe/20261228-putin-blames-technical-malfunction-russian-missile-finland-airspace-president-says",
+      "date": "Mon, 28 Dec 2026 16:27:24 GMT"
+    },
+    {
+      "src": "Foreign Policy",
+      "col": "#1a73e8",
+      "text": "What Trump Really Wants From Cuba",
+      "link": "https://foreignpolicy.com/2026/12/28/united-states-trump-cuba-military-strike-protectorate-drones-havana/",
+      "date": "Mon, 28 Dec 2026 15:52:28 +0000"
+    },
+    {
+      "src": "RFI",
+      "col": "#8b5cf6",
+      "text": "Who is Radomir Saicic, the chemistry professor who will be Serbia's new president?",
+      "link": "https://www.rfi.fr/en/international/20261228-who-is-radomir-saicic-the-chemistry-professor-who-will-be-serbia-s-new-president",
+      "date": "Mon, 28 Dec 2026 15:45:15 GMT"
+    },
+    {
+      "src": "Foreign Policy",
+      "col": "#1a73e8",
+      "text": "U.S. Strikes Cuba, Targeting Alleged Drone and Missile Program",
+      "link": "https://foreignpolicy.com/2026/12/28/us-strike-cuba-trump-drones-missiles-what-we-know/",
+      "date": "Mon, 28 Dec 2026 14:13:18 +0000"
+    },
+    {
+      "src": "Foreign Policy",
+      "col": "#1a73e8",
+      "text": "The Movies That Helped Us Make Sense of 2026",
+      "link": "https://foreignpolicy.com/2026/12/28/movie-film-world-2026-top-reviews/",
+      "date": "Mon, 28 Dec 2026 13:00:24 +0000"
+    },
+    {
+      "src": "Foreign Policy",
+      "col": "#1a73e8",
+      "text": "Trump’s Corrupt Year",
+      "link": "https://foreignpolicy.com/2026/12/28/trump-corruption-foreign-policy-qatar-saudi-arabia-nvidia/",
+      "date": "Mon, 28 Dec 2026 12:00:24 +0000"
+    },
+    {
       "src": "UN News",
       "col": "#3b82f6",
-      "text": "12 reasons to be optimistic about global health in 2026",
+      "text": "Increasing attacks against LGBTIQ+ people harm us all: UN rights chief",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1169080",
+      "date": "Mon, 28 Dec 2026 12:00:00 +0000"
+    },
+    {
+      "src": "UN News",
+      "col": "#3b82f6",
+      "text": "UN envoy urges stronger protection for children caught in armed conflict",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1169079",
+      "date": "Mon, 28 Dec 2026 12:00:00 +0000"
+    },
+    {
+      "src": "UN News",
+      "col": "#3b82f6",
+      "text": "12 reasons to be optimistic about global health in 2027",
       "link": "https://news.un.org/feed/view/en/story/2026/12/1169075",
       "date": "Mon, 28 Dec 2026 12:00:00 +0000"
     },
     {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "World reacts to US military strikes on Cuba announced by Trump",
-      "link": "https://www.channelnewsasia.com/world/united-states-cuba-military-strikes-trump-reaction-6739396",
-      "date": "Mon, 28 Dec 2026 18:45:43 +0800"
+      "src": "Foreign Policy",
+      "col": "#1a73e8",
+      "text": "5 Key Stats on Conflict in 2026",
+      "link": "https://foreignpolicy.com/2026/12/28/stats-war-conflict-myanmar-genocide-drones-weapons-spending-iran-missiles-hunger/",
+      "date": "Mon, 28 Dec 2026 11:00:58 +0000"
     },
     {
-      "src": "France 24",
-      "col": "#ef4444",
-      "text": "🔴 Live: Cuba poses 'no threat' to US, island's foreign ministry says after strikes",
-      "link": "https://www.france24.com/en/americas/20261228-us-military-launches-a-precision-strike-against-cuba-trump-announces",
-      "date": "Mon, 28 Dec 2026 10:35:17 GMT"
+      "src": "Foreign Policy",
+      "col": "#1a73e8",
+      "text": "How the Russia-Ukraine War Has Shifted",
+      "link": "https://foreignpolicy.com/2026/12/28/russia-ukraine-hybrid-war-changes-europe-us-influence/",
+      "date": "Mon, 28 Dec 2026 11:00:36 +0000"
     },
     {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "Bedingham ton puts South Africa 180 runs ahead of England",
-      "link": "https://www.channelnewsasia.com/sport/bedingham-ton-puts-south-africa-180-runs-ahead-england-6739531",
-      "date": "Mon, 28 Dec 2026 18:33:26 +0800"
-    },
-    {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "Cuba’s ambassador to Qatar strongly condemns US attack on Cuba",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/cubas-ambassador-to-qatar-strongly-condemns-us-attack-on-cuba?traffic_source=rss",
-      "date": "Mon, 28 Dec 2026 10:29:32 +0000"
-    },
-    {
-      "src": "France 24",
-      "col": "#ef4444",
-      "text": "From Fidel Castro's revolution to US strikes: Five key moments in Cuba's history",
-      "link": "https://www.france24.com/en/americas/20261228-fidel-castro-revolution-us-strikes-five-key-moments-cuba-history",
-      "date": "Mon, 28 Dec 2026 10:17:17 GMT"
-    },
-    {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "As Yemen’s war escalates, consumers cut spending and businesses suffer",
-      "link": "https://www.aljazeera.com/features/2026/12/28/as-yemens-war-escalates-consumers-cut-spending-and-businesses-suffer?traffic_source=rss",
-      "date": "Mon, 28 Dec 2026 10:15:52 +0000"
-    },
-    {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "About 12,300 Mount Alvernia Hospital patient records potentially compromised in IT security incident",
-      "link": "https://www.channelnewsasia.com/singapore/mount-alvernia-hospital-data-breach-patient-records-6739411",
-      "date": "Mon, 28 Dec 2026 18:12:48 +0800"
-    },
-    {
-      "src": "France 24",
-      "col": "#ef4444",
-      "text": "Bazar no more: Historic Paris department store BHV shuts for good",
-      "link": "https://www.france24.com/en/video/20261228-bazar-no-more-historic-paris-department-store-bhv-shuts-for-good",
-      "date": "Mon, 28 Dec 2026 09:54:09 GMT"
-    },
-    {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "US strikes Cuba: The Caribbean island explained in maps and charts",
-      "link": "https://www.aljazeera.com/news/2026/12/28/us-strikes-cuba-the-caribbean-island-explained-in-maps-and-charts?traffic_source=rss",
-      "date": "Mon, 28 Dec 2026 09:50:18 +0000"
-    },
-    {
-      "src": "France 24",
-      "col": "#ef4444",
-      "text": "Bangladesh: Who is Sheikh Hasina, the former PM barred from returning to her own country?",
-      "link": "https://www.france24.com/en/video/20261228-bangladesh-who-is-sheikh-hasina-the-former-pm-barred-from-returning-to-her-own-country",
-      "date": "Mon, 28 Dec 2026 09:49:20 GMT"
-    },
-    {
-      "src": "France 24",
-      "col": "#ef4444",
-      "text": "Student-backed professor Radomir Saicic wins Serbia presidential vote",
-      "link": "https://www.france24.com/en/video/20261228-student-backed-professor-radomir-saicic-wins-serbia-presidential-vote",
-      "date": "Mon, 28 Dec 2026 09:47:14 GMT"
-    },
-    {
-      "src": "France 24",
-      "col": "#ef4444",
-      "text": "US strikes on Cuba: Will Havana respond militarily?",
-      "link": "https://www.france24.com/en/video/20261228-us-strikes-on-cuba-will-havana-respond-militarily",
-      "date": "Mon, 28 Dec 2026 09:44:02 GMT"
-    },
-    {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "Basketball court set on fire by flares during Turkish women’s cup final",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/basketball-court-set-on-fire-by-flares-during-turkish-womens-cup-final?traffic_source=rss",
-      "date": "Mon, 28 Dec 2026 09:41:47 +0000"
-    },
-    {
-      "src": "France 24",
-      "col": "#ef4444",
-      "text": "Havana port strikes: Trump talks of 'freeing Cuba'",
-      "link": "https://www.france24.com/en/video/20261228-havana-port-strikes-trump-talks-of-freeing-cuba",
-      "date": "Mon, 28 Dec 2026 09:41:04 GMT"
-    },
-    {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "Cybersecurity teams in Singapore clock longer hours amid spate of data breaches",
-      "link": "https://www.channelnewsasia.com/singapore/cybersecurity-teams-data-breaches-manpower-shortage-6739321",
-      "date": "Mon, 28 Dec 2026 17:25:18 +0800"
-    },
-    {
-      "src": "France 24",
-      "col": "#ef4444",
-      "text": "🔴 Live: Kremlin condemns 'unprovoked' US strikes on Cuba as 'blatant aggression'",
-      "link": "https://www.france24.com/en/americas/20261228-us-military-launches-a-precision-strike-against-cuba-trump-announces",
-      "date": "Mon, 28 Dec 2026 09:17:47 GMT"
-    },
-    {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "Taiwan rejects ‘erroneous remarks’ after Trump calls it part of China",
-      "link": "https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china?traffic_source=rss",
-      "date": "Mon, 28 Dec 2026 09:06:26 +0000"
-    },
-    {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "Europe’s political centre under pressure as voters turn to the extremes",
-      "link": "https://www.channelnewsasia.com/world/europe-politics-far-right-parties-ideologies-6739336",
-      "date": "Mon, 28 Dec 2026 16:58:12 +0800"
-    },
-    {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "Sudan recalls ambassador to Ethiopia as border tensions escalate",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/sudan-recalls-ambassador-to-ethiopia-as-border-tensions-escalate?traffic_source=rss",
-      "date": "Mon, 28 Dec 2026 08:55:21 +0000"
-    },
-    {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "Lao Huo Tang founder and daughter win S$100,000 in lawsuit against former business associates",
-      "link": "https://www.channelnewsasia.com/singapore/lao-huo-tang-founder-win-suit-bu-shen-xi-6739316",
-      "date": "Mon, 28 Dec 2026 16:40:35 +0800"
-    },
-    {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "Smoke rises and explosions heard above Cuba after US strikes",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/smoke-rises-and-explosions-heard-above-cuba-after-us-strikes?traffic_source=rss",
-      "date": "Mon, 28 Dec 2026 08:35:44 +0000"
-    },
-    {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "Prysmian to acquire TKH Group&#039;s optical fibre business for $240 million",
-      "link": "https://www.channelnewsasia.com/business/prysmian-acquire-tkh-groups-optical-fibre-business-240-million-6739356",
-      "date": "Mon, 28 Dec 2026 16:30:47 +0800"
+      "src": "BBC World",
+      "col": "#bb1919",
+      "text": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
+      "link": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&amp;at_campaign=rss",
+      "date": "Mon, 28 Dec 2026 10:58:53 GMT"
     },
     {
       "src": "BBC World",
@@ -173,23 +271,9 @@
     {
       "src": "RFI",
       "col": "#8b5cf6",
-      "text": "US strike on Cuba prompts calls for France to act at UN Security Council",
+      "text": "Macron condemns US military strike on Cuba as a violation of international law",
       "link": "https://www.rfi.fr/en/international/20261228-french-left-calls-for-action-as-trump-launches-military-strike-on-cuba",
       "date": "Mon, 28 Dec 2026 08:07:34 GMT"
-    },
-    {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "Global equity funds draw largest weekly inflow in five weeks",
-      "link": "https://www.channelnewsasia.com/business/global-equity-funds-draw-largest-weekly-inflow-in-five-weeks-6739331",
-      "date": "Mon, 28 Dec 2026 16:05:53 +0800"
-    },
-    {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "Political earthquake: Serbia elects student-backed professor as president",
-      "link": "https://www.aljazeera.com/news/2026/12/28/political-earthquake-serbia-elects-student-backed-professor-as-president?traffic_source=rss",
-      "date": "Mon, 28 Dec 2026 07:51:47 +0000"
     },
     {
       "src": "BBC World",
@@ -201,7 +285,7 @@
     {
       "src": "Sky News",
       "col": "#06b6d4",
-      "text": "Ousted Bangladeshi leader, threatened with death penalty, says she was blocked from returning",
+      "text": "Ousted PM vows to try again after failed attempt to return to Bangladesh",
       "link": "https://news.sky.com/story/ousted-bangladeshi-leader-threatened-with-death-penalty-blocked-from-crossing-border-to-home-country-13627998",
       "date": "Mon, 28 Dec 2026 06:25:00 +0000"
     },
@@ -283,13 +367,6 @@
       "date": "Sun, 27 Dec 2026 15:55:00 +0000"
     },
     {
-      "src": "BBC World",
-      "col": "#bb1919",
-      "text": "El Niño-linked heatwave in Bolivia kills 13, president says",
-      "link": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&amp;at_campaign=rss",
-      "date": "Sun, 27 Dec 2026 13:34:38 GMT"
-    },
-    {
       "src": "UN News",
       "col": "#3b82f6",
       "text": "Ecuador: El Niño-linked rains leave over 100 dead, trigger oil spill",
@@ -353,20 +430,6 @@
       "date": "Sat, 26 Dec 2026 08:47:20 GMT"
     },
     {
-      "src": "Sky News",
-      "col": "#06b6d4",
-      "text": "Landslides in South America kill dozens",
-      "link": "https://news.sky.com/story/dozens-killed-as-peru-and-ecuador-hit-by-landslides-13627444",
-      "date": "Sat, 26 Dec 2026 07:45:00 +0000"
-    },
-    {
-      "src": "RFI",
-      "col": "#8b5cf6",
-      "text": "Bangladeshis fear violence as ex-leader Hasina plans return from exile",
-      "link": "https://www.rfi.fr/en/international/20261225-bangladeshis-fear-violence-as-ex-leader-hasina-plans-return-from-exile",
-      "date": "Fri, 25 Dec 2026 17:59:14 GMT"
-    },
-    {
       "src": "Foreign Policy",
       "col": "#1a73e8",
       "text": "Our Best Profiles of 2026",
@@ -381,74 +444,11 @@
       "date": "Fri, 25 Dec 2026 13:00:00 +0000"
     },
     {
-      "src": "RFI",
-      "col": "#8b5cf6",
-      "text": "Pope Leo XIV prays for Gaza, Sudan, Ukraine in Christmas blessing",
-      "link": "https://www.rfi.fr/en/international/20261225-pope-leo-xiv-prays-for-gaza-sudan-ukraine-in-christmas-blessing",
-      "date": "Fri, 25 Dec 2026 12:39:51 GMT"
-    },
-    {
-      "src": "Foreign Policy",
-      "col": "#1a73e8",
-      "text": "The Political Aftermath of This Year’s Energy Shock",
-      "link": "https://foreignpolicy.com/2026/12/25/us-iran-war-energy-oil-hormuz-top-reads/",
-      "date": "Fri, 25 Dec 2026 12:00:04 +0000"
-    },
-    {
       "src": "UN News",
       "col": "#3b82f6",
       "text": "Christmas in Gaza: Wishes of peace and justice for all",
       "link": "https://news.un.org/feed/view/en/story/2026/12/1169074",
       "date": "Fri, 25 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "src": "UN News",
-      "col": "#3b82f6",
-      "text": "Yemen: Women forced into roadside births amid funding cuts",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1169056",
-      "date": "Fri, 25 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "src": "Foreign Policy",
-      "col": "#1a73e8",
-      "text": "How Countries Navigated Washington’s Absence in 2026",
-      "link": "https://foreignpolicy.com/2026/12/25/us-absence-global-order-middle-powers-trump/",
-      "date": "Fri, 25 Dec 2026 11:00:20 +0000"
-    },
-    {
-      "src": "Foreign Policy",
-      "col": "#1a73e8",
-      "text": "What Has Trump’s Trade War Ever Done For Us?",
-      "link": "https://foreignpolicy.com/2026/12/25/trump-trade-war-tariffs-second-term-deficit-china/",
-      "date": "Fri, 25 Dec 2026 11:00:04 +0000"
-    },
-    {
-      "src": "Foreign Policy",
-      "col": "#1a73e8",
-      "text": "The Books That Made FP Contributors Reflect This Year",
-      "link": "https://foreignpolicy.com/2026/12/24/international-books-2026-top-reviews/",
-      "date": "Thu, 24 Dec 2026 13:00:08 +0000"
-    },
-    {
-      "src": "Foreign Policy",
-      "col": "#1a73e8",
-      "text": "Why Anger Boiled Over in Europe This Year",
-      "link": "https://foreignpolicy.com/2026/12/24/protest-cost-living-economic-frustration-youth-europe-france-india/",
-      "date": "Thu, 24 Dec 2026 12:00:42 +0000"
-    },
-    {
-      "src": "UN News",
-      "col": "#3b82f6",
-      "text": "UN rights chief ‘appalled’ by US plan to deport Somali refugees",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1169073",
-      "date": "Thu, 24 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "src": "Foreign Policy",
-      "col": "#1a73e8",
-      "text": "In 2026, Israel&#8217;s Ties With the United States Peaked—and Plummeted",
-      "link": "https://foreignpolicy.com/2026/12/24/israel-netanyahu-trump-united-states-gaza-war/",
-      "date": "Thu, 24 Dec 2026 11:00:09 +0000"
     }
   ]
 }
