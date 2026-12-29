@@ -1,146 +1,230 @@
 {
-  "updated": "2026-12-29T03:48:24.333Z",
+  "updated": "2026-12-29T11:48:07.246Z",
   "count": 64,
   "items": [
     {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "Hong Kong home prices ease for a second month in November",
-      "link": "https://www.channelnewsasia.com/business/hong-kong-home-prices-ease-second-month-in-november-6740671",
-      "date": "Tue, 29 Dec 2026 11:33:19 +0800"
-    },
-    {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "At least two dead, several missing in western Germany building collapse",
-      "link": "https://www.aljazeera.com/news/2026/12/29/at-least-two-dead-several-missing-in-western-germany-building-collapse?traffic_source=rss",
-      "date": "Tue, 29 Dec 2026 03:20:50 +0000"
-    },
-    {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "UMNO president Zahid not returning as DPM, offered role as minister in Prime Minister’s Department: Anwar",
-      "link": "https://www.channelnewsasia.com/asia/malaysia-anwar-zahid-dpm-umno-6740501",
-      "date": "Tue, 29 Dec 2026 11:17:00 +0800"
-    },
-    {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "Endowus customer data downloaded without authorisation in third-party security breach",
-      "link": "https://www.channelnewsasia.com/singapore/endowus-data-breach-personal-information-funds-6740586",
-      "date": "Tue, 29 Dec 2026 11:05:00 +0800"
-    },
-    {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "JJ Lin and Andy Lau reveal they are relatives during recent show",
-      "link": "https://www.channelnewsasia.com/lifestyle/entertainment/jj-lin-andy-lau-relatives-6740571",
-      "date": "Tue, 29 Dec 2026 11:02:28 +0800"
-    },
-    {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "Indonesia steps up fight against violent extremism as over 1,500 minors flagged for exposure",
-      "link": "https://www.channelnewsasia.com/asia/indonesia-children-online-extremism-exposure-densus-88-6740541",
-      "date": "Tue, 29 Dec 2026 10:56:12 +0800"
+      "src": "UN News",
+      "col": "#3b82f6",
+      "text": "Haiti: UN deputy chief calls for peace, security and early recovery",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1169084",
+      "date": "Tue, 29 Dec 2026 12:00:00 +0000"
     },
     {
       "src": "France 24",
       "col": "#ef4444",
-      "text": "Live: UN Security Council to hold emergency meeting on US strikes on Cuba",
-      "link": "https://www.france24.com/en/americas/20261229-live-un-security-council-to-hold-emergency-meeting-on-us-strikes-on-cuba",
-      "date": "Tue, 29 Dec 2026 02:48:54 GMT"
-    },
-    {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "Thousands rally in Europe against US strikes on Cuba",
-      "link": "https://www.channelnewsasia.com/world/europe-demonstrators-protest-us-cuba-strikes-6740446",
-      "date": "Tue, 29 Dec 2026 10:37:04 +0800"
-    },
-    {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "Asia’s stock markets climb, shrugging off US strikes on Cuba",
-      "link": "https://www.aljazeera.com/economy/2026/12/29/asias-stock-markets-climb-shrugging-off-us-strikes-on-cuba?traffic_source=rss",
-      "date": "Tue, 29 Dec 2026 02:30:44 +0000"
+      "text": "The legality of attacking Cuba: Legal experts say US strikes may be unconstitutional",
+      "link": "https://www.france24.com/en/video/20261229-the-legality-of-attacking-cuba-legal-experts-say-us-strikes-may-be-unconstitutional",
+      "date": "Tue, 29 Dec 2026 11:39:02 GMT"
     },
     {
       "src": "France 24",
       "col": "#ef4444",
-      "text": "Brazil, Canada and Mexico urge US to halt further strikes on Cuba",
-      "link": "https://www.france24.com/en/americas/20261229-brazil-canada-and-mexico-urge-us-to-halt-further-strikes-on-cuba",
-      "date": "Tue, 29 Dec 2026 02:25:03 GMT"
-    },
-    {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "Thousands flee Sudan border fighting as Ethiopia tensions rise",
-      "link": "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise?traffic_source=rss",
-      "date": "Tue, 29 Dec 2026 02:11:39 +0000"
-    },
-    {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "Ant Group-founded AI firm Robbyant raises $840 million in funding round",
-      "link": "https://www.channelnewsasia.com/business/ant-group-founded-ai-firm-robbyant-raises-840-million-in-funding-round-6740536",
-      "date": "Tue, 29 Dec 2026 10:07:17 +0800"
-    },
-    {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "Second Minister for Finance Jeffrey Siow to deliver Budget 2027 on Feb 12",
-      "link": "https://www.channelnewsasia.com/singapore/budget-2027-feb-12-mof-jeffrey-siow-6740496",
-      "date": "Tue, 29 Dec 2026 10:00:00 +0800"
-    },
-    {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "Eastern Libya’s new military commander Saddam Haftar takes oath",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/eastern-libyas-new-military-commander-saddam-haftar-takes-oath?traffic_source=rss",
-      "date": "Tue, 29 Dec 2026 01:57:06 +0000"
-    },
-    {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "What does the US stand to gain from attacking Cuba?",
-      "link": "https://www.aljazeera.com/news/2026/12/29/what-does-the-us-stand-to-gain-from-attacking-cuba?traffic_source=rss",
-      "date": "Tue, 29 Dec 2026 01:54:56 +0000"
-    },
-    {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "Southern Australia warned of ‘catastrophic’ bushfire risk",
-      "link": "https://www.aljazeera.com/news/2026/12/29/southern-australia-warned-of-catastrophic-bushfire-risk?traffic_source=rss",
-      "date": "Tue, 29 Dec 2026 00:56:13 +0000"
+      "text": "Is the US attack on Cuba legal? Trump faces mounting questions",
+      "link": "https://www.france24.com/en/video/20261229-is-the-us-attack-on-cuba-legal-trump-faces-mounting-questions",
+      "date": "Tue, 29 Dec 2026 11:37:49 GMT"
     },
     {
       "src": "France 24",
       "col": "#ef4444",
-      "text": "Death toll in Gaza Strip reaches 75,000, health ministry says",
-      "link": "https://www.france24.com/en/middle-east/20261229-death-toll-in-gaza-strip-reaches-75-000-health-ministry-says",
-      "date": "Tue, 29 Dec 2026 00:47:40 GMT"
+      "text": "Cuban diaspora in Miami celebrates US strikes on Havana",
+      "link": "https://www.france24.com/en/video/20261229-cuban-diaspora-in-miami-celebrates-us-strikes-on-havana",
+      "date": "Tue, 29 Dec 2026 11:37:02 GMT"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "Song Fish recalls prawn and cucumber dumplings over undeclared allergens",
+      "link": "https://www.channelnewsasia.com/singapore/sfa-song-fish-recall-prawn-cucumber-dumplings-milk-fish-6741341",
+      "date": "Tue, 29 Dec 2026 19:32:02 +0800"
     },
     {
       "src": "France 24",
       "col": "#ef4444",
-      "text": "Sudan clashes with Ethiopia over RSF cross border attacks",
-      "link": "https://www.france24.com/en/tv-shows/eye-on-africa/20261229-sudan-clashes-with-ethiopia-over-rsf-cross-border-attacks",
-      "date": "Tue, 29 Dec 2026 00:38:49 GMT"
+      "text": "Thousands protest worldwide against US strikes on Cuba",
+      "link": "https://www.france24.com/en/video/20261229-thousands-protest-worldwide-against-us-strikes-on-cuba",
+      "date": "Tue, 29 Dec 2026 11:29:02 GMT"
+    },
+    {
+      "src": "France 24",
+      "col": "#ef4444",
+      "text": "Putin admits 'responsibility' for missile entering Finland",
+      "link": "https://www.france24.com/en/video/20261229-putin-admits-responsibility-for-missile-entering-finland",
+      "date": "Tue, 29 Dec 2026 11:28:48 GMT"
     },
     {
       "src": "Al Jazeera",
       "col": "#f59e0b",
-      "text": "Trump blames Cuba for funding Black Lives Matter protests",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/trump-blames-cuba-for-funding-black-lives-matter-protests?traffic_source=rss",
-      "date": "Tue, 29 Dec 2026 00:18:06 +0000"
+      "text": "Britain cannot support US strike on Cuba, Foreign Secretary says",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/britain-cannot-support-us-strike-on-cuba-foreign-secretary-says?traffic_source=rss",
+      "date": "Tue, 29 Dec 2026 11:23:03 +0000"
+    },
+    {
+      "src": "France 24",
+      "col": "#ef4444",
+      "text": "Breakdancing tries to find its place in Kinshasa",
+      "link": "https://www.france24.com/en/video/20261229-breakdancing-tries-to-find-its-place-in-kinshasa",
+      "date": "Tue, 29 Dec 2026 11:22:54 GMT"
+    },
+    {
+      "src": "BBC World",
+      "col": "#bb1919",
+      "text": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
+      "link": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&amp;at_campaign=rss",
+      "date": "Tue, 29 Dec 2026 11:22:35 GMT"
+    },
+    {
+      "src": "France 24",
+      "col": "#ef4444",
+      "text": "Democrats vow to quickly restrain Trump on Cuba once they take power in Congress",
+      "link": "https://www.france24.com/en/video/20261229-democrats-vow-to-quickly-restrain-trump-on-cuba-once-they-take-power-in-congress",
+      "date": "Tue, 29 Dec 2026 11:21:06 GMT"
+    },
+    {
+      "src": "BBC World",
+      "col": "#bb1919",
+      "text": "Pope welcomes Chow Chow puppy Max to Vatican",
+      "link": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&amp;at_campaign=rss",
+      "date": "Tue, 29 Dec 2026 11:19:52 GMT"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "Pogba urges Man Utd greats to stop criticising struggling players",
+      "link": "https://www.channelnewsasia.com/sport/pogba-urges-man-utd-greats-stop-criticising-struggling-players-6741346",
+      "date": "Tue, 29 Dec 2026 19:19:44 +0800"
+    },
+    {
+      "src": "France 24",
+      "col": "#ef4444",
+      "text": "US strikes on Cuba divide Latin America",
+      "link": "https://www.france24.com/en/video/20261229-us-strikes-on-cuba-divide-latin-america",
+      "date": "Tue, 29 Dec 2026 11:19:27 GMT"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "Action for AIDS Singapore receives ransom demand over alleged data breach",
+      "link": "https://www.channelnewsasia.com/singapore/action-aids-singapore-receives-ransom-demand-over-alleged-data-breach-6741216",
+      "date": "Tue, 29 Dec 2026 19:07:00 +0800"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "South Africa&#039;s Markram fined by ICC for throwing bat",
+      "link": "https://www.channelnewsasia.com/sport/south-africas-markram-fined-icc-throwing-bat-6741311",
+      "date": "Tue, 29 Dec 2026 19:05:33 +0800"
+    },
+    {
+      "src": "Sky News",
+      "col": "#06b6d4",
+      "text": "<a href=&apos;https://news.sky.com/video/assassinations-cyberattacks-and-poisoned-water-how-russia-could-ramp-up-hybrid-attacks-in-2027-13624066&apos;>From poisoning water supplies to assassinations - the attacks Russia could launch in 2027</a>",
+      "link": "https://news.sky.com/story/from-poisoning-water-supplies-to-assassinations-the-attacks-russia-could-launch-in-2027-13628297",
+      "date": "Tue, 29 Dec 2026 11:03:00 +0000"
+    },
+    {
+      "src": "Foreign Policy",
+      "col": "#1a73e8",
+      "text": "How the Iran War Upended the World",
+      "link": "https://foreignpolicy.com/2026/12/29/iran-war-top-reads-us-israel-geopolitics-energy/",
+      "date": "Tue, 29 Dec 2026 11:00:33 +0000"
     },
     {
       "src": "Al Jazeera",
       "col": "#f59e0b",
-      "text": "Morocco’s Israel ties face public opposition over Gaza war",
-      "link": "https://www.aljazeera.com/news/2026/12/29/moroccos-israel-ties-face-public-opposition-over-gaza-war?traffic_source=rss",
-      "date": "Tue, 29 Dec 2026 00:11:14 +0000"
+      "text": "Gaza tents flooded as officials warn storm poses ‘extreme danger’",
+      "link": "https://www.aljazeera.com/news/2026/12/29/gaza-tents-flooded-as-officials-warn-storm-poses-extreme-danger?traffic_source=rss",
+      "date": "Tue, 29 Dec 2026 10:59:24 +0000"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "The Cuba attack: A desperate attempt to distract",
+      "link": "https://www.aljazeera.com/opinions/2026/12/29/the-cuba-attack-a-desperate-attempt-to-distract?traffic_source=rss",
+      "date": "Tue, 29 Dec 2026 10:53:42 +0000"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "Fight, submit or rise up? What are Cuba’s options after US attack?",
+      "link": "https://www.aljazeera.com/news/2026/12/29/fight-submit-or-rise-up-what-are-cubas-options-after-us-attack?traffic_source=rss",
+      "date": "Tue, 29 Dec 2026 10:41:31 +0000"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "Cubans describe shrapnel falling on homes during US attack",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/cubans-describe-shrapnel-falling-on-homes-during-us-attack?traffic_source=rss",
+      "date": "Tue, 29 Dec 2026 10:18:34 +0000"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "Singapore &#039;deeply concerned&#039; by US military strikes on Cuba, urges restraint",
+      "link": "https://www.channelnewsasia.com/singapore/cuba-mfa-us-strike-travel-advisory-6741176",
+      "date": "Tue, 29 Dec 2026 18:18:27 +0800"
+    },
+    {
+      "src": "RFI",
+      "col": "#8b5cf6",
+      "text": "US strikes on Cuba draw condemnation ahead of emergency UN Security Council talks",
+      "link": "https://www.rfi.fr/en/international/20261229-us-strikes-on-cuba-draw-condemnation-ahead-of-emergency-un-security-council-talks",
+      "date": "Tue, 29 Dec 2026 10:11:50 GMT"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "Africa’s cocoa farmers should not foot Europe’s green bill",
+      "link": "https://www.aljazeera.com/opinions/2026/12/29/africas-cocoa-farmers-should-not-foot-europes-green-bill?traffic_source=rss",
+      "date": "Tue, 29 Dec 2026 10:03:12 +0000"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "&#039;I believed it was abandoned&#039;: Woman fined for taking iPad from traveller&#039;s bag at Changi Airport",
+      "link": "https://www.channelnewsasia.com/singapore/woman-fined-take-ipad-bag-changi-airport-6741116",
+      "date": "Tue, 29 Dec 2026 17:57:51 +0800"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "Dollar pauses after rally as investors take Cuba strike in stride",
+      "link": "https://www.channelnewsasia.com/business/dollar-pauses-after-rally-investors-take-cuba-strike-in-stride-6740486",
+      "date": "Tue, 29 Dec 2026 17:51:04 +0800"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "Iran officials denounce US attack on Cuba, warn of ‘urgent threat’ to peace",
+      "link": "https://www.aljazeera.com/news/2026/12/29/iran-officials-denounce-us-attack-on-cuba-warn-of-urgent-threat-to-peace?traffic_source=rss",
+      "date": "Tue, 29 Dec 2026 09:43:25 +0000"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "Petronas Chemicals&#039; plan for plastics recycling plant stalls, documents show",
+      "link": "https://www.channelnewsasia.com/business/petronas-chemicals-plan-plastics-recycling-plant-stalls-documents-show-6741131",
+      "date": "Tue, 29 Dec 2026 17:40:11 +0800"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "Black Sun, Crusader cross: How far-right symbols spread across borders",
+      "link": "https://www.aljazeera.com/features/longform/2026/12/29/black-sun-crusader-cross-how-far-right-symbols-spread-across-borders?traffic_source=rss",
+      "date": "Tue, 29 Dec 2026 09:38:12 +0000"
+    },
+    {
+      "src": "BBC World",
+      "col": "#bb1919",
+      "text": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
+      "link": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&amp;at_campaign=rss",
+      "date": "Tue, 29 Dec 2026 09:13:04 GMT"
+    },
+    {
+      "src": "BBC World",
+      "col": "#bb1919",
+      "text": "Democrats push war powers measure after Trump's strikes on Cuba",
+      "link": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&amp;at_campaign=rss",
+      "date": "Tue, 29 Dec 2026 01:41:10 GMT"
     },
     {
       "src": "BBC World",
@@ -157,18 +241,18 @@
       "date": "Mon, 28 Dec 2026 21:22:12 +0000"
     },
     {
-      "src": "France 24",
-      "col": "#ef4444",
-      "text": "‘What is the plan?’: Even Trump allies are weary over new foreign intervention in Cuba",
-      "link": "https://www.france24.com/en/americas/20261228-strikes-on-cuba-met-with-scattered-support-but-widespread-doubt-in-the-united-states",
-      "date": "Mon, 28 Dec 2026 20:29:21 GMT"
+      "src": "BBC World",
+      "col": "#bb1919",
+      "text": "Putin admits Russian cruise missile entered Finnish airspace",
+      "link": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&amp;at_campaign=rss",
+      "date": "Mon, 28 Dec 2026 20:03:17 GMT"
     },
     {
-      "src": "France 24",
-      "col": "#ef4444",
+      "src": "RFI",
+      "col": "#8b5cf6",
       "text": "Thousands rally in Europe against US strikes on Cuba",
-      "link": "https://www.france24.com/en/europe/20261228-thousands-rally-in-europe-against-us-strikes-on-cuba",
-      "date": "Mon, 28 Dec 2026 19:19:40 GMT"
+      "link": "https://www.rfi.fr/en/international/20261228-thousands-rally-in-europe-against-us-strikes-on-cuba",
+      "date": "Mon, 28 Dec 2026 19:20:00 GMT"
     },
     {
       "src": "Sky News",
@@ -176,20 +260,6 @@
       "text": "Putin admits Russian missile crossed into Finland",
       "link": "https://news.sky.com/story/putin-admits-russian-missile-crossed-into-finland-following-technical-malfunction-13628188",
       "date": "Mon, 28 Dec 2026 18:39:00 +0000"
-    },
-    {
-      "src": "France 24",
-      "col": "#ef4444",
-      "text": "Trump gives shifting justifications for Cuba strikes",
-      "link": "https://www.france24.com/en/americas/20261228-trump-gives-shifting-justifications-for-cuba-strikes",
-      "date": "Mon, 28 Dec 2026 17:15:40 GMT"
-    },
-    {
-      "src": "France 24",
-      "col": "#ef4444",
-      "text": "Russian strikes on Ukraine kill at least 4, cut power in Kyiv ahead of planned holiday ceasefire",
-      "link": "https://www.france24.com/en/europe/20261228-russian-strikes-ukraine-kill-at-least-4-cut-power-kyiv-ahead-planned-holiday-ceasefire",
-      "date": "Mon, 28 Dec 2026 17:07:01 GMT"
     },
     {
       "src": "RFI",
@@ -283,13 +353,6 @@
       "date": "Mon, 28 Dec 2026 11:00:36 +0000"
     },
     {
-      "src": "BBC World",
-      "col": "#bb1919",
-      "text": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-      "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&amp;at_campaign=rss",
-      "date": "Mon, 28 Dec 2026 08:29:23 GMT"
-    },
-    {
       "src": "RFI",
       "col": "#8b5cf6",
       "text": "Macron condemns US military strike on Cuba as a violation of international law",
@@ -297,25 +360,11 @@
       "date": "Mon, 28 Dec 2026 08:07:34 GMT"
     },
     {
-      "src": "BBC World",
-      "col": "#bb1919",
-      "text": "Japan executes man who stabbed 19 people to death in a care home",
-      "link": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&amp;at_campaign=rss",
-      "date": "Mon, 28 Dec 2026 07:15:27 GMT"
-    },
-    {
       "src": "Sky News",
       "col": "#06b6d4",
       "text": "Ousted PM vows to try again after failed attempt to return to Bangladesh",
       "link": "https://news.sky.com/story/ousted-bangladeshi-leader-threatened-with-death-penalty-blocked-from-crossing-border-to-home-country-13627998",
       "date": "Mon, 28 Dec 2026 06:25:00 +0000"
-    },
-    {
-      "src": "BBC World",
-      "col": "#bb1919",
-      "text": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-      "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&amp;at_campaign=rss",
-      "date": "Mon, 28 Dec 2026 03:37:58 GMT"
     },
     {
       "src": "BBC World",
@@ -346,13 +395,6 @@
       "date": "Mon, 28 Dec 2026 00:24:00 +0000"
     },
     {
-      "src": "BBC World",
-      "col": "#bb1919",
-      "text": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
-      "link": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&amp;at_campaign=rss",
-      "date": "Sun, 27 Dec 2026 23:05:52 GMT"
-    },
-    {
       "src": "Sky News",
       "col": "#06b6d4",
       "text": "Israel warns it will strike &apos;without mercy&apos; after killing Hezbollah commander in Lebanon",
@@ -372,13 +414,6 @@
       "text": "Ukraine warns of 'massive' Russian strikes ahead of New Year truce",
       "link": "https://www.rfi.fr/en/international/20261227-ukraine-warns-of-massive-russian-strikes-ahead-of-new-year-truce",
       "date": "Sun, 27 Dec 2026 17:52:56 GMT"
-    },
-    {
-      "src": "BBC World",
-      "col": "#bb1919",
-      "text": "Funeral held for Hezbollah commander killed in Israeli strike",
-      "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&amp;at_campaign=rss",
-      "date": "Sun, 27 Dec 2026 17:51:10 GMT"
     },
     {
       "src": "Sky News",
@@ -402,13 +437,6 @@
       "date": "Sun, 27 Dec 2026 12:00:00 +0000"
     },
     {
-      "src": "UN News",
-      "col": "#3b82f6",
-      "text": "‘My baby cries day and night’: Mothers go hungry as famine threatens South Sudan",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1169072",
-      "date": "Sun, 27 Dec 2026 12:00:00 +0000"
-    },
-    {
       "src": "RFI",
       "col": "#8b5cf6",
       "text": "Lebanon slams 'dangerous escalation' after Israeli strike kills Hezbollah commander",
@@ -416,39 +444,11 @@
       "date": "Sun, 27 Dec 2026 10:57:58 GMT"
     },
     {
-      "src": "RFI",
-      "col": "#8b5cf6",
-      "text": "Serbians vote in presidential election overshadowed by a deadly factory blast",
-      "link": "https://www.rfi.fr/en/international/20261227-serbians-vote-in-presidential-election-overshadowed-by-a-deadly-factory-blast",
-      "date": "Sun, 27 Dec 2026 08:53:02 GMT"
-    },
-    {
       "src": "Sky News",
       "col": "#06b6d4",
       "text": "More than 50 people killed in three crushes in Nigeria",
       "link": "https://news.sky.com/story/almost-40-people-killed-in-crushes-in-nigeria-13627546",
       "date": "Sat, 26 Dec 2026 16:32:00 +0000"
-    },
-    {
-      "src": "Sky News",
-      "col": "#06b6d4",
-      "text": "More than 7,000 dead in DR Congo Ebola outbreak, government data shows",
-      "link": "https://news.sky.com/story/more-than-7000-dead-in-dr-congo-ebola-outbreak-government-data-shows-13627472",
-      "date": "Sat, 26 Dec 2026 10:42:00 +0000"
-    },
-    {
-      "src": "RFI",
-      "col": "#8b5cf6",
-      "text": "European food producers slam US law threatening protected regional food names",
-      "link": "https://www.rfi.fr/en/international/20261226-european-food-producers-slam-us-law-threatening-protected-regional-food-names",
-      "date": "Sat, 26 Dec 2026 08:47:20 GMT"
-    },
-    {
-      "src": "Foreign Policy",
-      "col": "#1a73e8",
-      "text": "Our Best Profiles of 2026",
-      "link": "https://foreignpolicy.com/2026/12/25/profiles-best-metreweli-ghalibaf-mcgurk-aoc-sarah-rogers/",
-      "date": "Fri, 25 Dec 2026 13:00:03 +0000"
     }
   ]
 }
