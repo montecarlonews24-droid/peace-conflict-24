@@ -1,41 +1,160 @@
 {
-  "updated": "2026-12-30T21:30:17.522Z",
-  "count": 56,
+  "updated": "2026-12-31T01:50:42.321Z",
+  "count": 64,
   "items": [
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "Singapore nursing homes rethink dementia care to give residents more freedom",
+      "link": "https://www.channelnewsasia.com/singapore/nursing-homes-dementia-technology-care-management-6743986",
+      "date": "Thu, 31 Dec 2026 09:45:06 +0800"
+    },
+    {
+      "src": "BBC World",
+      "col": "#bb1919",
+      "text": "California's Rose Parade postponed for first time ever over relentless storm",
+      "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&amp;at_campaign=rss",
+      "date": "Thu, 31 Dec 2026 01:34:18 GMT"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "UN calls for ‘urgent action’ over Cuba opposition leader’s detention",
+      "link": "https://www.aljazeera.com/news/2026/12/31/un-calls-for-urgent-action-over-cuba-opposition-leaders-detention?traffic_source=rss",
+      "date": "Thu, 31 Dec 2026 01:25:51 +0000"
+    },
+    {
+      "src": "BBC World",
+      "col": "#bb1919",
+      "text": "Bishop says more than 30 Christians beheaded in Mozambique",
+      "link": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&amp;at_campaign=rss",
+      "date": "Thu, 31 Dec 2026 01:16:09 GMT"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "Hong Kong, Myanmar vow closer law enforcement ties to fight cross-border scams",
+      "link": "https://www.channelnewsasia.com/east-asia/hong-kong-myanmar-law-enforcement-cross-border-scams-6743971",
+      "date": "Thu, 31 Dec 2026 09:09:00 +0800"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "CNA Now: Maybank to open six branches on New Year&#039;s Day amid cyberattack fallout, plus other news as it happens",
+      "link": "https://www.channelnewsasia.com/singapore/cna-now-dec-31-live-blog-6743041",
+      "date": "Thu, 31 Dec 2026 09:06:10 +0800"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "Chinese optical equipment maker Laser X seeks $307 million in Shanghai IPO",
+      "link": "https://www.channelnewsasia.com/business/chinese-optical-equipment-maker-laser-x-seeks-307-million-in-shanghai-ipo-6743961",
+      "date": "Thu, 31 Dec 2026 09:03:34 +0800"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "Israeli drone strikes Syrian passenger bus in north Lebanon",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/aje-onl-nf_israeli-drone-strikes-syrian-bus-in-north-lebanon-301226?traffic_source=rss",
+      "date": "Thu, 31 Dec 2026 00:45:45 +0000"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "Al Jazeera cameraman killed in drone strike on hotel in eastern Sudan",
+      "link": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-eastern-sudan?traffic_source=rss",
+      "date": "Thu, 31 Dec 2026 00:40:46 +0000"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "Figure skating-From ballroom to ice, Glenn readies for shot at fourth straight US title",
+      "link": "https://www.channelnewsasia.com/sport/figure-skating-ballroom-ice-glenn-readies-shot-fourth-straight-us-title-6743946",
+      "date": "Thu, 31 Dec 2026 08:30:04 +0800"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "Australian shares set for smallest annual gain since 2014 as inflation, rate hikes bite",
+      "link": "https://www.channelnewsasia.com/business/australian-shares-set-smallest-annual-gain-2014-inflation-rate-hikes-bite-6743941",
+      "date": "Thu, 31 Dec 2026 08:19:29 +0800"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "Why does Gadarif matter in Sudan’s war?",
+      "link": "https://www.aljazeera.com/news/2026/12/31/why-does-gadarif-matter-in-sudans-war?traffic_source=rss",
+      "date": "Thu, 31 Dec 2026 00:06:23 +0000"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "Hong Kong lights up skies with its largest-ever drone show",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/hong-kong-lights-up-skies-with-its-largest-ever-drone-show?traffic_source=rss",
+      "date": "Thu, 31 Dec 2026 00:00:45 +0000"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "Iran war live: More tankers catch fire after hitting Strait of Hormuz mines",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines?traffic_source=rss",
+      "date": "Thu, 31 Dec 2026 00:00:00 +0000"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "Building your own exercise playlist is sound advice, research shows",
+      "link": "https://www.channelnewsasia.com/lifestyle/wellness/exercise-playlist-research-6743261",
+      "date": "Thu, 31 Dec 2026 07:46:03 +0800"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "South Korea inflation quickens to 2.7% in 2026, keeps policy tightening bias alive",
+      "link": "https://www.channelnewsasia.com/business/south-korea-inflation-quickens-27-in-2026-keeps-policy-tightening-bias-alive-6743911",
+      "date": "Thu, 31 Dec 2026 07:33:47 +0800"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "Israeli president condemns racism after attacks on Palestinian citizens",
+      "link": "https://www.aljazeera.com/news/2026/12/30/israeli-president-condemns-racism-after-attacks-on-palestinian-citizens?traffic_source=rss",
+      "date": "Wed, 30 Dec 2026 23:29:19 +0000"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "Liverpool come back to rout 10-man Aston Villa 5-2 in thriller",
+      "link": "https://www.aljazeera.com/sports/2026/12/30/liverpool-come-back-to-rout-10-man-aston-villa-5-2-in-thriller?traffic_source=rss",
+      "date": "Wed, 30 Dec 2026 22:46:57 +0000"
+    },
+    {
+      "src": "Foreign Policy",
+      "col": "#1a73e8",
+      "text": "Trump Collects Cuba Endorsements at Mar-a-Lago",
+      "link": "https://foreignpolicy.com/2026/12/30/trump-cuba-strikes-rubio-shield-americas-mar-lago/",
+      "date": "Wed, 30 Dec 2026 22:14:02 +0000"
+    },
+    {
+      "src": "Foreign Policy",
+      "col": "#1a73e8",
+      "text": "With Its Cuba Strikes, the U.S. Is Hastening Its Own Decline",
+      "link": "https://foreignpolicy.com/2026/12/30/trump-us-cuba-strikes-rubio-american-decline/",
+      "date": "Wed, 30 Dec 2026 22:13:05 +0000"
+    },
+    {
+      "src": "France 24",
+      "col": "#ef4444",
+      "text": "South Africans voice solidarity after US strikes on Cuba",
+      "link": "https://www.france24.com/en/tv-shows/eye-on-africa/20261230-south-africans-voice-solidarity-after-us-strikes-on-cuba",
+      "date": "Wed, 30 Dec 2026 21:57:56 GMT"
+    },
     {
       "src": "BBC World",
       "col": "#bb1919",
       "text": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
       "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&amp;at_campaign=rss",
       "date": "Wed, 30 Dec 2026 21:03:27 GMT"
-    },
-    {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "‘A sad, sick joke’: Schumer picks pro-Israel Fetterman for top Senate panel",
-      "link": "https://www.aljazeera.com/news/2026/12/30/a-sad-sick-joke-schumer-picks-pro-israel-fetterman-for-top-senate-panel?traffic_source=rss",
-      "date": "Wed, 30 Dec 2026 21:02:50 +0000"
-    },
-    {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "Will the US strike on Cuba bolster China’s claim on Taiwan?",
-      "link": "https://www.aljazeera.com/video/inside-story/2026/12/30/will-the-us-strike-on-cuba-bolster-chinas-claim-on-taiwan?traffic_source=rss",
-      "date": "Wed, 30 Dec 2026 21:00:10 +0000"
-    },
-    {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "Lawmakers call on Israel to release Palestinian US citizen Hatem Mohtaseb",
-      "link": "https://www.aljazeera.com/news/2026/12/30/lawmakers-call-on-israel-to-release-palestinian-us-citizen-hatem-mohtaseb?traffic_source=rss",
-      "date": "Wed, 30 Dec 2026 20:55:39 +0000"
-    },
-    {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "Horse racing-Champion jockey Loughnane sets British record for most calendar year winners",
-      "link": "https://www.channelnewsasia.com/sport/horse-racing-champion-jockey-loughnane-sets-british-record-most-calendar-year-winners-6743721",
-      "date": "Thu, 31 Dec 2026 04:48:28 +0800"
     },
     {
       "src": "Foreign Policy",
@@ -45,81 +164,11 @@
       "date": "Wed, 30 Dec 2026 20:46:24 +0000"
     },
     {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "Three Colombian soldiers killed in drone attacks blamed on rebel group",
-      "link": "https://www.aljazeera.com/news/2026/12/30/three-colombian-soldiers-killed-in-drone-attacks-blamed-on-rebel-group?traffic_source=rss",
-      "date": "Wed, 30 Dec 2026 20:41:40 +0000"
-    },
-    {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "Israeli strike in Tripoli marks first attack in northern Lebanon since June",
-      "link": "https://www.aljazeera.com/news/2026/12/30/israeli-strike-in-tripoli-marks-first-attack-in-northern-lebanon-since-june?traffic_source=rss",
-      "date": "Wed, 30 Dec 2026 20:40:36 +0000"
-    },
-    {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "Greece to enforce social media ban for under-15s from January 1",
-      "link": "https://www.aljazeera.com/news/2026/12/30/greece-to-enforce-social-media-ban-for-under-15s-from-january-1?traffic_source=rss",
-      "date": "Wed, 30 Dec 2026 20:35:04 +0000"
-    },
-    {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "Domyn leads Italy&#039;s bid to host EU AI gigafactory",
-      "link": "https://www.channelnewsasia.com/business/domyn-leads-italys-bid-host-eu-ai-gigafactory-6743711",
-      "date": "Thu, 31 Dec 2026 04:32:45 +0800"
-    },
-    {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "New Ukraine peace talks possible in January, Kremlin says",
-      "link": "https://www.aljazeera.com/news/2026/12/30/new-ukraine-peace-talks-possible-in-january-kremlin-says?traffic_source=rss",
-      "date": "Wed, 30 Dec 2026 20:26:15 +0000"
-    },
-    {
       "src": "France 24",
       "col": "#ef4444",
       "text": "A look back at those we lost in 2026, from Dolly Parton to Jesse Jackson and Clint Eastwood",
       "link": "https://www.france24.com/en/culture/20261230-look-back-at-those-we-lost-in-2026-from-dolly-parton-to-jesse-jackson-and-clint-eastwood",
       "date": "Wed, 30 Dec 2026 20:22:05 GMT"
-    },
-    {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "Israeli military says it struck weapons shipment in Lebanon intended for Hezbollah",
-      "link": "https://www.channelnewsasia.com/world/israeli-military-says-it-struck-weapons-shipment-in-lebanon-intended-hezbollah-6743496",
-      "date": "Thu, 31 Dec 2026 04:14:50 +0800"
-    },
-    {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "Spain&#039;s football federation says it suffered a cyberattack",
-      "link": "https://www.channelnewsasia.com/business/spains-football-federation-says-it-suffered-cyberattack-6743701",
-      "date": "Thu, 31 Dec 2026 04:10:59 +0800"
-    },
-    {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "In Lebanon’s capital, one crisis bleeds into the next",
-      "link": "https://www.aljazeera.com/news/2026/12/30/in-lebanons-capital-one-crisis-bleeds-into-the-next?traffic_source=rss",
-      "date": "Wed, 30 Dec 2026 19:59:29 +0000"
-    },
-    {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "US working on new round of Russia-Ukraine peace talks in January, Kremlin says",
-      "link": "https://www.channelnewsasia.com/world/us-working-new-round-russia-ukraine-peace-talks-in-january-kremlin-says-6743546",
-      "date": "Thu, 31 Dec 2026 03:51:40 +0800"
-    },
-    {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "French PM blames AI for &#039;wave&#039; of hacks after parliament site hit",
-      "link": "https://www.channelnewsasia.com/world/french-pm-blames-ai-wave-hacks-after-parliament-site-hit-6743641",
-      "date": "Thu, 31 Dec 2026 03:23:09 +0800"
     },
     {
       "src": "BBC World",
@@ -129,32 +178,11 @@
       "date": "Wed, 30 Dec 2026 19:17:46 GMT"
     },
     {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "Former Wales captain Ramsey takes charge of Bristol City",
-      "link": "https://www.channelnewsasia.com/sport/former-wales-captain-ramsey-takes-charge-bristol-city-6743661",
-      "date": "Thu, 31 Dec 2026 03:14:46 +0800"
-    },
-    {
       "src": "BBC World",
       "col": "#bb1919",
       "text": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
       "link": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&amp;at_campaign=rss",
       "date": "Wed, 30 Dec 2026 18:49:24 GMT"
-    },
-    {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "Exclusive-Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, source says",
-      "link": "https://www.channelnewsasia.com/business/exclusive-anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-source-says-6743631",
-      "date": "Thu, 31 Dec 2026 02:33:52 +0800"
-    },
-    {
-      "src": "BBC World",
-      "col": "#bb1919",
-      "text": "California reels from another winter storm as New Year's parade faces uncertainty",
-      "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&amp;at_campaign=rss",
-      "date": "Wed, 30 Dec 2026 18:09:22 GMT"
     },
     {
       "src": "RFI",
@@ -234,13 +262,6 @@
       "date": "Wed, 30 Dec 2026 16:20:24 GMT"
     },
     {
-      "src": "France 24",
-      "col": "#ef4444",
-      "text": "Israeli intelligence links Iran to alleged Cuban drone threat to US",
-      "link": "https://www.france24.com/en/israeli-intelligence-links-iran-to-alleged-cuban-drone-threat-to-us",
-      "date": "Wed, 30 Dec 2026 16:15:27 GMT"
-    },
-    {
       "src": "Foreign Policy",
       "col": "#1a73e8",
       "text": "5 Things to Watch in South Asia Next Year",
@@ -253,13 +274,6 @@
       "text": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
       "link": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&amp;at_campaign=rss",
       "date": "Wed, 30 Dec 2026 16:12:12 GMT"
-    },
-    {
-      "src": "BBC World",
-      "col": "#bb1919",
-      "text": "Bishop says more than 30 Christians beheaded in Mozambique",
-      "link": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&amp;at_campaign=rss",
-      "date": "Wed, 30 Dec 2026 15:35:16 GMT"
     },
     {
       "src": "RFI",
@@ -290,6 +304,27 @@
       "date": "Wed, 30 Dec 2026 12:00:39 +0000"
     },
     {
+      "src": "UN News",
+      "col": "#3b82f6",
+      "text": "Ebola outbreak surpasses 14,000 cases and 7,000 deaths in DR Congo",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1169090",
+      "date": "Wed, 30 Dec 2026 12:00:00 +0000"
+    },
+    {
+      "src": "UN News",
+      "col": "#3b82f6",
+      "text": "UN agencies assist 240 people rescued off southern Thailand amid trafficking concerns",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1169089",
+      "date": "Wed, 30 Dec 2026 12:00:00 +0000"
+    },
+    {
+      "src": "UN News",
+      "col": "#3b82f6",
+      "text": "UN upholds commitment to Lebanon as peacekeeping force prepares to withdraw",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1169088",
+      "date": "Wed, 30 Dec 2026 12:00:00 +0000"
+    },
+    {
       "src": "Sky News",
       "col": "#06b6d4",
       "text": "Philomena Lee, whose search for son inspired Oscar-nominated film, dies",
@@ -302,13 +337,6 @@
       "text": "Goalkeeper, baby son, mum and nanny die in fatal speedboat accident",
       "link": "https://news.sky.com/story/santos-goalkeeper-diogenes-vinicius-da-silva-missing-after-fatal-boating-accident-13628615",
       "date": "Wed, 30 Dec 2026 11:19:00 +0000"
-    },
-    {
-      "src": "Foreign Policy",
-      "col": "#1a73e8",
-      "text": "What Comes After the Blue Wave?",
-      "link": "https://foreignpolicy.com/2026/12/30/us-midterm-elections-blue-wave-what-comes-next-trump-middle-east-trade/",
-      "date": "Wed, 30 Dec 2026 11:00:40 +0000"
     },
     {
       "src": "Sky News",
@@ -339,18 +367,39 @@
       "date": "Wed, 30 Dec 2026 03:35:00 +0000"
     },
     {
-      "src": "Foreign Policy",
-      "col": "#1a73e8",
-      "text": "Trump’s Cuba Strike Raises Taiwan Fears",
-      "link": "https://foreignpolicy.com/2026/12/29/trump-cuba-strike-taiwan-china/",
-      "date": "Tue, 29 Dec 2026 21:26:26 +0000"
-    },
-    {
       "src": "RFI",
       "col": "#8b5cf6",
       "text": "Why the US strikes on Cuba matter to France's territories in the Caribbean",
       "link": "https://www.rfi.fr/en/international/20261229-why-the-us-strikes-on-cuba-matter-to-france-s-territories-in-the-caribbean",
       "date": "Tue, 29 Dec 2026 17:00:35 GMT"
+    },
+    {
+      "src": "UN News",
+      "col": "#3b82f6",
+      "text": "World News in Brief: More people displaced in Yemen, ‘dire’ conditions in rain-hit Gaza, WHO reports funding crisis",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1169087",
+      "date": "Tue, 29 Dec 2026 12:00:00 +0000"
+    },
+    {
+      "src": "UN News",
+      "col": "#3b82f6",
+      "text": "Sudan: WFP reaches fewer people as funding falls short",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1169086",
+      "date": "Tue, 29 Dec 2026 12:00:00 +0000"
+    },
+    {
+      "src": "UN News",
+      "col": "#3b82f6",
+      "text": "Security Council LIVE: US attack on Cuba",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1169085",
+      "date": "Tue, 29 Dec 2026 12:00:00 +0000"
+    },
+    {
+      "src": "UN News",
+      "col": "#3b82f6",
+      "text": "Haitians want ‘future with hope’: UN deputy chief",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1169084",
+      "date": "Tue, 29 Dec 2026 12:00:00 +0000"
     },
     {
       "src": "RFI",
@@ -386,6 +435,13 @@
       "text": "Who is Radomir Saicic, the chemistry professor who will be Serbia's new president?",
       "link": "https://www.rfi.fr/en/international/20261228-who-is-radomir-saicic-the-chemistry-professor-who-will-be-serbia-s-new-president",
       "date": "Mon, 28 Dec 2026 15:45:15 GMT"
+    },
+    {
+      "src": "UN News",
+      "col": "#3b82f6",
+      "text": "Afghanistan faces deepening humanitarian crisis in 2027",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1169082",
+      "date": "Mon, 28 Dec 2026 12:00:00 +0000"
     },
     {
       "src": "Sky News",
