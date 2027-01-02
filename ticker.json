@@ -1,48 +1,146 @@
 {
-  "updated": "2027-01-02T00:20:32.432Z",
-  "count": 64,
+  "updated": "2027-01-02T06:52:04.996Z",
+  "count": 56,
   "items": [
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "Regional governments express concern over renewed US-Israeli strikes on Iran",
+      "link": "https://www.channelnewsasia.com/world/regional-governments-reaction-us-israeli-strikes-iran-6746566",
+      "date": "Sat, 02 Jan 2027 14:35:29 +0800"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "Dubai Airport says some flights are delayed or cancelled",
+      "link": "https://www.channelnewsasia.com/world/dubai-airport-says-some-flights-are-delayed-or-cancelled-6746561",
+      "date": "Sat, 02 Jan 2027 14:30:00 +0800"
+    },
+    {
+      "src": "BBC World",
+      "col": "#bb1919",
+      "text": "What we know about US and Israel's latest strikes on Iran",
+      "link": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&amp;at_campaign=rss",
+      "date": "Sat, 02 Jan 2027 06:21:36 GMT"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "A look at the ‘mother of all bombs’ that the US military says it used against Iran",
+      "link": "https://www.channelnewsasia.com/world/us-iran-war-mother-all-bombs-gbu-43-massive-ordnance-6746551",
+      "date": "Sat, 02 Jan 2027 14:13:59 +0800"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "Democrats pledge congressional push against new US-Israeli attacks on Iran",
+      "link": "https://www.aljazeera.com/news/2027/1/2/democrats-pledge-congressional-push-against-new-us-israeli-attacks-on-iran?traffic_source=rss",
+      "date": "Sat, 02 Jan 2027 06:01:19 +0000"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "Mamelodi Sundowns’ Arthur Sales dies aged 24 after training-ground injury",
+      "link": "https://www.aljazeera.com/sports/2027/1/2/mamelodi-sundowns-arthur-sales-brazil-dead-training-ground-injury?traffic_source=rss",
+      "date": "Sat, 02 Jan 2027 05:59:33 +0000"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "Donald Trump doubles down on the war that cost him Congress",
+      "link": "https://www.channelnewsasia.com/world/donald-trump-iran-war-israel-congress-midterms-6746506",
+      "date": "Sat, 02 Jan 2027 13:55:00 +0800"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "Why did Trump attack Iran now?",
+      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/why-did-trump-attack-iran-now?traffic_source=rss",
+      "date": "Sat, 02 Jan 2027 05:47:36 +0000"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "Lamine Yamal available for Barcelona derby after month out with injury",
+      "link": "https://www.aljazeera.com/sports/2027/1/2/lamine-yamal-barcelona-espanyol-injury-available-la-liga-spain?traffic_source=rss",
+      "date": "Sat, 02 Jan 2027 05:37:43 +0000"
+    },
+    {
+      "src": "France 24",
+      "col": "#ef4444",
+      "text": "Live: The US and Israel strike Iran with 'mother of all bombs', Tehran responds",
+      "link": "https://www.france24.com/en/middle-east/20270102-live-the-us-and-israel-strike-iran-with-mother-of-all-bombs-tehran-responds",
+      "date": "Sat, 02 Jan 2027 04:41:36 GMT"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "US and Israel attack Iran again: What we know so far",
+      "link": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far?traffic_source=rss",
+      "date": "Sat, 02 Jan 2027 04:35:53 +0000"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "Eyewitness captures moment US-Israel strike hits Iran",
+      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/eyewitness-captures-moment-us-israel-strike-hits-iran?traffic_source=rss",
+      "date": "Sat, 02 Jan 2027 04:03:12 +0000"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "US-Israel strikes target Iran’s supreme leader and other officials",
+      "link": "https://www.aljazeera.com/news/2027/1/2/us-israel-strikes-target-irans-supreme-leader-and-other-officials-reports?traffic_source=rss",
+      "date": "Sat, 02 Jan 2027 03:52:07 +0000"
+    },
+    {
+      "src": "BBC World",
+      "col": "#bb1919",
+      "text": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+      "link": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&amp;at_campaign=rss",
+      "date": "Sat, 02 Jan 2027 03:28:53 GMT"
+    },
+    {
+      "src": "Al Jazeera",
+      "col": "#f59e0b",
+      "text": "Explosions rock Baghdad’s Green Zone after strikes on PMF headquarters",
+      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-rock-baghdads-green-zone-after-strikes-on-pmf-headquarters?traffic_source=rss",
+      "date": "Sat, 02 Jan 2027 02:47:19 +0000"
+    },
+    {
+      "src": "BBC World",
+      "col": "#bb1919",
+      "text": "Myanmar rings in new year with Rain, the biggest K-pop act to perform since the coup",
+      "link": "https://www.bbc.co.uk/news/articles/ck9ddqyqg8gwo?at_medium=RSS&amp;at_campaign=rss",
+      "date": "Sat, 02 Jan 2027 02:33:52 GMT"
+    },
+    {
+      "src": "France 24",
+      "col": "#ef4444",
+      "text": "US and Israel launch strikes on Iran",
+      "link": "https://www.france24.com/en/video/20270102-us-and-israel-launch-strikes-on-iran",
+      "date": "Sat, 02 Jan 2027 02:29:23 GMT"
+    },
+    {
+      "src": "France 24",
+      "col": "#ef4444",
+      "text": "US and Israel launch strikes on Iran, Tehran responds with missiles",
+      "link": "https://www.france24.com/en/middle-east/20270102-us-and-israel-launch-strikes-on-iran-tehran-responds-with-missiles",
+      "date": "Sat, 02 Jan 2027 02:04:40 GMT"
+    },
+    {
+      "src": "CNA",
+      "col": "#84cc16",
+      "text": "Iran military launch missile, drone attacks against US military infrastructure",
+      "link": "https://www.channelnewsasia.com/world/iran-revolutionary-guards-launching-missile-drone-attacks-us-israel-6746311",
+      "date": "Sat, 02 Jan 2027 09:21:00 +0800"
+    },
     {
       "src": "CNA",
       "col": "#84cc16",
       "text": "The Who to release first new album since 2019, says guitarist Pete Townshend",
       "link": "https://www.channelnewsasia.com/lifestyle/entertainment/who-new-album-2027-pete-townshend-6746246",
       "date": "Sat, 02 Jan 2027 07:58:43 +0800"
-    },
-    {
-      "src": "BBC World",
-      "col": "#bb1919",
-      "text": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
-      "link": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&amp;at_campaign=rss",
-      "date": "Fri, 01 Jan 2027 23:42:46 GMT"
-    },
-    {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "Trump says US and Israel have resumed strikes on Iran",
-      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/trump-says-us-and-israel-have-resumed-strikes-on-iran?traffic_source=rss",
-      "date": "Fri, 01 Jan 2027 23:42:40 +0000"
-    },
-    {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "Missile alerts issued across Ukraine after New Year ceasefire ends",
-      "link": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss",
-      "date": "Fri, 01 Jan 2027 23:37:25 +0000"
-    },
-    {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "Celebration and fear collide on Cuba’s revolutionary anniversary",
-      "link": "https://www.aljazeera.com/news/2027/1/1/celebration-and-fear-collide-on-cubas-revolutionary-anniversary?traffic_source=rss",
-      "date": "Fri, 01 Jan 2027 23:32:57 +0000"
-    },
-    {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "Blasts heard in Tehran, Mashhad and other Iranian cities",
-      "link": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities?traffic_source=rss",
-      "date": "Fri, 01 Jan 2027 23:14:56 +0000"
     },
     {
       "src": "CNA",
@@ -59,60 +157,11 @@
       "date": "Sat, 02 Jan 2027 07:04:46 +0800"
     },
     {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "UK migrant crossings fall to lowest level in six years in 2026",
-      "link": "https://www.aljazeera.com/news/2027/1/1/uk-migrant-crossings-fall-to-lowest-level-in-six-years-in-2026?traffic_source=rss",
-      "date": "Fri, 01 Jan 2027 22:52:42 +0000"
-    },
-    {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "US, Israel launch new airstrikes against Iran after months-long lull in fighting",
-      "link": "https://www.channelnewsasia.com/world/us-israel-launch-new-airstrikes-against-iran-after-months-long-lull-in-fighting-6746186",
-      "date": "Sat, 02 Jan 2027 06:48:00 +0800"
-    },
-    {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "Did Iran supply Cuba with drones? What we know about US claims",
-      "link": "https://www.aljazeera.com/news-analysis/2027/1/1/did-iran-supply-cuba-with-drones-what-we-know-about-us-claims?traffic_source=rss",
-      "date": "Fri, 01 Jan 2027 22:32:50 +0000"
-    },
-    {
       "src": "BBC World",
       "col": "#bb1919",
       "text": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
       "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&amp;at_campaign=rss",
       "date": "Fri, 01 Jan 2027 22:20:53 GMT"
-    },
-    {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "NBA-Davis says he fits Warriors style perfectly after blockbuster trade",
-      "link": "https://www.channelnewsasia.com/sport/nba-davis-says-he-fits-warriors-style-perfectly-after-blockbuster-trade-6746176",
-      "date": "Sat, 02 Jan 2027 06:08:59 +0800"
-    },
-    {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "How much screen time is too much for seniors? It’s not just about the hours",
-      "link": "https://www.channelnewsasia.com/singapore/seniors-screen-time-mobile-device-hours-6709311",
-      "date": "Sat, 02 Jan 2027 06:00:14 +0800"
-    },
-    {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "Commentary: Amid slew of cyberattacks, is it time to cut the digital cord in 2027?",
-      "link": "https://www.channelnewsasia.com/commentary/ai-cyberattack-cut-digital-cord-2027-6742651",
-      "date": "Sat, 02 Jan 2027 06:00:00 +0800"
-    },
-    {
-      "src": "CNA",
-      "col": "#84cc16",
-      "text": "&#039;We are victims&#039;: Vendors at iconic Kuala Lumpur market rue slow business amid redevelopment woes",
-      "link": "https://www.channelnewsasia.com/asia/malaysia-kl-chow-kit-market-raja-bot-redevelopment-6741211",
-      "date": "Sat, 02 Jan 2027 06:00:00 +0800"
     },
     {
       "src": "France 24",
@@ -122,32 +171,11 @@
       "date": "Fri, 01 Jan 2027 21:59:01 GMT"
     },
     {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "Several injured after truck explodes in New York",
-      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/several-injured-after-truck-explodes-in-new-york?traffic_source=rss",
-      "date": "Fri, 01 Jan 2027 21:49:52 +0000"
-    },
-    {
-      "src": "Al Jazeera",
-      "col": "#f59e0b",
-      "text": "New year storm hits California",
-      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-storm-hits-california?traffic_source=rss",
-      "date": "Fri, 01 Jan 2027 21:46:06 +0000"
-    },
-    {
       "src": "France 24",
       "col": "#ef4444",
       "text": "DR Congo and rebel alliance agree to month-long ceasefire",
       "link": "https://www.france24.com/en/tv-shows/eye-on-africa/20270101-dr-congo-and-rebel-alliance-agree-to-month-long-ceasefire",
       "date": "Fri, 01 Jan 2027 21:31:53 GMT"
-    },
-    {
-      "src": "BBC World",
-      "col": "#bb1919",
-      "text": "Truck explosion in New York City injures eight people",
-      "link": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&amp;at_campaign=rss",
-      "date": "Fri, 01 Jan 2027 20:38:39 GMT"
     },
     {
       "src": "BBC World",
@@ -192,13 +220,6 @@
       "date": "Fri, 01 Jan 2027 16:48:56 GMT"
     },
     {
-      "src": "France 24",
-      "col": "#ef4444",
-      "text": "Macron delivers his final New Year's address ahead of departure this spring",
-      "link": "https://www.france24.com/en/macron-delivers-his-final-new-year-s-address-ahead-of-departure-this-spring",
-      "date": "Fri, 01 Jan 2027 16:41:20 GMT"
-    },
-    {
       "src": "RFI",
       "col": "#8b5cf6",
       "text": "China vows retaliation over US car ban as Europe weighs security risks",
@@ -227,20 +248,6 @@
       "date": "Fri, 01 Jan 2027 15:20:00 +0000"
     },
     {
-      "src": "France 24",
-      "col": "#ef4444",
-      "text": "Survivors, bereaved mark anniversary of deadly Crans-Montana bar fire",
-      "link": "https://www.france24.com/en/survivors-bereaved-mark-anniversary-of-deadly-crans-montana-bar-fire",
-      "date": "Fri, 01 Jan 2027 15:08:50 GMT"
-    },
-    {
-      "src": "France 24",
-      "col": "#ef4444",
-      "text": "Trump escalates trade war with Canada over vehicle tariffs",
-      "link": "https://www.france24.com/en/trump-escalates-trade-war-with-canada-over-vehicle-tariffs",
-      "date": "Fri, 01 Jan 2027 15:07:29 GMT"
-    },
-    {
       "src": "RFI",
       "col": "#8b5cf6",
       "text": "UK rejoins Erasmus six years after turning its back on EU exchange scheme",
@@ -267,20 +274,6 @@
       "text": "A World Spinning Out of Control",
       "link": "https://foreignpolicy.com/2027/01/01/global-risks-crisis-polycrisis-ai-trump/",
       "date": "Fri, 01 Jan 2027 12:00:33 +0000"
-    },
-    {
-      "src": "UN News",
-      "col": "#3b82f6",
-      "text": "The tour guides who open the UN’s doors to the world",
-      "link": "https://news.un.org/feed/view/en/story/2027/01/1169095",
-      "date": "Fri, 01 Jan 2027 12:00:00 +0000"
-    },
-    {
-      "src": "BBC World",
-      "col": "#bb1919",
-      "text": "In pictures: World rings in new year with spectacular celebrations",
-      "link": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&amp;at_campaign=rss",
-      "date": "Fri, 01 Jan 2027 11:47:07 GMT"
     },
     {
       "src": "Foreign Policy",
@@ -346,41 +339,6 @@
       "date": "Thu, 31 Dec 2026 12:00:56 +0000"
     },
     {
-      "src": "UN News",
-      "col": "#3b82f6",
-      "text": "World News in Brief: Escalating violence in Sudan’s Gedaref state, ‘Gruesome killings’ in Mozambique, UN peacekeepers in Lebanon begin withdrawal",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1169098",
-      "date": "Thu, 31 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "src": "UN News",
-      "col": "#3b82f6",
-      "text": "Gaza and West Bank: Palestinians still facing death and violence",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1169096",
-      "date": "Thu, 31 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "src": "UN News",
-      "col": "#3b82f6",
-      "text": "Gaza farmers slowly return to damaged fields",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1169094",
-      "date": "Thu, 31 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "src": "UN News",
-      "col": "#3b82f6",
-      "text": "General Assembly adopts trimmed $3.39 billion budget for 2027",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1169093",
-      "date": "Thu, 31 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "src": "UN News",
-      "col": "#3b82f6",
-      "text": "Refugee and migrant deaths at sea rise despite fewer crossings",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1169092",
-      "date": "Thu, 31 Dec 2026 12:00:00 +0000"
-    },
-    {
       "src": "Foreign Policy",
       "col": "#1a73e8",
       "text": "The Most Notable Obituaries of 2026",
@@ -428,20 +386,6 @@
       "text": "World bids farewell to year of war, AI fears and climate devastation",
       "link": "https://www.rfi.fr/en/international/20261230-world-bids-farewell-to-year-of-war-ai-fears-and-climate-devastation",
       "date": "Wed, 30 Dec 2026 20:06:28 GMT"
-    },
-    {
-      "src": "UN News",
-      "col": "#3b82f6",
-      "text": "UN chief lays wreath in honour of fallen UN personnel and bids farewell to staff at the close of his tenure",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1169091",
-      "date": "Wed, 30 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "src": "UN News",
-      "col": "#3b82f6",
-      "text": "Ebola outbreak surpasses 14,000 cases and 7,000 deaths in DR Congo",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1169090",
-      "date": "Wed, 30 Dec 2026 12:00:00 +0000"
     },
     {
       "src": "Sky News",
